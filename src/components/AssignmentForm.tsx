@@ -22,6 +22,8 @@ import { humanizeDuration, resolveDurationSeconds, type TimingMode } from '@/dom
 export type ExamOption = {
   exam: ExamDefinition;
   tersedia: Record<Subject, number>;
+  /** The students enrolled in this exam. */
+  studentIds: number[];
 };
 
 type UserOption = { id: number; nama: string };
@@ -102,7 +104,12 @@ export function AssignmentForm({
   const [judul, setJudul] = useState(preset?.judul ?? '');
   const [rows, setRows] = useState<Row[]>(() => (option ? rowsFor(option.exam, preset) : []));
   const [terpilih, setTerpilih] = useState<number[]>(() =>
-    (preset?.userIds ?? []).filter((id) => users.some((u) => u.id === id)),
+    (preset?.userIds ?? []).filter((id) => users.some((u) => u.id === id) && option?.studentIds.includes(id)),
+  );
+  // Only the students who follow the chosen exam can receive it.
+  const muridUjian = useMemo(
+    () => users.filter((u) => option?.studentIds.includes(u.id)),
+    [users, option],
   );
   // On by default: a practice paper should look like the real one.
   const [ikutKisi, setIkutKisi] = useState(!preset?.sections?.some((s) => s.domains?.length));
@@ -130,6 +137,7 @@ export function AssignmentForm({
     if (!next) return;
     setExamId(id);
     setRows(rowsFor(next.exam));
+    setTerpilih((prev) => prev.filter((uid) => next.studentIds.includes(uid)));
     setAvailability(null);
   };
 
@@ -433,18 +441,24 @@ export function AssignmentForm({
           <h2 className="font-semibold">Murid yang menerima</h2>
           <button
             type="button"
-            onClick={() => setTerpilih(terpilih.length === users.length ? [] : users.map((u) => u.id))}
+            onClick={() =>
+              setTerpilih(terpilih.length === muridUjian.length ? [] : muridUjian.map((u) => u.id))
+            }
             className="text-sm font-medium text-brand"
           >
-            {terpilih.length === users.length ? 'Kosongkan' : 'Pilih semua'}
+            {terpilih.length === muridUjian.length ? 'Kosongkan' : 'Pilih semua'}
           </button>
         </div>
 
-        {users.length === 0 ? (
-          <p className="text-sm text-muted">Belum ada murid. Tambahkan lebih dulu di menu Murid.</p>
+        {muridUjian.length === 0 ? (
+          <p className="text-sm text-muted">
+            {users.length === 0
+              ? 'Belum ada murid. Admin menambahkannya di Kelola akun.'
+              : `Belum ada murid yang mengikuti ${exam.nama}. Admin mengatur ujian tiap murid di Kelola akun.`}
+          </p>
         ) : (
           <ul className="grid gap-2 sm:grid-cols-2">
-            {users.map((murid) => {
+            {muridUjian.map((murid) => {
               const aktif = terpilih.includes(murid.id);
               return (
                 <li key={murid.id}>

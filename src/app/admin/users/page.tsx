@@ -5,13 +5,15 @@ import {
   createUser,
   linkChild,
   resetUserPassword,
+  setStudentExam,
   setUserActive,
   unlinkChild,
   updateUser,
 } from '@/actions/users';
 import { setRankingHidden } from '@/actions/ranking';
 import { ActionForm } from '@/components/ActionForm';
-import { ROLES, ROLE_LABEL, type Role } from '@/domain/access';
+import { ROLES, ROLE_LABEL, examsOfStudents, type Role } from '@/domain/access';
+import { listExams } from '@/domain/exam';
 import { requireUser } from '@/lib/auth';
 import { avatarClass, formatDateTime, initials } from '@/lib/ui';
 
@@ -65,6 +67,12 @@ export default async function KelolaAkunPage() {
   }
 
   const murid = daftar.filter(({ user }) => user.role === 'student');
+  const exams = listExams(sqlite);
+  const activeExams = exams.filter((e) => e.aktif);
+  const ujianMurid = examsOfStudents(
+    sqlite,
+    murid.map(({ user }) => user.id),
+  );
   const orangTua = daftar.filter(({ user }) => user.role === 'parent');
   const belumGanti = daftar.filter(({ user }) => user.mustChangePassword && user.aktif).length;
 
@@ -118,6 +126,20 @@ export default async function KelolaAkunPage() {
             ))}
           </select>
         </div>
+        {activeExams.length > 1 ? (
+          <fieldset className="w-full min-w-0 sm:basis-full">
+            <legend className="mb-1 text-xs font-medium text-muted">Ujian yang diikuti (untuk murid)</legend>
+            <input type="hidden" name="ujian_form" value="1" />
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              {activeExams.map((exam) => (
+                <label key={exam.id} className="flex min-h-10 items-center gap-2 text-sm">
+                  <input type="checkbox" name="ujian" value={exam.id} defaultChecked className="h-4 w-4 accent-[var(--brand)]" />
+                  {exam.nama}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ) : null}
         <button type="submit" className="w-full rounded-xl bg-brand px-5 py-2.5 font-semibold text-white sm:w-auto">
           Tambah akun
         </button>
@@ -245,6 +267,38 @@ export default async function KelolaAkunPage() {
                 ) : null}
                 {!user.aktif ? <span>nonaktif</span> : null}
               </div>
+
+              {role === 'student' && exams.length > 0 ? (
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-muted">Ujian</span>
+                  {exams.map((exam) => {
+                    const ikut = (ujianMurid.get(user.id) ?? []).includes(exam.id);
+                    // A retired exam only shows where the student still follows it.
+                    if (!exam.aktif && !ikut) return null;
+                    return (
+                      <ActionForm key={exam.id} action={setStudentExam}>
+                        <input type="hidden" name="studentId" value={user.id} />
+                        <input type="hidden" name="examId" value={exam.id} />
+                        <input type="hidden" name="ikut" value={ikut ? '0' : '1'} />
+                        <button
+                          type="submit"
+                          aria-pressed={ikut}
+                          title={ikut ? `Keluarkan dari ${exam.nama}` : `Ikutkan di ${exam.nama}`}
+                          className={`min-h-9 rounded-lg border px-3 py-1.5 text-sm font-medium transition ${
+                            ikut ? 'border-brand bg-brand text-white' : 'border-line text-muted hover:border-brand'
+                          }`}
+                        >
+                          {ikut ? '✓ ' : '+ '}
+                          {exam.nama}
+                        </button>
+                      </ActionForm>
+                    );
+                  })}
+                  {(ujianMurid.get(user.id) ?? []).length === 0 ? (
+                    <span className="text-xs text-warn">belum ikut ujian apa pun, jadi tidak bisa diberi tugas</span>
+                  ) : null}
+                </div>
+              ) : null}
 
               {role === 'parent' ? (
                 <div className="mt-3 rounded-xl bg-surface2 p-3">

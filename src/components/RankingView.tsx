@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { sqlite } from '@/db/client';
 import { setRankingEnabled, setRankingHidden } from '@/actions/ranking';
 import { ActionForm } from '@/components/ActionForm';
-import { visibleStudentIds } from '@/domain/access';
+import { examsOfStudents, visibleStudentIds } from '@/domain/access';
 import { isSubjectOf, listExams, subjectShort, type ExamDefinition, type Subject } from '@/domain/exam';
 import {
   RANKING_WINDOW_DAYS,
@@ -37,9 +37,10 @@ function parseSearch(search: RankingSearch, exam: ExamDefinition): { mapel: Mape
 
 /**
  * Exams worth a tab: active ones, plus inactive ones that still have finished
- * work to rank.
+ * work to rank. A student or parent only sees the exams they (or their
+ * children) follow.
  */
-function boardExams(): ExamDefinition[] {
+function boardExams(actor: SessionUser): ExamDefinition[] {
   const withWork = new Set(
     (
       sqlite
@@ -50,7 +51,10 @@ function boardExams(): ExamDefinition[] {
         .all() as { exam_id: string }[]
     ).map((r) => r.exam_id),
   );
-  return listExams(sqlite).filter((exam) => exam.aktif || withWork.has(exam.id));
+  const shown = listExams(sqlite).filter((exam) => exam.aktif || withWork.has(exam.id));
+  if (actor.role === 'admin') return shown;
+  const followed = new Set([...examsOfStudents(sqlite, visibleStudentIds(sqlite, actor)).values()].flat());
+  return shown.filter((exam) => followed.has(exam.id));
 }
 
 type Props = {
@@ -76,14 +80,20 @@ export function RankingView({ actor, basePath, search }: Props) {
     );
   }
 
-  const exams = boardExams();
+  const exams = boardExams(actor);
   const exam = exams.find((e) => e.id === search.ujian) ?? exams[0];
   if (!exam) {
     return (
       <div>
         <h1 className="text-2xl font-bold">Peringkat</h1>
         <p className="mt-6 rounded-2xl border border-line bg-surface p-8 text-center text-muted">
-          Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+          {isAdmin ? (
+            <>
+              Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+            </>
+          ) : (
+            'Belum ada ujian yang diikuti. Admin mengaturnya di Kelola akun.'
+          )}
         </p>
       </div>
     );

@@ -105,8 +105,27 @@ item snapshots make for answer keys.
 4. Ship it like any batch: commit, push, then on the server
    `sudo -u tka bash /opt/tka/deploy/add-questions.sh`. No restart needed.
 
+5. Enrol the students who take it (next section).
+
 The exam then appears on the assignment form, and once someone finishes work in
 it, as its own tab on **Peringkat**, **Analitik** and **Bank soal**.
+
+## Enrolling students
+
+Each student follows one or more exams (table `exam_students`). Enrolment
+decides who can be **given work** in an exam and who appears on its **ranking
+board** and **analytics**. Students who were there before enrolment existed were
+put in TKA SD by the migration.
+
+- **Admin → Kelola akun**: every student row has an *Ujian* line with one
+  button per exam. A filled button (✓) means enrolled; press it to toggle.
+- **New students** follow every active exam by default. When more than one
+  exam is active, the *Tambah akun* form shows a checkbox per exam instead.
+  `npm run seed:users` enrols into every active exam, so run `bank:sync` first.
+- **Taking a student out** keeps their past attempts and results; they only
+  stop receiving new work in that exam and drop off its board.
+- Parents and students only see ranking and analytics tabs for the exams they
+  (or their children) follow.
 
 ## Retiring an exam
 

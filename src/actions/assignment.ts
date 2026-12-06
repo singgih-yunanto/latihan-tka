@@ -99,7 +99,8 @@ export type CreateResult =
 const BAD_INPUT = { ok: false, error: 'Data penugasan tidak valid.' } as const;
 
 /**
- * Narrows a requested list of students to the ones this actor may assign to.
+ * Narrows a requested list of students to the ones this actor may assign to
+ * in this exam: their own (for a parent), active, and enrolled in it.
  *
  * Returns an error rather than silently dropping the strangers: quietly
  * creating an assignment for a subset of what was asked for would look like
@@ -108,11 +109,16 @@ const BAD_INPUT = { ok: false, error: 'Data penugasan tidak valid.' } as const;
 function scopeUserIds(
   actor: SessionUser,
   userIds: number[],
+  examId: string,
 ): { ok: true; ids: number[] } | { ok: false; error: string } {
   const allowed = new Set(assignableStudentIds(sqlite, actor));
+  const enrolled = new Set(assignableStudentIds(sqlite, actor, examId));
   const unique = [...new Set(userIds)];
   if (unique.some((id) => !allowed.has(id))) {
     return { ok: false, error: 'Ada murid di luar daftar yang boleh kamu tugaskan.' };
+  }
+  if (unique.some((id) => !enrolled.has(id))) {
+    return { ok: false, error: 'Ada murid yang tidak mengikuti ujian ini. Atur di Kelola akun.' };
   }
   return { ok: true, ids: unique };
 }
@@ -162,7 +168,7 @@ export async function checkAvailability(
   const actor = await actionUser();
   if (!actor || actor.role === 'student') return [];
 
-  const scoped = scopeUserIds(actor, userIds.data);
+  const scoped = scopeUserIds(actor, userIds.data, examId.data);
   if (!scoped.ok) return [];
 
   const daftar = db
@@ -204,12 +210,12 @@ export async function createAssignment(raw: unknown): Promise<CreateResult> {
     return { ok: false, error: 'Pilih setidaknya satu murid.' };
   }
 
-  const scoped = scopeUserIds(actor, input.userIds);
-  if (!scoped.ok) return scoped;
-
   const checked = checkSections(input.examId, sections);
   if (!checked.ok) return checked;
   const { exam } = checked;
+
+  const scoped = scopeUserIds(actor, input.userIds, exam.id);
+  if (!scoped.ok) return scoped;
 
   const totalSoal = sections.reduce((sum, section) => sum + section.jumlahSoal, 0);
   if (totalSoal > MAX_TOTAL_QUESTIONS) {

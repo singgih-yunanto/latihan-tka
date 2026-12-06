@@ -24,6 +24,7 @@ export function makeTestDb(): Database.Database {
   return sqlite;
 }
 
+/** A student is enrolled in TKA SD, as every student was before enrolment existed. */
 export function addUser(
   sqlite: Database.Database,
   nama: string,
@@ -32,7 +33,15 @@ export function addUser(
   const info = sqlite
     .prepare('INSERT INTO users (nama, role, username) VALUES (?, ?, ?)')
     .run(nama, role, nama.toLowerCase().replace(/[^a-z0-9]/g, ''));
-  return Number(info.lastInsertRowid);
+  const id = Number(info.lastInsertRowid);
+  if (role === 'student') enrol(sqlite, 'tka-sd', id);
+  return id;
+}
+
+export function enrol(sqlite: Database.Database, examId: string, studentId: number): void {
+  sqlite
+    .prepare('INSERT OR IGNORE INTO exam_students (exam_id, student_id) VALUES (?, ?)')
+    .run(examId, studentId);
 }
 
 /** Links a parent account to one of its children. */

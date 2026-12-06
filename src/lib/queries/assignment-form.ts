@@ -1,7 +1,7 @@
 import { inArray } from 'drizzle-orm';
 import { db, sqlite } from '@/db/client';
 import { users } from '@/db/schema';
-import { assignableStudentIds, type Actor } from '@/domain/access';
+import { assignableStudentIds, enrolledStudentIds, type Actor } from '@/domain/access';
 import { countPool } from '@/domain/draw';
 import { getExam, listExams, subjectSpec, type Subject } from '@/domain/exam';
 import type { AssignmentPreset, ExamOption } from '@/components/AssignmentForm';
@@ -18,6 +18,8 @@ export function assignmentFormData(actor: Actor) {
   const exams: ExamOption[] = listExams(sqlite, { activeOnly: true }).map((exam) => ({
     exam,
     tersedia: Object.fromEntries(exam.subjects.map((s) => [s.key, countPool(sqlite, exam.id, s.key)])),
+    // Only students who follow the exam are offered for it.
+    studentIds: enrolledStudentIds(sqlite, exam.id),
   }));
 
   const ids = assignableStudentIds(sqlite, actor);

@@ -56,11 +56,15 @@ import { seedExam } from './helpers/testDb';
 let ids: { admin: number; ayah: number; dina: number; bayu: number };
 
 function addUser(nama: string, role: 'admin' | 'parent' | 'student'): number {
-  return Number(
+  const id = Number(
     sqlite
       .prepare('INSERT INTO users (nama, role, username, must_change_password) VALUES (?, ?, ?, 0)')
       .run(nama, role, nama.toLowerCase()).lastInsertRowid,
   );
+  if (role === 'student') {
+    sqlite.prepare("INSERT INTO exam_students (exam_id, student_id) VALUES ('tka-sd', ?)").run(id);
+  }
+  return id;
 }
 
 function as(id: number, role: 'admin' | 'parent' | 'student', mustChangePassword = false) {
@@ -167,6 +171,21 @@ describe('createAssignment input and scope', () => {
       allowRepeat: false,
     });
     expect(result).toMatchObject({ ok: false, error: expect.stringContaining('kimia') });
+  });
+
+  it('refuses a student who does not follow the exam', async () => {
+    as(ids.admin, 'admin');
+    const eka = addUser('Eka', 'student');
+    sqlite.prepare('DELETE FROM exam_students WHERE student_id = ?').run(eka);
+    const result = await createAssignment({
+      examId: 'tka-sd',
+      judul: 'x',
+      sections: [{ subject: 'matematika', jumlahSoal: 1 }],
+      userIds: [eka],
+      timingMode: 'proporsional',
+      allowRepeat: false,
+    });
+    expect(result).toMatchObject({ ok: false, error: expect.stringContaining('tidak mengikuti') });
   });
 
   it('rejects an exam that does not exist', async () => {

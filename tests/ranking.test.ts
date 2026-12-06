@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type Database from 'better-sqlite3';
 import { MIN_RANKING_ITEMS, computeRanking, rankOf } from '../src/domain/ranking';
 import { isRankingEnabled, setSetting, RANKING_ENABLED } from '../src/domain/settings';
-import { addUser, makeTestDb } from './helpers/testDb';
+import { addUser, enrol, makeTestDb } from './helpers/testDb';
 
 type Part = { subject: string; points: number; max: number; count: number; correct?: number };
 
@@ -178,11 +178,25 @@ describe('one board per exam', () => {
     const dina = addUser(sqlite, 'Dina');
     const eka = addUser(sqlite, 'Eka');
     addFinished(sqlite, dina, [mtk(20)]);
+    enrol(sqlite, 'ujian-lain', eka);
     addFinished(sqlite, eka, [mtk(5)], { examId: 'ujian-lain' });
 
     expect(computeRanking(sqlite, all).ranked.map((r) => r.studentId)).toEqual([dina]);
     const lain = computeRanking(sqlite, { examId: 'ujian-lain', subject: 'matematika', since: null });
     expect(lain.ranked).toMatchObject([{ studentId: eka, percent: 25 }]);
+  });
+
+  it('lists only students enrolled in the exam', () => {
+    const sqlite = makeTestDb();
+    const dina = addUser(sqlite, 'Dina');
+    const eka = addUser(sqlite, 'Eka');
+    addFinished(sqlite, dina, [mtk(15)]);
+    addFinished(sqlite, eka, [mtk(18)]);
+    sqlite.prepare('DELETE FROM exam_students WHERE student_id = ?').run(eka);
+
+    const ranking = computeRanking(sqlite, all);
+    expect(ranking.ranked.map((r) => r.studentId)).toEqual([dina]);
+    expect(ranking.unqualified).toEqual([]);
   });
 
   it("uses the exam's own minimum", () => {

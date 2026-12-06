@@ -71,19 +71,75 @@ export function visibleStudentIds(sqlite: Database, actor: Actor): number[] {
   return rows.map((r) => r.id);
 }
 
-/** The students this actor may give new work to: visible and still active. */
-export function assignableStudentIds(sqlite: Database, actor: Actor): number[] {
+/**
+ * The students this actor may give new work to: visible and still active.
+ * With an exam, only the students enrolled in it.
+ */
+export function assignableStudentIds(sqlite: Database, actor: Actor, examId?: string): number[] {
   if (actor.role === 'student') return [];
   const visible = visibleStudentIds(sqlite, actor);
   if (visible.length === 0) return [];
-  const active = new Set(
-    (
-      sqlite
-        .prepare(`SELECT id FROM users WHERE aktif = 1 AND id IN (${visible.map(() => '?').join(',')})`)
-        .all(...visible) as { id: number }[]
-    ).map((r) => r.id),
-  );
-  return visible.filter((id) => active.has(id));
+  const placeholders = visible.map(() => '?').join(',');
+  const rows = (
+    examId === undefined
+      ? sqlite.prepare(`SELECT id FROM users WHERE aktif = 1 AND id IN (${placeholders})`).all(...visible)
+      : sqlite
+          .prepare(
+            `SELECT u.id FROM users u
+               JOIN exam_students es ON es.student_id = u.id AND es.exam_id = ?
+              WHERE u.aktif = 1 AND u.id IN (${placeholders})`,
+          )
+          .all(examId, ...visible)
+  ) as { id: number }[];
+  const allowed = new Set(rows.map((r) => r.id));
+  return visible.filter((id) => allowed.has(id));
+}
+
+/**
+ * Enrolment: which exams a student follows. Only enrolled students can be
+ * given work in an exam or appear on its ranking board.
+ */
+export function enrolledStudentIds(sqlite: Database, examId: string): number[] {
+  return (
+    sqlite.prepare('SELECT student_id FROM exam_students WHERE exam_id = ?').all(examId) as {
+      student_id: number;
+    }[]
+  ).map((r) => r.student_id);
+}
+
+/** Exam ids each of these students follows. */
+export function examsOfStudents(sqlite: Database, studentIds: readonly number[]): Map<number, string[]> {
+  const out = new Map<number, string[]>();
+  if (studentIds.length === 0) return out;
+  const rows = sqlite
+    .prepare(
+      `SELECT student_id, exam_id FROM exam_students
+        WHERE student_id IN (${studentIds.map(() => '?').join(',')})`,
+    )
+    .all(...studentIds) as { student_id: number; exam_id: string }[];
+  for (const row of rows) out.set(row.student_id, [...(out.get(row.student_id) ?? []), row.exam_id]);
+  return out;
+}
+
+export function setEnrolment(sqlite: Database, examId: string, studentId: number, enrolled: boolean): void {
+  if (enrolled) {
+    sqlite
+      .prepare(
+        `INSERT INTO exam_students (exam_id, student_id, created_at) VALUES (?, ?, unixepoch())
+         ON CONFLICT(exam_id, student_id) DO NOTHING`,
+      )
+      .run(examId, studentId);
+  } else {
+    sqlite.prepare('DELETE FROM exam_students WHERE exam_id = ? AND student_id = ?').run(examId, studentId);
+  }
+}
+
+/** A new student follows the given exams, or every active one when none are named. */
+export function enrolNewStudent(sqlite: Database, studentId: number, examIds?: readonly string[]): void {
+  const ids =
+    examIds ??
+    (sqlite.prepare('SELECT id FROM exams WHERE aktif = 1').all() as { id: string }[]).map((r) => r.id);
+  for (const examId of ids) setEnrolment(sqlite, examId, studentId, true);
 }
 
 export function canAccessStudent(sqlite: Database, actor: Actor, studentId: number): boolean {

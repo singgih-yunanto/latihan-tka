@@ -3,6 +3,7 @@ import { and, eq, inArray, sql } from 'drizzle-orm';
 import { db, sqlite } from '@/db/client';
 import { assignments, attempts, questions, users } from '@/db/schema';
 import { countAvailable } from '@/domain/draw';
+import { enrolledStudentIds, examsOfStudents } from '@/domain/access';
 import {
   competencyLabel,
   domainLabel,
@@ -67,19 +68,29 @@ const ESTIMATE_WINDOW = 3;
 export function AnalyticsView({ scope, basePath, selfPath, search, showItemAnalysis = true }: Props) {
   closeExpiredFor(scope);
 
-  const exams = listExams(sqlite);
+  // A parent only gets tabs for the exams their children follow.
+  const followed =
+    scope === null ? null : new Set([...examsOfStudents(sqlite, scope).values()].flat());
+  const exams = listExams(sqlite).filter((e) => followed === null || followed.has(e.id));
   const exam = exams.find((e) => e.id === search.ujian) ?? exams.find((e) => e.aktif) ?? exams[0];
   if (!exam) {
     return (
       <div>
         <h1 className="text-2xl font-bold">Analitik</h1>
         <p className="mt-6 rounded-2xl border border-line bg-surface p-8 text-center text-muted">
-          Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+          {scope === null ? (
+            <>
+              Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+            </>
+          ) : (
+            'Anak belum mengikuti ujian apa pun. Admin mengaturnya di Kelola akun.'
+          )}
         </p>
       </div>
     );
   }
   const subjects = exam.subjects.map((s) => s.key);
+  const enrolled = new Set(enrolledStudentIds(sqlite, exam.id));
 
   // "/admin/hasil" -> "/admin/penugasan/baru", "/wali/hasil" -> "/wali/penugasan/baru"
   const newAssignmentHref = basePath.replace(/\/hasil$/, '/penugasan/baru');
@@ -98,7 +109,8 @@ export function AnalyticsView({ scope, basePath, selfPath, search, showItemAnaly
             ),
           )
           .orderBy(users.nama)
-          .all();
+          .all()
+          .filter((murid) => enrolled.has(murid.id));
 
   const perMurid = daftarMurid.map((murid) => {
     const selesai = db
@@ -220,7 +232,7 @@ export function AnalyticsView({ scope, basePath, selfPath, search, showItemAnaly
       <h2 className="mt-7 mb-3 text-lg font-bold">Per murid</h2>
       {perMurid.length === 0 ? (
         <p className="rounded-2xl border border-line bg-surface p-8 text-center text-muted">
-          Belum ada murid.
+          Belum ada murid yang mengikuti {exam.nama}.
         </p>
       ) : (
         <ul className="space-y-4">

@@ -3,8 +3,9 @@
 import { revalidatePath } from 'next/cache';
 import { and, eq, sql } from 'drizzle-orm';
 import { db, sqlite } from '@/db/client';
-import { parentChildren, users } from '@/db/schema';
-import { isRole, type Role } from '@/domain/access';
+import { examStudents, parentChildren, users } from '@/db/schema';
+import { enrolNewStudent, isRole, setEnrolment, type Role } from '@/domain/access';
+import { getExam } from '@/domain/exam';
 import { actionUser, destroyAllSessions, type SessionUser } from '@/lib/auth';
 import {
   TEMP_PASSWORD_DAYS,
@@ -45,6 +46,19 @@ function refresh(): void {
   revalidatePath('/wali');
 }
 
+/**
+ * The exams ticked on the create form. The form marks itself with
+ * `ujian_form` when it shows the boxes, so "none ticked" is told apart from a
+ * form without them, which means every active exam.
+ */
+function examsFromForm(formData: FormData): string[] | undefined {
+  if (formData.get('ujian_form') !== '1') return undefined;
+  return formData
+    .getAll('ujian')
+    .map(String)
+    .filter((id) => getExam(sqlite, id) !== null);
+}
+
 /** A login name that is free, derived from the full name when none is given. */
 function resolveUsername(wanted: string, nama: string, exceptId?: number): string | null {
   const base = wanted.trim().toLowerCase().replace(/[^a-z0-9._-]/g, '') || usernameFromName(nama);
@@ -82,7 +96,8 @@ export async function createUser(formData: FormData): Promise<UserResult> {
   // Credentials are issued immediately, with a one-time password of its own
   // and the forced-change flag set, so a new account is usable straight away.
   const password = generateTempPassword();
-  db.insert(users)
+  const created = db
+    .insert(users)
     .values({
       nama,
       role: roleRaw,
@@ -93,7 +108,9 @@ export async function createUser(formData: FormData): Promise<UserResult> {
       avatarWarna: AVATAR_COLORS[Number(jumlah) % AVATAR_COLORS.length],
       createdBy: me.id,
     })
-    .run();
+    .returning({ id: users.id })
+    .get();
+  if (roleRaw === 'student') enrolNewStudent(sqlite, created.id, examsFromForm(formData));
 
   refresh();
   return issued('Akun dibuat.', username, password);
@@ -125,6 +142,9 @@ export async function updateUser(formData: FormData): Promise<UserResult> {
   if (role !== target.role) {
     if (role !== 'student') {
       db.delete(parentChildren).where(eq(parentChildren.studentId, id)).run();
+      db.delete(examStudents).where(eq(examStudents.studentId, id)).run();
+    } else {
+      enrolNewStudent(sqlite, id);
     }
     if (role !== 'parent') {
       db.delete(parentChildren).where(eq(parentChildren.parentId, id)).run();
@@ -189,6 +209,28 @@ export async function resetUserPassword(formData: FormData): Promise<UserResult>
   destroyAllSessions(id);
   refresh();
   return issued('Kata sandi diatur ulang.', username, password);
+}
+
+/** Enrol a student in an exam, or take them out of it. Past results stay. */
+export async function setStudentExam(formData: FormData): Promise<UserResult> {
+  const me = await requireAdmin();
+  if (!me) return { ok: false, error: 'Hanya admin yang boleh mengatur ujian murid.' };
+
+  const studentId = Number(formData.get('studentId'));
+  const examId = String(formData.get('examId') ?? '');
+  const enrolled = formData.get('ikut') === '1';
+  if (!Number.isInteger(studentId)) return { ok: false, error: 'Data tidak lengkap.' };
+
+  const student = db.select().from(users).where(eq(users.id, studentId)).get();
+  if (student?.role !== 'student') return { ok: false, error: 'Akun itu bukan murid.' };
+  if (!getExam(sqlite, examId)) return { ok: false, error: 'Ujian tidak ditemukan.' };
+
+  setEnrolment(sqlite, examId, studentId, enrolled);
+  refresh();
+  for (const path of ['/admin/penugasan/baru', '/wali/penugasan/baru', '/admin/peringkat', '/admin/analitik']) {
+    revalidatePath(path);
+  }
+  return { ok: true };
 }
 
 export async function linkChild(formData: FormData): Promise<UserResult> {

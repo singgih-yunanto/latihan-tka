@@ -105,8 +105,10 @@ Turn it off for a purely random draw.
 ### 2. Choosing students
 
 Tick the students who receive it. **Pilih semua** (select all) is at the top
-right. As a parent you are offered only your own children, and the server
-refuses the assignment outright if it names anyone else.
+right. Only students who follow the chosen exam are listed: set that per student
+under **Kelola akun → Ujian** (see `docs/EXAMS.md`, "Enrolling students"). As a
+parent you are offered only your own children, and the server refuses the
+assignment outright if it names anyone else or anyone outside the exam.
 
 Each student gets their own draw, so they do not sit an identical paper.
 

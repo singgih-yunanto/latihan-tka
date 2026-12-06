@@ -12,7 +12,8 @@ import { parseBreakdown } from './scoring';
  * page could link through to another child's work.
  *
  * The board is per exam: scores from different exams measure different
- * things, so they are never pooled together.
+ * things, so they are never pooled together. Only students enrolled in the
+ * exam appear; one taken out of it drops off its board, results intact.
  *
  * A score is pooled -- total points over total possible points -- rather than
  * a mean of per-attempt percentages, so a five-question quiz weighs a fifth of a
@@ -84,6 +85,7 @@ export function computeRanking(
          JOIN assignments s ON s.id = a.assignment_id
         WHERE a.status = 'selesai'
           AND s.exam_id = ?
+          AND EXISTS (SELECT 1 FROM exam_students es WHERE es.exam_id = s.exam_id AND es.student_id = a.user_id)
           AND a.score_max > 0
           AND u.role = 'student' AND u.aktif = 1 AND u.ranking_hidden = 0
           AND (? IS NULL OR a.submitted_at >= ?)`,

@@ -4,6 +4,7 @@ import { requireMigrated } from './db-ready';
 import { backfillCredentials } from '../src/db/backfill';
 import { reportCredentials } from './credentials';
 import { AVATAR_COLORS } from '../src/lib/ui';
+import { enrolNewStudent } from '../src/domain/access';
 
 /**
  * Seed the initial student list. Names can be passed as arguments:
@@ -34,13 +35,15 @@ function main() {
   const insert = sqlite.prepare(
     "INSERT INTO users (nama, role, avatar_warna) VALUES (?, 'student', ?)",
   );
+  // New students follow every active exam; narrow it under Kelola akun.
+  // Run bank:sync first, or there are no exams to follow yet.
   let ditambah = 0;
 
   const run = sqlite.transaction(() => {
     for (const nama of daftar) {
       if (existing.has(nama.toLowerCase())) continue;
       const warna = AVATAR_COLORS[(existing.size + ditambah) % AVATAR_COLORS.length];
-      insert.run(nama, warna);
+      enrolNewStudent(sqlite, Number(insert.run(nama, warna).lastInsertRowid));
       ditambah += 1;
     }
   });

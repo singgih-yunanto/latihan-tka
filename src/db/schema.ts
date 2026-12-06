@@ -130,6 +130,27 @@ export const exams = sqliteTable('exams', {
 /** Rows made before exams existed all belong to TKA SD. */
 const DEFAULT_EXAM = 'tka-sd';
 
+/**
+ * Which exams a student follows. Only enrolled students can be given work in
+ * an exam or appear on its ranking board. Owned by the admin panel; exam_id
+ * has no foreign key because exams rows are written by bank:sync, which runs
+ * after migrations.
+ */
+export const examStudents = sqliteTable(
+  'exam_students',
+  {
+    examId: text('exam_id').notNull(),
+    studentId: integer('student_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    createdAt: integer('created_at').notNull().default(now),
+  },
+  (table) => ({
+    pk: primaryKey({ columns: [table.examId, table.studentId] }),
+    studentIdx: index('exam_students_student_idx').on(table.studentId),
+  }),
+);
+
 export const stimuli = sqliteTable('stimuli', {
   id: text('id').primaryKey(),
   examId: text('exam_id').notNull().default(DEFAULT_EXAM),
