@@ -1,22 +1,23 @@
 import Link from 'next/link';
 import { and, eq, inArray, sql } from 'drizzle-orm';
 import { db, sqlite } from '@/db/client';
-import { attempts, questions, users } from '@/db/schema';
+import { assignments, attempts, questions, users } from '@/db/schema';
 import { countAvailable } from '@/domain/draw';
 import {
-  BLUEPRINT,
-  SUBJECTS,
-  SUBJECT_LABEL,
   competencyLabel,
   domainLabel,
+  listExams,
+  subjectLabel,
+  subjectSpec,
   type Subject,
-} from '@/domain/blueprint';
+} from '@/domain/exam';
 import { displayScore, parseBreakdown, type Breakdown } from '@/domain/scoring';
 import { closeExpiredFor } from '@/lib/grading';
 import { formatDate, scoreTone } from '@/lib/ui';
 
 /**
- * Strengths, weaknesses and item difficulty.
+ * Strengths, weaknesses and item difficulty, for one exam at a time: strands
+ * and subjects only mean something within their exam.
  *
  * `scope` limits the per-student section to the students this viewer may see;
  * null means an admin looking at everyone. Item analysis aggregates every
@@ -49,17 +50,36 @@ function gabung(items: Breakdown[][]): Breakdown[] {
   }));
 }
 
+export type AnalyticsSearch = { ujian?: string };
+
 type Props = {
   scope: number[] | null;
   basePath: string;
+  /** Where this page itself lives, for the exam tabs. */
+  selfPath: string;
+  search: AnalyticsSearch;
   showItemAnalysis?: boolean;
 };
 
-/** How many recent results per subject the estimated TKA score averages. */
+/** How many recent results per subject the estimated exam score averages. */
 const ESTIMATE_WINDOW = 3;
 
-export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Props) {
+export function AnalyticsView({ scope, basePath, selfPath, search, showItemAnalysis = true }: Props) {
   closeExpiredFor(scope);
+
+  const exams = listExams(sqlite);
+  const exam = exams.find((e) => e.id === search.ujian) ?? exams.find((e) => e.aktif) ?? exams[0];
+  if (!exam) {
+    return (
+      <div>
+        <h1 className="text-2xl font-bold">Analitik</h1>
+        <p className="mt-6 rounded-2xl border border-line bg-surface p-8 text-center text-muted">
+          Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+        </p>
+      </div>
+    );
+  }
+  const subjects = exam.subjects.map((s) => s.key);
 
   // "/admin/hasil" -> "/admin/penugasan/baru", "/wali/hasil" -> "/wali/penugasan/baru"
   const newAssignmentHref = basePath.replace(/\/hasil$/, '/penugasan/baru');
@@ -82,11 +102,15 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
 
   const perMurid = daftarMurid.map((murid) => {
     const selesai = db
-      .select()
+      .select({ attempt: attempts })
       .from(attempts)
-      .where(and(eq(attempts.userId, murid.id), eq(attempts.status, 'selesai')))
+      .innerJoin(assignments, eq(assignments.id, attempts.assignmentId))
+      .where(
+        and(eq(attempts.userId, murid.id), eq(attempts.status, 'selesai'), eq(assignments.examId, exam.id)),
+      )
       .orderBy(attempts.id)
-      .all();
+      .all()
+      .map((row) => row.attempt);
 
     const breakdowns = selesai.map((attempt) => parseBreakdown(attempt.scoreBreakdownJson));
     const byDomain = gabung(breakdowns.map((b) => b.byDomain));
@@ -95,9 +119,9 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
     const tren = selesai.map((attempt) => attempt.scorePercent ?? 0);
     const rata = tren.length > 0 ? tren.reduce((a, b) => a + b, 0) / tren.length : null;
 
-    // Per subject, oldest first: the trend line and a rough "if the TKA were
+    // Per subject, oldest first: the trend line and a rough "if the exam were
     // today" estimate from the latest few results.
-    const perMapel = SUBJECTS.map((subject) => {
+    const perMapel = subjects.map((subject) => {
       const titik = breakdowns
         .map((b, i) => ({ item: b.bySubject.find((x) => x.key === subject), i }))
         .filter((x): x is { item: Breakdown; i: number } => Boolean(x.item))
@@ -109,9 +133,9 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
       return { subject, titik, perkiraan };
     }).filter((m) => m.titik.length > 0);
 
-    const sisaBank = SUBJECTS.map((subject) => ({
+    const sisaBank = subjects.map((subject) => ({
       subject,
-      sisa: countAvailable(sqlite, murid.id, subject),
+      sisa: countAvailable(sqlite, murid.id, exam.id, subject),
     }));
 
     const cukupData = byDomain.filter((item) => item.count >= 3);
@@ -120,7 +144,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
 
     const latihHref =
       terlemah.length > 0
-        ? `${newAssignmentHref}?untuk=${murid.id}&latih=${terlemah.map((t) => t.key).join(',')}`
+        ? `${newAssignmentHref}?ujian=${exam.id}&untuk=${murid.id}&latih=${terlemah.map((t) => t.key).join(',')}`
         : null;
 
     return {
@@ -150,7 +174,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
     })
     .from(sql`attempt_answers aa`)
     .innerJoin(questions, sql`${questions.id} = aa.question_id`)
-    .where(sql`aa.is_correct IS NOT NULL`)
+    .where(sql`aa.is_correct IS NOT NULL AND ${questions.examId} = ${exam.id}`)
     .groupBy(sql`aa.question_id`)
     .having(sql`COUNT(*) >= 2`)
     .all();
@@ -165,7 +189,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
       .select({ n: sql<number>`COUNT(*)` })
       .from(questions)
       .where(
-        sql`${questions.aktif} = 1 AND NOT EXISTS (SELECT 1 FROM attempt_answers aa WHERE aa.question_id = ${questions.id})`,
+        sql`${questions.aktif} = 1 AND ${questions.examId} = ${exam.id} AND NOT EXISTS (SELECT 1 FROM attempt_answers aa WHERE aa.question_id = ${questions.id})`,
       )
       .get()?.n ?? 0;
 
@@ -175,6 +199,23 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
       <p className="mt-1 text-sm text-muted">
         Kekuatan dan kelemahan tiap murid, serta butir soal yang paling sulit.
       </p>
+      {exams.length > 1 ? (
+        <nav aria-label="Ujian" className="mt-4 -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+          {exams.map((e) => (
+            <Link
+              key={e.id}
+              href={`${selfPath}?ujian=${e.id}`}
+              className={`shrink-0 rounded-lg px-3 py-2 text-sm font-medium transition ${
+                e.id === exam.id
+                  ? 'bg-brand text-white'
+                  : 'border border-line text-muted hover:border-brand hover:text-ink'
+              }`}
+            >
+              {e.nama}
+            </Link>
+          ))}
+        </nav>
+      ) : null}
 
       <h2 className="mt-7 mb-3 text-lg font-bold">Per murid</h2>
       {perMurid.length === 0 ? (
@@ -205,7 +246,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                   {data.perMapel.map((mapel) => (
                     <div key={mapel.subject} className="rounded-xl bg-surface2 p-3">
                       <div className="flex items-baseline justify-between gap-2">
-                        <p className="text-xs font-semibold">{SUBJECT_LABEL[mapel.subject]}</p>
+                        <p className="text-xs font-semibold">{subjectLabel(exam, mapel.subject)}</p>
                         {mapel.perkiraan !== null ? (
                           <p
                             className="text-xs text-muted"
@@ -222,7 +263,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                         <div
                           className="mt-2 flex h-12 items-end gap-1"
                           role="img"
-                          aria-label={`Tren nilai ${SUBJECT_LABEL[mapel.subject]}: ${mapel.titik
+                          aria-label={`Tren nilai ${subjectLabel(exam, mapel.subject)}: ${mapel.titik
                             .map((t) => displayScore(t.nilai))
                             .join(', ')}`}
                         >
@@ -265,8 +306,8 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                         return (
                           <li key={item.key} className="flex items-center justify-between gap-2">
                             <span className="min-w-0 truncate">
-                              {domainLabel(subject, key)}
-                              <span className="text-muted"> · {SUBJECT_LABEL[subject]}</span>
+                              {domainLabel(exam, subject, key)}
+                              <span className="text-muted"> · {subjectLabel(exam, subject)}</span>
                             </span>
                             <span className={`shrink-0 font-semibold ${scoreTone(item.percent)}`}>
                               {Math.round(item.percent)}%
@@ -286,8 +327,8 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                         return (
                           <li key={item.key} className="flex items-center justify-between gap-2">
                             <span className="min-w-0 truncate">
-                              {domainLabel(subject, key)}
-                              <span className="text-muted"> · {SUBJECT_LABEL[subject]}</span>
+                              {domainLabel(exam, subject, key)}
+                              <span className="text-muted"> · {subjectLabel(exam, subject)}</span>
                             </span>
                             <span className={`shrink-0 font-semibold ${scoreTone(item.percent)}`}>
                               {Math.round(item.percent)}%
@@ -316,9 +357,9 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                         <span
                           key={item.key}
                           className="rounded-lg bg-surface2 px-2.5 py-1 text-xs"
-                          title={SUBJECT_LABEL[subject]}
+                          title={subjectLabel(exam, subject)}
                         >
-                          {competencyLabel(subject, key)}{' '}
+                          {competencyLabel(exam, subject, key)}{' '}
                           <span className={`font-semibold ${scoreTone(item.percent)}`}>
                             {Math.round(item.percent)}%
                           </span>
@@ -332,7 +373,7 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
               <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-3">
                 <span className="text-xs text-muted">Sisa soal baru di bank:</span>
                 {data.sisaBank.map((item) => {
-                  const paket = Math.floor(item.sisa / BLUEPRINT[item.subject].itemsInRealExam);
+                  const paket = Math.floor(item.sisa / (subjectSpec(exam, item.subject)?.itemsInRealExam ?? 30));
                   return (
                     <span
                       key={item.subject}
@@ -343,9 +384,9 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                             ? 'bg-warnsoft text-warn'
                             : 'bg-surface2 text-muted'
                       }`}
-                      title={`Cukup untuk ${paket} paket TKA penuh tanpa soal berulang`}
+                      title={`Cukup untuk ${paket} paket ${exam.nama} penuh tanpa soal berulang`}
                     >
-                      {SUBJECT_LABEL[item.subject]}: {item.sisa} (±{paket} paket)
+                      {subjectLabel(exam, item.subject)}: {item.sisa} (±{paket} paket)
                     </span>
                   );
                 })}
@@ -399,9 +440,9 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
                       <p className="line-clamp-2 text-sm">{row.stem.replace(/\$[^$]*\$/g, '…')}</p>
                     </td>
                     <td className="hidden p-3 text-xs text-muted sm:table-cell">
-                      {SUBJECT_LABEL[subject]}
+                      {subjectLabel(exam, subject)}
                       <br />
-                      {domainLabel(subject, row.domain)}
+                      {domainLabel(exam, subject, row.domain)}
                     </td>
                     <td className="p-3">
                       <span
@@ -430,11 +471,8 @@ export function AnalyticsView({ scope, basePath, showItemAnalysis = true }: Prop
       )}
 
       <p className="mt-4 text-xs text-muted">
-        Target bank soal:{' '}
-        {SUBJECTS.map((subject) => `${SUBJECT_LABEL[subject]} ${BLUEPRINT[subject].bankTarget}`).join(
-          ' · ',
-        )}
-        .
+        Target bank soal {exam.nama}:{' '}
+        {exam.subjects.map((s) => `${s.label} ${s.bankTarget}`).join(' · ')}.
       </p>
         </>
       ) : null}

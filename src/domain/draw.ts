@@ -1,12 +1,13 @@
 import type { Database } from 'better-sqlite3';
 import {
-  BLUEPRINT,
   DIFFICULTIES,
-  DIFFICULTY_MIX,
+  difficultyMixOf,
+  subjectSpec,
   type Difficulty,
+  type ExamDefinition,
   type QuestionType,
   type Subject,
-} from './blueprint';
+} from './exam';
 
 /**
  * Drawing questions for an attempt.
@@ -30,16 +31,33 @@ export type SectionFilters = {
   types?: QuestionType[];
 };
 
+/** The weights a blueprint-shaped draw follows, taken from the exam definition. */
+export type BlueprintWeights = {
+  /** Strand key to its bank target; strands are drawn in proportion. */
+  domainTargets: Record<string, number>;
+  difficultyMix: Record<Difficulty, number>;
+};
+
 export type DrawSection = {
+  examId: string;
   subject: Subject;
   count: number;
   filters?: SectionFilters | null;
   /**
-   * Draw like a real TKA paper: strands in proportion to the blueprint targets
-   * and difficulty following DIFFICULTY_MIX, rather than uniformly at random.
+   * Draw like a real paper of the exam: strands in proportion to their bank
+   * targets and difficulty following the exam's mix, rather than uniformly at
+   * random. Absent for a plain random draw.
    */
-  blueprint?: boolean;
+  blueprint?: BlueprintWeights | null;
 };
+
+/** The blueprint weights of one subject of an exam. */
+export function blueprintWeights(exam: ExamDefinition, subject: Subject): BlueprintWeights {
+  return {
+    domainTargets: Object.fromEntries((subjectSpec(exam, subject)?.domains ?? []).map((d) => [d.key, d.target])),
+    difficultyMix: difficultyMixOf(exam),
+  };
+}
 
 export class NotEnoughQuestionsError extends Error {
   constructor(
@@ -57,12 +75,13 @@ export class NotEnoughQuestionsError extends Error {
 type PoolClause = { where: string; params: unknown[] };
 
 function buildPoolClause(
+  examId: string,
   subject: Subject,
   filters: SectionFilters | null | undefined,
   exclude: readonly string[] = [],
 ): PoolClause {
-  const where: string[] = ['q.subject = ?', 'q.aktif = 1', 'q.retired_by_admin = 0'];
-  const params: unknown[] = [subject];
+  const where: string[] = ['q.exam_id = ?', 'q.subject = ?', 'q.aktif = 1', 'q.retired_by_admin = 0'];
+  const params: unknown[] = [examId, subject];
 
   const inList = (column: string, values: readonly string[] | undefined, negate = false) => {
     if (!values || values.length === 0) return;
@@ -90,10 +109,11 @@ const SEEN = `EXISTS (
 export function countAvailable(
   sqlite: Database,
   userId: number,
+  examId: string,
   subject: Subject,
   filters?: SectionFilters | null,
 ): number {
-  const pool = buildPoolClause(subject, filters);
+  const pool = buildPoolClause(examId, subject, filters);
   const row = sqlite
     .prepare(`SELECT COUNT(*) AS n FROM questions q WHERE ${pool.where} AND NOT ${SEEN}`)
     .get(...pool.params, userId) as { n: number };
@@ -103,10 +123,11 @@ export function countAvailable(
 /** Total active items matching the filters, ignoring student history. */
 export function countPool(
   sqlite: Database,
+  examId: string,
   subject: Subject,
   filters?: SectionFilters | null,
 ): number {
-  const pool = buildPoolClause(subject, filters);
+  const pool = buildPoolClause(examId, subject, filters);
   const row = sqlite
     .prepare(`SELECT COUNT(*) AS n FROM questions q WHERE ${pool.where}`)
     .get(...pool.params) as { n: number };
@@ -116,13 +137,14 @@ export function countPool(
 function drawFresh(
   sqlite: Database,
   userId: number,
+  examId: string,
   subject: Subject,
   filters: SectionFilters | null | undefined,
   count: number,
   exclude: readonly string[],
 ): string[] {
   if (count <= 0) return [];
-  const pool = buildPoolClause(subject, filters, exclude);
+  const pool = buildPoolClause(examId, subject, filters, exclude);
   const rows = sqlite
     .prepare(
       `SELECT q.id FROM questions q
@@ -161,7 +183,7 @@ export function apportion<K extends string>(total: number, weights: Record<K, nu
 
 /**
  * A blueprint-shaped draw: strand quotas from the bank targets, difficulty
- * quotas within each strand from DIFFICULTY_MIX. A cell that runs short is
+ * quotas within each strand from the exam's difficulty mix. A cell that runs short is
  * filled first from the same strand at any difficulty, then from the subject
  * as a whole, so the paper is as close to the blueprint as the bank allows.
  */
@@ -169,22 +191,20 @@ function drawBlueprint(
   sqlite: Database,
   userId: number,
   section: DrawSection,
+  weights: BlueprintWeights,
   exclude: readonly string[],
 ): string[] {
   const filters = section.filters ?? {};
-  const allowedDomains = BLUEPRINT[section.subject].domains.filter(
-    (d) => !filters.domains?.length || filters.domains.includes(d.key),
+  const allowedDomains = Object.entries(weights.domainTargets).filter(
+    ([key]) => !filters.domains?.length || filters.domains.includes(key),
   );
-  const domainQuota = apportion(
-    section.count,
-    Object.fromEntries(allowedDomains.map((d) => [d.key, d.target])) as Record<string, number>,
-  );
+  const domainQuota = apportion(section.count, Object.fromEntries(allowedDomains) as Record<string, number>);
 
   const allowedDifficulties = DIFFICULTIES.filter(
     (d) => !filters.difficulties?.length || filters.difficulties.includes(d),
   );
   const difficultyWeights = Object.fromEntries(
-    allowedDifficulties.map((d) => [d, DIFFICULTY_MIX[d]]),
+    allowedDifficulties.map((d) => [d, weights.difficultyMix[d] ?? 0]),
   ) as Record<Difficulty, number>;
 
   const picked: string[] = [];
@@ -198,6 +218,7 @@ function drawBlueprint(
       const ids = drawFresh(
         sqlite,
         userId,
+        section.examId,
         section.subject,
         { ...filters, domains: [domain], difficulties: [difficulty] },
         n,
@@ -211,6 +232,7 @@ function drawBlueprint(
         ...drawFresh(
           sqlite,
           userId,
+          section.examId,
           section.subject,
           { ...filters, domains: [domain] },
           quota - gotInDomain,
@@ -222,7 +244,7 @@ function drawBlueprint(
 
   if (picked.length < section.count) {
     picked.push(
-      ...drawFresh(sqlite, userId, section.subject, filters, section.count - picked.length, taken()),
+      ...drawFresh(sqlite, userId, section.examId, section.subject, filters, section.count - picked.length, taken()),
     );
   }
   return picked;
@@ -248,8 +270,8 @@ export function drawSection(
   if (section.count <= 0) return [];
 
   const picked = section.blueprint
-    ? drawBlueprint(sqlite, userId, section, exclude)
-    : drawFresh(sqlite, userId, section.subject, section.filters, section.count, exclude);
+    ? drawBlueprint(sqlite, userId, section, section.blueprint, exclude)
+    : drawFresh(sqlite, userId, section.examId, section.subject, section.filters, section.count, exclude);
   if (picked.length >= section.count) return picked;
 
   if (!allowRepeat) {
@@ -257,7 +279,7 @@ export function drawSection(
   }
 
   const shortfall = section.count - picked.length;
-  const pool = buildPoolClause(section.subject, section.filters, [...exclude, ...picked]);
+  const pool = buildPoolClause(section.examId, section.subject, section.filters, [...exclude, ...picked]);
   const repeats = sqlite
     .prepare(
       `SELECT q.id
@@ -285,7 +307,7 @@ export function drawSection(
 
 /**
  * Draw every section for one student, in the order the admin arranged them.
- * Questions stay grouped by subject, mirroring a real TKA sitting.
+ * Questions stay grouped by subject, mirroring a real sitting.
  */
 export function drawForUser(
   sqlite: Database,

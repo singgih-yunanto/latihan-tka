@@ -1,15 +1,17 @@
 import { z } from 'zod';
 import type { AnswerKey, Response } from './question';
-import type { QuestionType, Subject } from './blueprint';
+import { DEFAULT_SCORING, type QuestionType, type ScoringRules, type Subject } from './exam';
 
 /**
- * Scoring for the three TKA question formats.
+ * Scoring for the three question formats, under an exam's rules.
  *
- * - pg            : 1 for correct, 0 otherwise
+ * - pg            : 1 for correct, 0 when blank, minus `wrongPenalty` when wrong
+ *                   (0 for TKA)
  * - pgk_multi     : partial credit, (correct picked - wrong picked) / number of
  *                   keys, clamped at 0 so ticking everything gains nothing
  * - pgk_kategori  : 1/N of a point per statement placed in the right category
  *
+ * With `partialCredit` off, pgk_multi and pgk_kategori are all-or-nothing.
  * Every item is worth at most 1 point, so the formats carry equal weight.
  */
 
@@ -26,13 +28,21 @@ export function scoreItem(
   type: QuestionType,
   answer: AnswerKey,
   response: Response | null,
+  rules: ScoringRules = DEFAULT_SCORING,
 ): ItemScore {
   const pointsMax = 1;
   if (!response) return { points: 0, pointsMax, isCorrect: false };
+  const partial = (points: number, isCorrect: boolean): ItemScore => ({
+    points: rules.partialCredit || isCorrect ? points : 0,
+    pointsMax,
+    isCorrect,
+  });
 
   if (type === 'pg' && answer.kind === 'single' && response.kind === 'single') {
-    const correct = response.choice !== null && response.choice === answer.correct;
-    return { points: correct ? 1 : 0, pointsMax, isCorrect: correct };
+    if (response.choice === null) return { points: 0, pointsMax, isCorrect: false };
+    const correct = response.choice === answer.correct;
+    // "|| 0" keeps a zero penalty from producing -0.
+    return { points: correct ? 1 : -rules.wrongPenalty || 0, pointsMax, isCorrect: correct };
   }
 
   // Grading runs during page render, so a malformed stored response must never
@@ -54,7 +64,7 @@ export function scoreItem(
     const raw = key.size === 0 ? 0 : (hit - miss) / key.size;
     const points = Math.min(1, Math.max(0, raw));
     const isCorrect = hit === key.size && miss === 0;
-    return { points, pointsMax, isCorrect };
+    return partial(points, isCorrect);
   }
 
   if (
@@ -71,7 +81,7 @@ export function scoreItem(
       if (response.picks[statementId] === categoryId) hit += 1;
     }
     const points = hit / entries.length;
-    return { points, pointsMax, isCorrect: hit === entries.length };
+    return partial(points, hit === entries.length);
   }
 
   // The response shape does not match the question type -- treat as unanswered.
@@ -107,8 +117,9 @@ export type AttemptScore = {
   byCompetency: Breakdown[];
 };
 
+/** Never below 0: with negative marking the points can be, the score is not. */
 function percentOf(points: number, pointsMax: number): number {
-  if (pointsMax <= EPSILON) return 0;
+  if (pointsMax <= EPSILON || points <= 0) return 0;
   return Math.round((points / pointsMax) * 1000) / 10;
 }
 

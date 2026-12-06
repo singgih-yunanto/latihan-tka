@@ -8,10 +8,10 @@ export const dynamic = 'force-dynamic';
 export default async function BuatPenugasanPage({
   searchParams,
 }: {
-  searchParams: Promise<{ untuk?: string; latih?: string }>;
+  searchParams: Promise<{ ujian?: string; untuk?: string; latih?: string }>;
 }) {
   const me = await requireUser('admin');
-  const { blueprint, students } = assignmentFormData(me);
+  const { exams, students } = assignmentFormData(me);
   const preset = presetFromSearch(await searchParams);
 
   return (
@@ -26,7 +26,7 @@ export default async function BuatPenugasanPage({
         </p>
       </div>
 
-      <AssignmentForm blueprint={blueprint} users={students} preset={preset} />
+      <AssignmentForm exams={exams} users={students} preset={preset} />
     </div>
   );
 }

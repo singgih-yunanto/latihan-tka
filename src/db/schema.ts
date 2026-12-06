@@ -111,8 +111,28 @@ export const sessions = sqliteTable(
   }),
 );
 
+/**
+ * Ujian (exams): TKA SD and any other test the app runs. Owned by bank:sync,
+ * which copies each content/exams/<id>/exam.json here; read the definition
+ * through getExam/listExams in src/domain/exam.ts, never with a bare JSON.parse.
+ * An exam whose folder disappears is deactivated, never deleted, so its
+ * results keep their labels.
+ */
+export const exams = sqliteTable('exams', {
+  id: text('id').primaryKey(),
+  nama: text('nama').notNull(),
+  definitionJson: text('definition_json').notNull(),
+  urutan: integer('urutan').notNull().default(100),
+  aktif: integer('aktif', { mode: 'boolean' }).notNull().default(true),
+  updatedAt: integer('updated_at').notNull().default(now),
+});
+
+/** Rows made before exams existed all belong to TKA SD. */
+const DEFAULT_EXAM = 'tka-sd';
+
 export const stimuli = sqliteTable('stimuli', {
   id: text('id').primaryKey(),
+  examId: text('exam_id').notNull().default(DEFAULT_EXAM),
   subject: text('subject').notNull(),
   judul: text('judul').notNull(),
   jenisTeks: text('jenis_teks').notNull(),
@@ -127,6 +147,7 @@ export const questions = sqliteTable(
   'questions',
   {
     id: text('id').primaryKey(),
+    examId: text('exam_id').notNull().default(DEFAULT_EXAM),
     subject: text('subject').notNull(),
     contentDomain: text('content_domain').notNull(),
     competency: text('competency').notNull(),
@@ -160,17 +181,31 @@ export const questions = sqliteTable(
       table.type,
     ),
     fingerprintIdx: index('questions_fingerprint_idx').on(table.fingerprint),
+    examPoolIdx: index('questions_exam_pool_idx').on(
+      table.examId,
+      table.subject,
+      table.aktif,
+      table.contentDomain,
+      table.difficulty,
+    ),
   }),
 );
 
 export const assignments = sqliteTable('assignments', {
   id: integer('id').primaryKey({ autoIncrement: true }),
   judul: text('judul').notNull(),
+  /** Every section of an assignment draws from this one exam. */
+  examId: text('exam_id').notNull().default(DEFAULT_EXAM),
   selectionMode: text('selection_mode').notNull().default('random'),
   timingMode: text('timing_mode').notNull().default('proporsional'),
   /** TOTAL time budget for the whole assignment, in seconds. NULL = untimed. */
   durationSeconds: integer('duration_seconds'),
   allowRepeat: integer('allow_repeat', { mode: 'boolean' }).notNull().default(false),
+  /**
+   * The exam's scoring rules frozen at creation, so editing exam.json never
+   * rescores finished work. NULL (older assignments) means the TKA defaults.
+   */
+  scoringJson: text('scoring_json'),
   /** Optional "finish by" date, epoch seconds. Informational: never locks work. */
   dueAt: integer('due_at'),
   /** Who created it, so a parent can only delete their own. */
@@ -222,7 +257,7 @@ export const attempts = sqliteTable(
     /**
      * The type, options and answer key of every drawn item, frozen at draw
      * time. Grading and review read this rather than the live bank, so editing
-     * a key in content/bank never contradicts a score already given.
+     * a key in content/exams never contradicts a score already given.
      * NULL for attempts drawn before this column existed.
      */
     itemSnapshotJson: text('item_snapshot_json'),
@@ -337,6 +372,7 @@ export const appSettings = sqliteTable('app_settings', {
   updatedAt: integer('updated_at').notNull().default(now),
 });
 
+export type ExamRow = typeof exams.$inferSelect;
 export type UserRow = typeof users.$inferSelect;
 export type SessionRow = typeof sessions.$inferSelect;
 export type ParentChildRow = typeof parentChildren.$inferSelect;

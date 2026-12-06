@@ -1,8 +1,9 @@
 # TKA Question Bank Blueprint — Grade 6 Elementary
 
-The rules to follow whenever a new batch of questions is written. The
-machine-readable source of truth is `src/domain/blueprint.ts` — if the two ever
-disagree, the TypeScript file wins and this document must be updated.
+The rules to follow whenever a new batch of TKA SD questions is written. The
+machine-readable source of truth is `exam.json` in this folder — if the two
+ever disagree, `exam.json` wins and this document must be updated. How exams
+in general are defined is in `docs/EXAMS.md`.
 
 > Questions themselves are written in Indonesian. Only this guidance is in
 > English.
@@ -19,7 +20,7 @@ disagree, the TypeScript file wins and this document must be updated.
 > subject to elementary TKA starting 2027, but the BSKAP assessment framework
 > has not been published. The strands below are derived from the IPAS curriculum
 > for grades 4–6. Once the official guidance lands, edit
-> `src/domain/blueprint.ts`; existing questions stay usable because each one is
+> `exam.json`; existing questions stay usable because each one is
 > already tagged with a strand and a competency.
 
 ## 2. Target distribution (120 items per subject)
@@ -101,7 +102,7 @@ Check where the bank currently stands with `npm run bank:stats`.
 
 ## 4. File format
 
-One file per batch, placed in `content/bank/` and named
+One file per batch, placed in `content/exams/tka-sd/bank/` and named
 `<subject>-<strand>-<sequence>.json`.
 
 ```jsonc
@@ -147,7 +148,7 @@ they are database keys shared with the running application.
 ## 5. Adding a batch
 
 ```bash
-# 1. Write the new file under content/bank/
+# 1. Write the new file under content/exams/tka-sd/bank/
 npm run bank:validate     # schema, answer keys, duplicates, SVG safety
 npm run bank:sync         # load into the database (idempotent)
 npm run bank:stats        # see where the bank stands against targets

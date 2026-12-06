@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Database from 'better-sqlite3';
+import { parseExamDefinition, type ExamDefinition } from '../../src/domain/exam';
 
 /** An in-memory database on the current schema, for testing question draws. */
 export function makeTestDb(): Database.Database {
@@ -45,8 +46,29 @@ export function linkParent(
     .run(parentId, studentId);
 }
 
+/** The TKA SD definition as written in content/exams/tka-sd/exam.json. */
+export function tkaExam(): ExamDefinition {
+  const file = path.resolve(process.cwd(), 'content/exams/tka-sd/exam.json');
+  const exam = parseExamDefinition(JSON.parse(fs.readFileSync(file, 'utf8')));
+  if (!exam) throw new Error('content/exams/tka-sd/exam.json does not parse');
+  return exam;
+}
+
+/** Store an exam the way bank:sync does. Defaults to TKA SD. */
+export function seedExam(sqlite: Database.Database, exam: ExamDefinition = tkaExam()): ExamDefinition {
+  sqlite
+    .prepare(
+      `INSERT INTO exams (id, nama, definition_json, urutan, aktif) VALUES (?, ?, ?, ?, ?)
+       ON CONFLICT(id) DO UPDATE SET definition_json = excluded.definition_json, aktif = excluded.aktif`,
+    )
+    .run(exam.id, exam.nama, JSON.stringify(exam), exam.urutan, exam.aktif ? 1 : 0);
+  return exam;
+}
+
 type QuestionSeed = {
   id: string;
+  /** Defaults to tka-sd, the column default. */
+  examId?: string;
   subject: string;
   domain?: string;
   competency?: string;
@@ -70,12 +92,13 @@ export function addQuestion(sqlite: Database.Database, seed: QuestionSeed): stri
   sqlite
     .prepare(
       `INSERT INTO questions
-         (id, subject, content_domain, competency, difficulty, type, stem_md,
+         (id, exam_id, subject, content_domain, competency, difficulty, type, stem_md,
           options_json, answer_json, explanation_md, fingerprint, batch, aktif)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)`,
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)`,
     )
     .run(
       seed.id,
+      seed.examId ?? 'tka-sd',
       seed.subject,
       seed.domain ?? DEFAULT_DOMAIN[seed.subject] ?? 'bilangan',
       seed.competency ?? DEFAULT_COMPETENCY[seed.subject] ?? 'penalaran',
@@ -97,10 +120,11 @@ export function seedQuestions(
   subject: string,
   count: number,
   prefix = subject,
+  examId = 'tka-sd',
 ): string[] {
   const ids: string[] = [];
   for (let i = 0; i < count; i++) {
-    ids.push(addQuestion(sqlite, { id: `${prefix}-${String(i).padStart(3, '0')}`, subject }));
+    ids.push(addQuestion(sqlite, { id: `${prefix}-${String(i).padStart(3, '0')}`, subject, examId }));
   }
   return ids;
 }

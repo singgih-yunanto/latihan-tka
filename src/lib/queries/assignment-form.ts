@@ -3,8 +3,8 @@ import { db, sqlite } from '@/db/client';
 import { users } from '@/db/schema';
 import { assignableStudentIds, type Actor } from '@/domain/access';
 import { countPool } from '@/domain/draw';
-import { BLUEPRINT, SUBJECTS, isSubject, type Subject } from '@/domain/blueprint';
-import type { AssignmentPreset } from '@/components/AssignmentForm';
+import { getExam, listExams, subjectSpec, type Subject } from '@/domain/exam';
+import type { AssignmentPreset, ExamOption } from '@/components/AssignmentForm';
 
 /**
  * Everything the assignment form needs, shared by the admin and parent pages.
@@ -14,18 +14,11 @@ import type { AssignmentPreset } from '@/components/AssignmentForm';
  * would then refuse.
  */
 export function assignmentFormData(actor: Actor) {
-  const blueprint = SUBJECTS.map((subject) => {
-    const spec = BLUEPRINT[subject];
-    return {
-      subject,
-      label: spec.label,
-      provisional: spec.provisional,
-      domains: spec.domains.map((d) => ({ key: d.key, label: d.label })),
-      competencies: spec.competencies.map((c) => ({ key: c.key, label: c.label })),
-      // Drawable items only: retired ones are not counted.
-      tersedia: countPool(sqlite, subject),
-    };
-  });
+  // Only exams that take new work; drawable items only, retired ones are not counted.
+  const exams: ExamOption[] = listExams(sqlite, { activeOnly: true }).map((exam) => ({
+    exam,
+    tersedia: Object.fromEntries(exam.subjects.map((s) => [s.key, countPool(sqlite, exam.id, s.key)])),
+  }));
 
   const ids = assignableStudentIds(sqlite, actor);
   const students =
@@ -38,7 +31,7 @@ export function assignmentFormData(actor: Actor) {
           .orderBy(users.nama)
           .all();
 
-  return { blueprint, students };
+  return { exams, students };
 }
 
 /** Items per strand in a remedial practice built from "Latih bagian terlemah". */
@@ -46,20 +39,26 @@ export const REMEDIAL_PER_STRAND = 5;
 
 /**
  * Reads a pre-filled form from the URL:
- *   ?untuk=12&latih=matematika:bilangan,ipas:energi_gaya
- * Unknown subjects and strands are ignored, so a stale link degrades to an
- * empty form rather than an error.
+ *   ?ujian=tka-sd&untuk=12&latih=matematika:bilangan,ipas:energi_gaya
+ * Unknown exams, subjects and strands are ignored, so a stale link degrades to
+ * an empty form rather than an error. Without `ujian` the strands are read
+ * against TKA SD, which is what links made before exams existed meant.
  */
-export function presetFromSearch(params: { untuk?: string; latih?: string }): AssignmentPreset | undefined {
+export function presetFromSearch(params: {
+  ujian?: string;
+  untuk?: string;
+  latih?: string;
+}): AssignmentPreset | undefined {
   const userId = Number(params.untuk);
+  const exam = getExam(sqlite, params.ujian ?? 'tka-sd');
   const pairs = (params.latih ?? '')
     .split(',')
     .map((pair) => pair.split(':'))
     .filter(
       (pair): pair is [Subject, string] =>
         pair.length === 2 &&
-        isSubject(pair[0]) &&
-        BLUEPRINT[pair[0] as Subject].domains.some((d) => d.key === pair[1]),
+        exam !== null &&
+        Boolean(subjectSpec(exam, pair[0])?.domains.some((d) => d.key === pair[1])),
     );
   if (!Number.isInteger(userId) && pairs.length === 0) return undefined;
 
@@ -69,6 +68,7 @@ export function presetFromSearch(params: { untuk?: string; latih?: string }): As
   }
 
   return {
+    examId: exam?.id,
     judul: pairs.length ? 'Latihan bagian yang masih lemah' : undefined,
     userIds: Number.isInteger(userId) && userId > 0 ? [userId] : undefined,
     sections: [...bySubject.entries()].map(([subject, domains]) => ({

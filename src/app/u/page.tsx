@@ -5,7 +5,7 @@ import { assignmentSections } from '@/db/schema';
 import { requireUser } from '@/lib/auth';
 import { countQuestionsInAttempt, listAttemptsForUser } from '@/lib/attempt';
 import { closeIfExpired } from '@/lib/grading';
-import { SUBJECT_SHORT, type Subject } from '@/domain/blueprint';
+import { examMap, subjectShort } from '@/domain/exam';
 import { displayScore } from '@/domain/scoring';
 import { isRankingEnabled } from '@/domain/settings';
 import { humanizeDuration } from '@/domain/timing';
@@ -45,6 +45,7 @@ export default async function DaftarTugasPage({
   }
   const daftar = listAttemptsForUser(userId);
 
+  const exams = examMap(sqlite);
   const sectionsByAssignment = new Map<number, (typeof assignmentSections.$inferSelect)[]>();
   for (const { assignment } of daftar) {
     if (sectionsByAssignment.has(assignment.id)) continue;
@@ -130,6 +131,7 @@ export default async function DaftarTugasPage({
                       </span>
                     </div>
                     <p className="mt-2 text-sm text-muted">
+                      {exams.size > 1 ? <>{exams.get(assignment.examId)?.nama} &middot; </> : null}
                       {jumlah} soal &middot;{' '}
                       {assignment.durationSeconds
                         ? humanizeDuration(assignment.durationSeconds)
@@ -151,7 +153,7 @@ export default async function DaftarTugasPage({
                           key={section.id}
                           className="rounded-md bg-surface2 px-2 py-1 text-xs text-muted"
                         >
-                          {SUBJECT_SHORT[section.subject as Subject]} {section.jumlahSoal}
+                          {subjectShort(exams.get(assignment.examId), section.subject)} {section.jumlahSoal}
                         </span>
                       ))}
                     </div>

@@ -1,7 +1,7 @@
 import { and, desc, eq, inArray, type SQL } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import { assignments, attempts, users } from '@/db/schema';
-import type { Subject } from '@/domain/blueprint';
+import { examMap, listExams } from '@/domain/exam';
 import { parseIdList } from '@/domain/question';
 import { parseBreakdown } from '@/domain/scoring';
 import { APP_TIMEZONE } from '@/lib/ui';
@@ -65,6 +65,7 @@ export function buildResultsCsv(scope: number[] | null, assignmentId: number | n
       submittedAt: attempts.submittedAt,
       dueAt: assignments.dueAt,
       breakdown: attempts.scoreBreakdownJson,
+      examId: assignments.examId,
     })
     .from(attempts)
     .innerJoin(assignments, eq(attempts.assignmentId, assignments.id))
@@ -73,8 +74,15 @@ export function buildResultsCsv(scope: number[] | null, assignmentId: number | n
     .orderBy(desc(attempts.id))
     .all();
 
+  // One score column per subject key across every exam, in display order. Keys
+  // are scoped per exam, so two exams sharing "matematika" share the column;
+  // the ujian column tells them apart.
+  const subjectKeys = [...new Set(listExams(sqlite).flatMap((exam) => exam.subjects.map((s) => s.key)))];
+  const exams = examMap(sqlite);
+
   const header = [
     'murid',
+    'ujian',
     'penugasan',
     'status',
     'jumlah_soal',
@@ -85,12 +93,10 @@ export function buildResultsCsv(scope: number[] | null, assignmentId: number | n
     'mulai',
     'selesai',
     'tenggat',
-    'nilai_bahasa_indonesia',
-    'nilai_matematika',
-    'nilai_ipas',
+    ...subjectKeys.map((key) => `nilai_${key}`),
   ];
 
-  const nilaiMapel = (json: string | null, subject: Subject): string => {
+  const nilaiMapel = (json: string | null, subject: string): string => {
     const found = parseBreakdown(json).bySubject.find((item) => item.key === subject);
     return found ? String(found.percent) : '';
   };
@@ -100,6 +106,7 @@ export function buildResultsCsv(scope: number[] | null, assignmentId: number | n
     lines.push(
       [
         row.nama,
+        exams.get(row.examId)?.nama ?? row.examId,
         row.judul,
         row.status,
         parseIdList(row.questionOrderJson).length,
@@ -110,9 +117,7 @@ export function buildResultsCsv(scope: number[] | null, assignmentId: number | n
         localTimestamp(row.startedAt),
         localTimestamp(row.submittedAt),
         localTimestamp(row.dueAt),
-        nilaiMapel(row.breakdown, 'bahasa_indonesia'),
-        nilaiMapel(row.breakdown, 'matematika'),
-        nilaiMapel(row.breakdown, 'ipas'),
+        ...subjectKeys.map((key) => nilaiMapel(row.breakdown, key)),
       ]
         .map(csvCell)
         .join(','),

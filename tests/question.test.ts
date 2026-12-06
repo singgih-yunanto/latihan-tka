@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { bankQuestionSchema, numericValueOf } from '../src/domain/question';
+import { bankQuestionSchema, examQuestionIssues, numericValueOf } from '../src/domain/question';
+import { tkaExam } from './helpers/testDb';
 
 describe('numeric value of an option', () => {
   it('reads Indonesian-style numbers', () => {
@@ -81,7 +82,7 @@ describe('question item validation', () => {
     expect(hasil.success).toBe(false);
   });
 
-  it('rejects a strand the blueprint does not know', () => {
+  it('rejects a strand the exam does not know', () => {
     const hasil = bankQuestionSchema.safeParse({
       ...base,
       domain: 'trigonometri',
@@ -92,7 +93,11 @@ describe('question item validation', () => {
       ],
       answer: 'a',
     });
-    expect(hasil.success).toBe(false);
+    // The shape is fine; the strand is wrong only for this exam.
+    expect(hasil.success).toBe(true);
+    expect(examQuestionIssues(tkaExam(), hasil.data!)).toEqual([
+      expect.stringContaining('unknown strand "trigonometri"'),
+    ]);
   });
 
   it('rejects a pgk_multi key covering every option', () => {

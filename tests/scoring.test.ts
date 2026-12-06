@@ -123,3 +123,40 @@ describe('attempt score aggregation', () => {
     expect(score).toMatchObject({ points: 0, pointsMax: 0, percent: 0 });
   });
 });
+
+describe("an exam's own scoring rules", () => {
+  const strict = { partialCredit: false, wrongPenalty: 0.25 };
+
+  it('takes points off a wrong pg answer, but not a blank one', () => {
+    expect(scoreItem('pg', single, { kind: 'single', choice: 'a' }, strict)).toMatchObject({
+      points: -0.25,
+      isCorrect: false,
+    });
+    expect(scoreItem('pg', single, { kind: 'single', choice: null }, strict).points).toBe(0);
+    expect(scoreItem('pg', single, null, strict).points).toBe(0);
+    expect(scoreItem('pg', single, { kind: 'single', choice: 'b' }, strict).points).toBe(1);
+  });
+
+  it('makes complex formats all-or-nothing without partial credit', () => {
+    expect(scoreItem('pgk_multi', multi, { kind: 'multi', choices: ['a'] }, strict).points).toBe(0);
+    expect(scoreItem('pgk_multi', multi, { kind: 'multi', choices: ['a', 'c'] }, strict).points).toBe(1);
+    const picks = { s1: 'benar', s2: 'salah', s3: 'benar', s4: 'benar' };
+    expect(scoreItem('pgk_kategori', kategori, { kind: 'kategori', picks }, strict).points).toBe(0);
+  });
+
+  it('never reports a negative score', () => {
+    const wrong = (questionId: string): ScoredItem => ({
+      questionId,
+      subject: 'matematika',
+      domain: 'bilangan',
+      competency: 'penalaran',
+      points: -0.25,
+      pointsMax: 1,
+      isCorrect: false,
+    });
+    const score = scoreAttempt([wrong('q1'), wrong('q2')]);
+    expect(score.points).toBe(-0.5);
+    expect(score.percent).toBe(0);
+    expect(score.bySubject[0].percent).toBe(0);
+  });
+});

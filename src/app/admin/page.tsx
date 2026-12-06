@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import { and, count, desc, eq, sql } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import { assignments, attempts, questions, users } from '@/db/schema';
-import { BLUEPRINT, SUBJECTS, SUBJECT_LABEL } from '@/domain/blueprint';
+import { listExams } from '@/domain/exam';
 import { displayScore } from '@/domain/scoring';
 import { formatDateTime, scoreTone } from '@/lib/ui';
 import { requireUser } from '@/lib/auth';
@@ -18,18 +18,25 @@ export default async function AdminDashboardPage() {
     .where(and(eq(users.aktif, true), eq(users.role, 'student')))
     .get()?.n ?? 0;
 
-  const bankPerMapel = SUBJECTS.map((subject) => ({
-    subject,
-    label: SUBJECT_LABEL[subject],
-    target: BLUEPRINT[subject].bankTarget,
-    provisional: BLUEPRINT[subject].provisional,
-    jumlah:
-      db
-        .select({ n: count() })
-        .from(questions)
-        .where(and(eq(questions.subject, subject), eq(questions.aktif, true)))
-        .get()?.n ?? 0,
-  }));
+  // Coverage of every exam that takes new work; its name prefixes the subject
+  // once there is more than one.
+  const exams = listExams(sqlite, { activeOnly: true });
+  const bankPerMapel = exams.flatMap((exam) =>
+    exam.subjects.map((spec) => ({
+      key: `${exam.id}:${spec.key}`,
+      label: exams.length > 1 ? `${exam.nama} · ${spec.label}` : spec.label,
+      target: spec.bankTarget,
+      provisional: spec.provisional,
+      jumlah:
+        db
+          .select({ n: count() })
+          .from(questions)
+          .where(
+            and(eq(questions.examId, exam.id), eq(questions.subject, spec.key), eq(questions.aktif, true)),
+          )
+          .get()?.n ?? 0,
+    })),
+  );
 
   const totalBank = bankPerMapel.reduce((sum, item) => sum + item.jumlah, 0);
   const totalTarget = bankPerMapel.reduce((sum, item) => sum + item.target, 0);
@@ -77,7 +84,7 @@ export default async function AdminDashboardPage() {
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold">Dashboard</h1>
-          <p className="mt-1 text-sm text-muted">Ringkasan latihan TKA.</p>
+          <p className="mt-1 text-sm text-muted">Ringkasan latihan.</p>
         </div>
         <Link
           href="/admin/penugasan/baru"
@@ -110,9 +117,9 @@ export default async function AdminDashboardPage() {
         </div>
         <ul className="space-y-4">
           {bankPerMapel.map((item) => {
-            const persen = Math.min(100, Math.round((item.jumlah / item.target) * 100));
+            const persen = item.target > 0 ? Math.min(100, Math.round((item.jumlah / item.target) * 100)) : 100;
             return (
-              <li key={item.subject}>
+              <li key={item.key}>
                 <div className="mb-1.5 flex items-baseline justify-between gap-2 text-sm">
                   <span className="font-medium">
                     {item.label}
@@ -138,7 +145,7 @@ export default async function AdminDashboardPage() {
         </ul>
         {totalBank < totalTarget ? (
           <p className="mt-4 rounded-xl bg-surface2 p-3 text-sm text-muted">
-            Bank soal belum penuh. Tambah file batch baru di <code className="rounded bg-surface px-1.5 py-0.5">content/bank/</code>, lalu jalankan{' '}
+            Bank soal belum penuh. Tambah file batch baru di <code className="rounded bg-surface px-1.5 py-0.5">content/exams/&lt;ujian&gt;/bank/</code>, lalu jalankan{' '}
             <code className="rounded bg-surface px-1.5 py-0.5">npm run bank:sync</code>.
           </p>
         ) : null}

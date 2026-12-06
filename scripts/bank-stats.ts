@@ -1,17 +1,13 @@
-import {
-  BLUEPRINT,
-  DIFFICULTIES,
-  DIFFICULTY_MIX,
-  QUESTION_TYPES,
-  SUBJECTS,
-  SUBJECT_LABEL,
-  TYPE_MIX,
-  type Subject,
-} from '../src/domain/blueprint';
+import { DIFFICULTIES, QUESTION_TYPES, difficultyMixOf, typeMixOf } from '../src/domain/exam';
 import { allQuestions, validateBank } from './bank-lib';
 import type { BankQuestion } from '../src/domain/question';
 
-/** Report question bank coverage against the blueprint targets. */
+/**
+ * Report question bank coverage against each exam's targets.
+ *
+ *   npm run bank:stats                  # every exam
+ *   npm run bank:stats -- --ujian tka-sd
+ */
 
 function bar(actual: number, target: number, width = 22): string {
   if (target <= 0) return '';
@@ -29,81 +25,93 @@ function hasFigure(q: BankQuestion): boolean {
 }
 
 function main() {
-  const { files, issues } = validateBank();
-  const questions = allQuestions(files).map(({ question }) => question);
+  const flag = process.argv.indexOf('--ujian');
+  const only = flag >= 0 ? process.argv[flag + 1] : undefined;
 
+  const { exams, files, issues } = validateBank();
   if (issues.length > 0) {
     console.log(`Note: ${issues.length} problem(s) outstanding (run npm run bank:validate).\n`);
   }
-
-  const grandTotal = questions.length;
-  const grandTarget = SUBJECTS.reduce((sum, s) => sum + BLUEPRINT[s].bankTarget, 0);
-  console.log(`TKA QUESTION BANK -- ${grandTotal}/${grandTarget} items\n`);
-
-  for (const subject of SUBJECTS) {
-    const spec = BLUEPRINT[subject];
-    const mine = questions.filter((q) => q.subject === subject);
-    const tag = spec.provisional ? ' (provisional blueprint)' : '';
-
-    console.log(
-      `${SUBJECT_LABEL[subject].toUpperCase()}${tag}  ${mine.length}/${spec.bankTarget}  ${bar(mine.length, spec.bankTarget)}`,
-    );
-
-    console.log('  Strands:');
-    for (const domain of spec.domains) {
-      const n = mine.filter((q) => q.domain === domain.key).length;
-      const flag = n >= domain.target ? ' ' : '!';
-      console.log(
-        `   ${flag} ${domain.label.padEnd(32)} ${String(n).padStart(3)}/${String(domain.target).padEnd(3)} ${bar(n, domain.target)}`,
-      );
-    }
-
-    console.log('  Competencies:');
-    for (const competency of spec.competencies) {
-      const n = mine.filter((q) => q.competency === competency.key).length;
-      const share = mine.length > 0 ? Math.round((n / mine.length) * 100) : 0;
-      console.log(`     ${competency.label.padEnd(32)} ${String(n).padStart(3)}  (${share}%)`);
-    }
-
-    console.log('  Formats:');
-    for (const type of QUESTION_TYPES) {
-      const n = mine.filter((q) => q.type === type).length;
-      const target = Math.round(spec.bankTarget * TYPE_MIX[type]);
-      console.log(`     ${type.padEnd(32)} ${String(n).padStart(3)}/${String(target).padEnd(3)}`);
-    }
-
-    console.log('  Difficulty:');
-    for (const difficulty of DIFFICULTIES) {
-      const n = mine.filter((q) => q.difficulty === difficulty).length;
-      const target = Math.round(spec.bankTarget * DIFFICULTY_MIX[difficulty]);
-      console.log(`     ${difficulty.padEnd(32)} ${String(n).padStart(3)}/${String(target).padEnd(3)}`);
-    }
-
-    const bergambar = mine.filter(hasFigure).length;
-    const persen = mine.length > 0 ? Math.round((bergambar / mine.length) * 100) : 0;
-    console.log(`  With figures: ${bergambar}/${mine.length} (${persen}%)`);
-    console.log('');
+  const chosen = exams.filter((e) => !only || e.definition.id === only);
+  if (chosen.length === 0) {
+    console.error(`No exam "${only}". Known: ${exams.map((e) => e.definition.id).join(', ')}`);
+    process.exit(1);
   }
 
-  const stimuli = files.flatMap((f) => f.data.stimuli);
-  console.log(`Stimuli (reading passages): ${stimuli.length}`);
+  for (const { definition: exam } of chosen) {
+    const examFiles = files.filter((f) => f.examId === exam.id);
+    const questions = allQuestions(examFiles).map(({ question }) => question);
+    const typeMix = typeMixOf(exam);
+    const difficultyMix = difficultyMixOf(exam);
 
-  const kurang: string[] = [];
-  for (const subject of SUBJECTS) {
-    const mine = questions.filter((q) => q.subject === subject);
-    for (const domain of BLUEPRINT[subject as Subject].domains) {
-      const n = mine.filter((q) => q.domain === domain.key).length;
-      if (n < domain.target) {
-        kurang.push(`${SUBJECT_LABEL[subject]} / ${domain.label}: ${domain.target - n} short`);
+    const grandTarget = exam.subjects.reduce((sum, s) => sum + s.bankTarget, 0);
+    const status = exam.aktif ? '' : ' (inactive)';
+    console.log(`${exam.nama.toUpperCase()} [${exam.id}]${status} -- ${questions.length}/${grandTarget} items\n`);
+
+    for (const spec of exam.subjects) {
+      const mine = questions.filter((q) => q.subject === spec.key);
+      const tag = spec.provisional ? ' (provisional blueprint)' : '';
+
+      console.log(
+        `${spec.label.toUpperCase()}${tag}  ${mine.length}/${spec.bankTarget}  ${bar(mine.length, spec.bankTarget)}`,
+      );
+
+      console.log('  Strands:');
+      for (const domain of spec.domains) {
+        const n = mine.filter((q) => q.domain === domain.key).length;
+        const mark = n >= domain.target ? ' ' : '!';
+        console.log(
+          `   ${mark} ${domain.label.padEnd(32)} ${String(n).padStart(3)}/${String(domain.target).padEnd(3)} ${bar(n, domain.target)}`,
+        );
+      }
+
+      console.log('  Competencies:');
+      for (const competency of spec.competencies) {
+        const n = mine.filter((q) => q.competency === competency.key).length;
+        const share = mine.length > 0 ? Math.round((n / mine.length) * 100) : 0;
+        console.log(`     ${competency.label.padEnd(32)} ${String(n).padStart(3)}  (${share}%)`);
+      }
+
+      console.log('  Formats:');
+      for (const type of QUESTION_TYPES) {
+        if (!exam.questionTypes.includes(type)) continue;
+        const n = mine.filter((q) => q.type === type).length;
+        const target = Math.round(spec.bankTarget * typeMix[type]);
+        console.log(`     ${type.padEnd(32)} ${String(n).padStart(3)}/${String(target).padEnd(3)}`);
+      }
+
+      console.log('  Difficulty:');
+      for (const difficulty of DIFFICULTIES) {
+        const n = mine.filter((q) => q.difficulty === difficulty).length;
+        const target = Math.round(spec.bankTarget * difficultyMix[difficulty]);
+        console.log(`     ${difficulty.padEnd(32)} ${String(n).padStart(3)}/${String(target).padEnd(3)}`);
+      }
+
+      const bergambar = mine.filter(hasFigure).length;
+      const persen = mine.length > 0 ? Math.round((bergambar / mine.length) * 100) : 0;
+      console.log(`  With figures: ${bergambar}/${mine.length} (${persen}%)`);
+      console.log('');
+    }
+
+    const stimuli = examFiles.flatMap((f) => f.data.stimuli);
+    console.log(`Stimuli (reading passages): ${stimuli.length}`);
+
+    const kurang: string[] = [];
+    for (const spec of exam.subjects) {
+      const mine = questions.filter((q) => q.subject === spec.key);
+      for (const domain of spec.domains) {
+        const n = mine.filter((q) => q.domain === domain.key).length;
+        if (n < domain.target) kurang.push(`${spec.label} / ${domain.label}: ${domain.target - n} short`);
       }
     }
-  }
 
-  if (kurang.length > 0) {
-    console.log('\nStill short of target:');
-    for (const line of kurang) console.log(`  - ${line}`);
-  } else {
-    console.log('\nEvery strand meets its blueprint target.');
+    if (kurang.length > 0) {
+      console.log('\nStill short of target:');
+      for (const line of kurang) console.log(`  - ${line}`);
+    } else {
+      console.log('\nEvery strand meets its target.');
+    }
+    console.log('');
   }
 }
 

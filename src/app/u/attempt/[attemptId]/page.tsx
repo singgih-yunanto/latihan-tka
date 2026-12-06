@@ -5,7 +5,7 @@ import { loadAttemptView } from '@/lib/attempt';
 import { startAttempt } from '@/actions/attempt';
 import { requireUser } from '@/lib/auth';
 import { closeIfExpired } from '@/lib/grading';
-import { SUBJECT_LABEL, type Subject } from '@/domain/blueprint';
+import { subjectLabel, type Subject } from '@/domain/exam';
 import { humanizeDuration, remainingSeconds } from '@/domain/timing';
 
 export const dynamic = 'force-dynamic';
@@ -73,7 +73,7 @@ export default async function AttemptPage({
           <ul className="mt-4 space-y-1.5 text-left text-sm text-muted">
             {[...perMapel.entries()].map(([subject, jumlah]) => (
               <li key={subject} className="flex justify-between rounded-lg bg-surface2 px-3 py-2">
-                <span>{SUBJECT_LABEL[subject]}</span>
+                <span>{subjectLabel(view.exam, subject)}</span>
                 <span className="font-semibold">{jumlah} soal</span>
               </li>
             ))}

@@ -77,6 +77,10 @@ device.
 
 **Admin → Penugasan → Buat penugasan**
 
+When more than one exam (*ujian*) is active, the form starts with an **Ujian**
+choice. Every subject in an assignment comes from that one exam, so switching it
+resets the question mix. With only TKA SD active the choice is hidden.
+
 ### 1. Question mix per subject
 
 Set the number of questions for each subject. A subject left at `0` is not
@@ -84,17 +88,17 @@ included. For example Bahasa Indonesia 10, Matematika 15, IPAS 5 → 30 question
 total.
 
 The arrows on the left of each row control the order of the question blocks the
-student will see. There are also quick presets, including **TKA penuh** (30
-questions per subject).
+student will see. There are also quick presets, including a full paper of the
+exam (**TKA SD penuh**: 30 questions per subject).
 
 The **Filter** button on each row restricts the draw to particular strands,
 competencies, question formats or difficulty levels. This is useful for drilling
 one specific weakness, for example Geometri & Pengukuran only. With nothing
 ticked, everything is eligible.
 
-**Komposisi seperti TKA asli** (on by default) shapes each student's draw like a
-real paper: strands in proportion to the blueprint targets, and difficulty at
-30% easy, 50% medium, 20% hard within each strand. Where the bank runs short in
+**Komposisi seperti TKA SD asli** (named after the chosen exam; on by default) shapes each student's draw like a
+real paper: strands in proportion to the exam's targets, and difficulty following
+its mix (for TKA SD 30% easy, 50% medium, 20% hard) within each strand. Where the bank runs short in
 one cell the gap is filled from the same strand, then from the whole subject.
 Turn it off for a purely random draw.
 
@@ -113,7 +117,7 @@ subject. Students divide the time as they see fit.
 
 | Mode | Meaning |
 |---|---|
-| **Proporsional TKA** | 150 seconds per question, matching the real exam (30 questions = 75 minutes). 30 questions → 1 h 15 min; 90 questions → 3 h 45 min |
+| **Sesuai ujian** | The pace of the real exam, per subject. For TKA SD that is 150 seconds per question (30 questions = 75 minutes): 30 questions → 1 h 15 min; 90 questions → 3 h 45 min. Another exam uses its own pace, set in its `exam.json` |
 | **Atur sendiri** | Enter a number of minutes for the whole assignment |
 | **Tanpa batas waktu** | No countdown |
 
@@ -145,11 +149,13 @@ have already been given.
 
 ## Adding questions to the bank
 
-The question bank lives as JSON files in `content/bank/`. Adding to it happens
-by writing a new batch file there, not through the admin panel.
+The question bank lives as JSON files, one folder per exam:
+`content/exams/tka-sd/bank/` for TKA SD. Adding to it happens by writing a new
+batch file there, not through the admin panel. Adding a whole new exam is
+described in `docs/EXAMS.md`.
 
 Each batch is one file named `<subject>-<strand>-<seq>.json`, for example
-`mtk-data-03.json`. Write it following `docs/BLUEPRINT-TKA.md` (taxonomy, target
+`mtk-data-03.json`. Write it following `content/exams/tka-sd/BLUEPRINT.md` (taxonomy, target
 distribution, authoring rules, file format) and `docs/FIGURE-GUIDE.md` (inline
 SVG figures). Then run the checks:
 
@@ -204,7 +210,7 @@ student has seen the key and the explanations.
 
 Under every question, on this page and on the student's own results page, a
 **Laporkan soal ini** link sends a note to **Admin → Bank soal** (a wrong key, a
-typo, a figure that does not match). Fix the item in `content/bank/` and run
+typo, a figure that does not match). Fix the item in its `content/exams/<ujian>/bank/` file and run
 `npm run bank:sync`, or press **Tarik dari undian** to stop it being drawn. A
 withdrawn item stays withdrawn across deploys and syncs. Scores already given
 never change either way: each attempt keeps its own frozen copy of the options
@@ -239,9 +245,12 @@ theirs, and students through the **Peringkat** link on their task list.
 - **Score.** Each child's score is their pooled result over every finished
   assignment: total points earned over total points possible. A short quiz
   therefore counts for less than a full tryout.
-- **Tabs.** There are tabs for all subjects and for each subject, and a toggle
-  between the last 30 days and all time.
-- **Minimum.** A child needs at least 20 answered questions in the chosen tab to
+- **One board per exam.** Scores from different exams are never mixed. When
+  more than one exam has work to show, a row of exam tabs comes first.
+- **Tabs.** Within an exam there are tabs for all its subjects and for each
+  subject, and a toggle between the last 30 days and all time.
+- **Minimum.** A child needs at least 20 answered questions (TKA SD; another
+  exam can set its own minimum) in the chosen tab to
   be ranked. Until then they appear under **Belum cukup soal** with a count such
   as 12/20.
 - **Ties.** Children with equal scores share a place, so the order runs 1, 1, 3.
@@ -282,6 +291,6 @@ addition of a science subject to elementary TKA from 2027, but the official
 assessment framework has not been published. Until it is, the IPAS strands here
 are derived from the IPAS curriculum for grades 4–6.
 
-When the official guidance is released, editing `src/domain/blueprint.ts` is
-enough. Existing questions stay usable because each one already carries its
+When the official guidance is released, editing
+`content/exams/tka-sd/exam.json` is enough. Existing questions stay usable because each one already carries its
 strand and competency tags.

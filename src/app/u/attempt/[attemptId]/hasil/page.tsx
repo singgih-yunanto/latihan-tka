@@ -3,12 +3,7 @@ import { notFound, redirect } from 'next/navigation';
 import { ItemExplanation } from '@/components/ItemExplanation';
 import { loadAttemptView, loadReviewExtras } from '@/lib/attempt';
 import { requireUser } from '@/lib/auth';
-import {
-  SUBJECT_LABEL,
-  competencyLabel,
-  domainLabel,
-  type Subject,
-} from '@/domain/blueprint';
+import { competencyLabel, domainLabel, subjectLabel, type Subject } from '@/domain/exam';
 import { displayScore, parseBreakdown, type Breakdown } from '@/domain/scoring';
 import { humanizeDuration } from '@/domain/timing';
 import { scoreTone } from '@/lib/ui';
@@ -72,7 +67,7 @@ export default async function HasilPage({
       const [subject, key] = item.key.split(':') as [Subject, string];
       return {
         ...item,
-        label: `${kind === 'domain' ? domainLabel(subject, key) : competencyLabel(subject, key)}`,
+        label: `${kind === 'domain' ? domainLabel(view.exam, subject, key) : competencyLabel(view.exam, subject, key)}`,
       };
     });
 
@@ -98,7 +93,7 @@ export default async function HasilPage({
         <section className="mb-6 grid gap-3 sm:grid-cols-3">
           {breakdown.bySubject.map((item) => (
             <div key={item.key} className="rounded-2xl border border-line bg-surface p-4 text-center">
-              <p className="text-xs text-muted">{SUBJECT_LABEL[item.key as Subject] ?? item.key}</p>
+              <p className="text-xs text-muted">{subjectLabel(view.exam, item.key)}</p>
               <p className={`mt-1 text-2xl font-bold ${scoreTone(item.percent)}`}>
                 {displayScore(item.percent)}
               </p>

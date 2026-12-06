@@ -7,7 +7,7 @@ import { saveAnswer, setFlagged, submitAttempt } from '@/actions/attempt';
 import { emptyResponse, isAnswered, type Response } from '@/domain/question';
 import { formatDuration } from '@/domain/timing';
 import type { RunnerQuestion } from '@/lib/attempt';
-import { SUBJECT_BADGE } from '@/lib/ui';
+import { subjectBadge } from '@/lib/ui';
 
 /**
  * The question-working screen.
@@ -430,7 +430,7 @@ export function AttemptRunner({
           <section>
             <div className="mb-3 flex flex-wrap items-center gap-2">
               <span
-                className={`rounded-md px-2 py-1 text-xs font-semibold ${SUBJECT_BADGE[current.subject]}`}
+                className={`rounded-md px-2 py-1 text-xs font-semibold ${subjectBadge(current.subject)}`}
               >
                 {current.subjectLabel}
               </span>

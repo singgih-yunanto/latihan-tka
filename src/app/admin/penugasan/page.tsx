@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { revalidatePath } from 'next/cache';
 import { desc, eq, sql } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import { assignmentSections, assignments, attempts } from '@/db/schema';
 import { deleteAssignment } from '@/actions/assignment';
-import { SUBJECT_SHORT, type Subject } from '@/domain/blueprint';
+import { examMap, subjectShort } from '@/domain/exam';
 import { TIMING_MODE_LABEL, humanizeDuration, type TimingMode } from '@/domain/timing';
 import { formatDateTime, sectionDrawLabel } from '@/lib/ui';
 import { requireUser } from '@/lib/auth';
@@ -27,6 +27,7 @@ export default async function DaftarPenugasanPage() {
     .orderBy(desc(assignments.id))
     .all();
 
+  const exams = examMap(sqlite);
   const sectionsByAssignment = new Map<number, (typeof assignmentSections.$inferSelect)[]>();
   for (const { assignment } of daftar) {
     sectionsByAssignment.set(
@@ -82,6 +83,7 @@ export default async function DaftarPenugasanPage() {
                   <div className="min-w-0">
                     <h2 className="font-semibold break-words">{assignment.judul}</h2>
                     <p className="mt-1 text-sm text-muted">
+                      {exams.size > 1 ? <>{exams.get(assignment.examId)?.nama ?? assignment.examId} &middot; </> : null}
                       {formatDateTime(assignment.createdAt)} &middot; {totalSoal} soal &middot;{' '}
                       {assignment.durationSeconds
                         ? humanizeDuration(assignment.durationSeconds)
@@ -96,7 +98,7 @@ export default async function DaftarPenugasanPage() {
                           key={section.id}
                           className="rounded-md bg-surface2 px-2 py-1 text-xs text-muted"
                         >
-                          {SUBJECT_SHORT[section.subject as Subject]} {section.jumlahSoal}
+                          {subjectShort(exams.get(assignment.examId), section.subject)} {section.jumlahSoal}
                           {sectionDrawLabel(section.filtersJson)}
                         </span>
                       ))}

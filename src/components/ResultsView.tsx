@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { desc, eq, inArray } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import { assignments, attempts, users } from '@/db/schema';
 import { countQuestionsInAttempt } from '@/lib/attempt';
 import { closeExpiredFor } from '@/lib/grading';
 import { PrintButton } from '@/components/PrintButton';
+import { examMap } from '@/domain/exam';
 import { displayScore } from '@/domain/scoring';
 import { humanizeDuration } from '@/domain/timing';
 import { STATUS_CLASS, STATUS_LABEL, formatDateTime, scoreTone } from '@/lib/ui';
@@ -47,6 +48,10 @@ export function ResultsView({ scope, basePath, penugasan, murid, showExport = tr
           .where(scope === null ? undefined : inArray(attempts.userId, scope))
           .orderBy(desc(attempts.id))
           .all();
+
+  // The exam name only earns its space once there is more than one.
+  const exams = examMap(sqlite);
+  const examName = (id: string) => (exams.size > 1 ? (exams.get(id)?.nama ?? id) : null);
 
   const filterPenugasan = penugasan ? Number(penugasan) : null;
   const filterMurid = murid ? Number(murid) : null;
@@ -146,7 +151,12 @@ export function ResultsView({ scope, basePath, penugasan, murid, showExport = tr
                   <div className="flex items-start gap-3">
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold break-words">{user.nama}</p>
-                      <p className="mt-0.5 text-sm break-words">{assignment.judul}</p>
+                      <p className="mt-0.5 text-sm break-words">
+                        {examName(assignment.examId) ? (
+                          <span className="text-muted">{examName(assignment.examId)} · </span>
+                        ) : null}
+                        {assignment.judul}
+                      </p>
                     </div>
                     {attempt.status === 'selesai' ? (
                       <span className={`shrink-0 text-xl font-bold ${scoreTone(attempt.scorePercent ?? 0)}`}>
@@ -189,6 +199,7 @@ export function ResultsView({ scope, basePath, penugasan, murid, showExport = tr
                     <td className="p-3">
                       <span className="block max-w-[16rem] truncate">{assignment.judul}</span>
                       <span className="text-xs text-muted">
+                        {examName(assignment.examId) ? `${examName(assignment.examId)} · ` : ''}
                         {countQuestionsInAttempt(attempt)} soal
                       </span>
                     </td>

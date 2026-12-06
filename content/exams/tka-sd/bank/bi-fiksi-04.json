@@ -1,0 +1,178 @@
+{
+  "batch": "bi-fiksi-04",
+  "note": "Bahasa Indonesia - Teks fiksi: atmosphere, figure of speech, idioms, proverbs, similar real-life events (Erlangga pattern gap)",
+  "stimuli": [
+    {
+      "id": "bi-stim-0063",
+      "subject": "bahasa_indonesia",
+      "title": "Lomba Perahu Hias",
+      "textType": "teks_fiksi",
+      "body": "Pagi itu, tepian Sungai Musi masih lengang. Kabut tipis menyelimuti air, dan perahu-perahu hias tertambat diam di dermaga. Hanya terdengar kecipak air yang menepuk-nepuk tiang kayu.\n\nBima dan teman-temannya dari Kampung Ilir sudah dua minggu menyiapkan perahu berbentuk ikan belida. Bima memang ringan tangan. Ia selalu datang paling awal untuk membantu mengecat dan memasang hiasan. Sebaliknya, Doni, ketua regu kampung sebelah, sempat besar kepala karena perahunya menjadi juara tahun lalu.\n\nMenjelang siang, suasana berubah. Ribuan penonton memadati tepian sungai. Bunyi gendang bertalu-talu, dan sorak-sorai menggema dari segala arah. Matahari tersenyum cerah di atas kepala.\n\nTiba-tiba, layar perahu Doni robek tersangkut tiang dermaga. Doni panik, wajahnya pucat. Tanpa ragu, Bima mengambil benang dan kain cadangan dari perahunya, lalu ikut menjahit layar itu bersama teman-temannya. Lima menit kemudian, layar sudah terpasang lagi.\n\nPerahu ikan belida akhirnya hanya meraih juara kedua, tetapi Bima tidak kecewa. Doni menyalaminya erat. \"Terima kasih, Bima. Tahun depan, kita menghias perahu bersama-sama, ya,\" katanya. Sejak hari itu, kedua kampung selalu bergotong royong menyiapkan lomba."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-fik-0060",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0063",
+      "stem": "Suasana tepian sungai pada pagi hari sebelum lomba dimulai adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sepi dan tenang"
+        },
+        {
+          "id": "b",
+          "text": "ramai dan meriah"
+        },
+        {
+          "id": "c",
+          "text": "tegang dan mencekam"
+        },
+        {
+          "id": "d",
+          "text": "sedih dan haru"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Paragraf pertama menyebut tepian sungai masih lengang, kabut menyelimuti air, dan hanya terdengar kecipak air. Semua itu menggambarkan suasana sepi dan tenang. Suasana ramai dan meriah baru muncul menjelang siang."
+    },
+    {
+      "id": "bi-fik-0061",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0063",
+      "stem": "Majas yang digunakan pada kalimat \"Matahari tersenyum cerah di atas kepala\" adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "personifikasi"
+        },
+        {
+          "id": "b",
+          "text": "hiperbola"
+        },
+        {
+          "id": "c",
+          "text": "metafora"
+        },
+        {
+          "id": "d",
+          "text": "simile"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Majas personifikasi menggambarkan benda mati seolah-olah dapat berbuat seperti manusia. Matahari digambarkan *tersenyum*, padahal hanya manusia yang dapat tersenyum. Hiperbola melebih-lebihkan sesuatu, sedangkan simile membandingkan dengan kata *seperti* atau *bagai*."
+    },
+    {
+      "id": "bi-fik-0062",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0063",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang makna ungkapan dalam cerita berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Ungkapan *ringan tangan* pada cerita berarti suka menolong."
+        },
+        {
+          "id": "s2",
+          "text": "Ungkapan *besar kepala* berarti mudah marah."
+        },
+        {
+          "id": "s3",
+          "text": "Ungkapan *besar kepala* menggambarkan sikap sombong."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar"
+      },
+      "explanation": "Dalam cerita, Bima disebut *ringan tangan* karena selalu datang paling awal untuk membantu, jadi artinya suka menolong. *Besar kepala* berarti sombong; Doni merasa hebat karena juara tahun lalu. Orang yang mudah marah biasa disebut *naik darah*, bukan besar kepala."
+    },
+    {
+      "id": "bi-fik-0063",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0063",
+      "stem": "Peribahasa yang paling sesuai untuk menggambarkan sikap kedua kampung di akhir cerita adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berat sama dipikul, ringan sama dijinjing"
+        },
+        {
+          "id": "b",
+          "text": "air beriak tanda tak dalam"
+        },
+        {
+          "id": "c",
+          "text": "bagai pinang dibelah dua"
+        },
+        {
+          "id": "d",
+          "text": "sekali merengkuh dayung, dua tiga pulau terlampaui"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Di akhir cerita, kedua kampung selalu bergotong royong menyiapkan lomba. Peribahasa *berat sama dipikul, ringan sama dijinjing* berarti mengerjakan sesuatu bersama-sama, baik susah maupun senang. *Air beriak tanda tak dalam* menggambarkan orang yang banyak bicara, sedangkan *sekali merengkuh dayung* berarti mendapat banyak hasil dari satu usaha, meskipun cerita ini tentang perahu."
+    },
+    {
+      "id": "bi-fik-0064",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0063",
+      "stem": "Peristiwa sehari-hari manakah yang mirip dengan tindakan Bima menolong Doni? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sinta meminjamkan pensil warnanya kepada peserta lain yang pensilnya patah saat lomba menggambar."
+        },
+        {
+          "id": "b",
+          "text": "Yudi membantu tim kelas lain memompa bola yang kempis sebelum tim itu bertanding melawan kelasnya."
+        },
+        {
+          "id": "c",
+          "text": "Rani menyembunyikan buku catatannya agar temannya tidak mendapat nilai lebih tinggi."
+        },
+        {
+          "id": "d",
+          "text": "Andi berlatih lari sendirian setiap sore agar dapat memenangi lomba."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Bima menolong Doni walaupun Doni adalah lawannya dalam lomba. Sinta dan Yudi juga menolong pihak yang menjadi lawan mereka. Rani justru tidak mau berbagi, sedangkan Andi berusaha untuk dirinya sendiri, jadi keduanya tidak mirip dengan tindakan Bima."
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "batch": "bi-informasi-05",
+  "note": "Bahasa Indonesia - Teks informasi: general/specific words, outline diagram, summary, stated vs implied info, supporting ideas, capitals/commas/prepositions (Erlangga pattern gap)",
+  "stimuli": [
+    {
+      "id": "bi-stim-0060",
+      "subject": "bahasa_indonesia",
+      "title": "Kebun Gizi SD Mekar Sari",
+      "textType": "teks_informasi",
+      "body": "SD Mekar Sari di Kabupaten Kulon Progo memiliki kebun gizi seluas 200 meter persegi di belakang gedung sekolah. Kebun itu dibuka pada awal tahun ajaran lalu. Setiap kelas mendapat satu petak untuk dirawat. Di petak-petak tersebut, siswa menanam berbagai sayuran, seperti bayam, kangkung, sawi, dan terong.\n\nKebun gizi memberi banyak manfaat bagi warga sekolah. Siswa belajar menyemai benih, menyiram, dan memupuk tanaman secara langsung. Hasil panen dimasak bersama untuk menu makan siang setiap hari Jumat. Sejak kebun dibuka, makin banyak siswa yang mau makan sayur. Sebagian hasil panen juga dijual kepada orang tua siswa, dan uangnya dipakai untuk membeli benih baru.\n\nMeskipun demikian, kebun gizi juga menghadapi tantangan. Pada musim kemarau, sumur sekolah hampir kering sehingga tanaman kekurangan air. Untuk mengatasinya, siswa kelas VI membuat penampung air hujan dari drum bekas dan memasang selang tetes yang hemat air. Kepala sekolah berharap kebun gizi dapat terus terawat dan ditiru oleh sekolah lain."
+    },
+    {
+      "id": "bi-stim-0061",
+      "subject": "bahasa_indonesia",
+      "title": "Gamelan",
+      "textType": "teks_informasi",
+      "body": "Gamelan adalah seperangkat alat musik tradisional yang berasal dari Jawa dan Bali. Sebagian besar alat musik gamelan terbuat dari perunggu atau besi. Alat-alat itu dimainkan dengan cara dipukul menggunakan pemukul yang disebut tabuh. Contohnya adalah gong, kenong, saron, dan bonang. Selain itu, ada pula rebab yang dimainkan dengan cara digesek dan suling yang dimainkan dengan cara ditiup.\n\nGamelan memiliki peran penting dalam kehidupan masyarakat. Musik gamelan biasa mengiringi pertunjukan wayang kulit dan tari tradisional. Pada upacara pernikahan adat, gamelan dimainkan untuk menyambut tamu. Kini, banyak sekolah juga mengajarkan gamelan agar generasi muda tetap mengenal warisan budaya ini."
+    },
+    {
+      "id": "bi-stim-0062",
+      "subject": "bahasa_indonesia",
+      "title": "Draf Laporan Kunjungan",
+      "textType": "teks_informasi",
+      "body": "Raka menulis laporan kunjungan kelasnya. Laporan itu belum diperiksa oleh gurunya, jadi beberapa kalimat masih perlu diperbaiki. Kalimat-kalimatnya diberi nomor.\n\n(1) Pada hari sabtu, siswa kelas VI SD Tunas Harapan berkunjung ke museum bahari di jakarta utara. (2) Kami berangkat dari sekolah pukul tujuh pagi dengan bus. (3) Perjalanan memakan waktu kurang lebih satu jam. (4) Kami tiba disana tepat pukul delapan.\n\n(5) Di dalam museum, kami melihat berbagai benda bersejarah. (6) Ada perahu pinisi jangkar kuno peta pelayaran dan meriam tua. (7) Pemandu menjelaskan bahwa nenek moyang bangsa Indonesia adalah pelaut yang tangguh. (8) Kami juga diberi kesempatan mencoba memakai kompas.\n\n(9) Kunjungan ini sangat menyenangkan. (10) Kami jadi lebih memahami sejarah pelayaran di negeri kita."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-info-0100",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0060",
+      "stem": "Kata umum yang terdapat pada paragraf pertama teks tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sayuran"
+        },
+        {
+          "id": "b",
+          "text": "bayam"
+        },
+        {
+          "id": "c",
+          "text": "kangkung"
+        },
+        {
+          "id": "d",
+          "text": "terong"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kata umum adalah kata yang maknanya luas dan mencakup kata-kata lain. Kata *sayuran* mencakup bayam, kangkung, sawi, dan terong. Bayam, kangkung, dan terong adalah kata khusus, yaitu bagian dari sayuran."
+    },
+    {
+      "id": "bi-info-0101",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0060",
+      "stem": "Berdasarkan teks tersebut, manakah yang merupakan kata khusus dari kata *sayuran*? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sawi"
+        },
+        {
+          "id": "b",
+          "text": "benih"
+        },
+        {
+          "id": "c",
+          "text": "terong"
+        },
+        {
+          "id": "d",
+          "text": "tanaman"
+        },
+        {
+          "id": "e",
+          "text": "bayam"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Sawi, terong, dan bayam adalah jenis sayuran, jadi ketiganya kata khusus dari *sayuran*. *Tanaman* justru lebih umum daripada sayuran, sedangkan *benih* bukan jenis sayuran."
+    },
+    {
+      "id": "bi-info-0102",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0060",
+      "stem": "Bagan yang tepat untuk menggambarkan isi teks tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pengenalan kebun gizi → Manfaat kebun gizi → Tantangan dan cara mengatasinya"
+        },
+        {
+          "id": "b",
+          "text": "Cara menanam sayuran → Menu makan siang hari Jumat → Harapan kepala sekolah"
+        },
+        {
+          "id": "c",
+          "text": "Pengenalan kebun gizi → Penjualan hasil panen → Cara membuat drum air"
+        },
+        {
+          "id": "d",
+          "text": "Manfaat kebun gizi → Jenis-jenis sayuran → Tantangan kebun gizi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bagan yang baik berisi gagasan pokok setiap paragraf secara berurutan. Paragraf pertama memperkenalkan kebun gizi, paragraf kedua menjelaskan manfaatnya, dan paragraf ketiga membahas tantangan serta cara mengatasinya. Pilihan lain hanya memuat rincian atau urutannya tidak sesuai dengan teks."
+    },
+    {
+      "id": "bi-info-0103",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0060",
+      "stem": "Ikhtisar yang tepat untuk teks tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SD Mekar Sari memiliki kebun gizi yang dirawat setiap kelas. Kebun itu memberi pengalaman bertani, bahan makan siang, dan uang untuk membeli benih. Kekurangan air saat kemarau diatasi dengan penampung air hujan dan selang tetes."
+        },
+        {
+          "id": "b",
+          "text": "SD Mekar Sari memiliki kebun gizi seluas 200 meter persegi di belakang gedung sekolah. Setiap kelas mendapat satu petak untuk menanam bayam, kangkung, sawi, dan terong sejak awal tahun ajaran lalu."
+        },
+        {
+          "id": "c",
+          "text": "Siswa SD Mekar Sari makin suka makan sayur karena hasil panen dimasak setiap hari Jumat. Uang hasil penjualan sayur dipakai untuk membeli drum bekas dan selang tetes yang hemat air."
+        },
+        {
+          "id": "d",
+          "text": "Kebun gizi SD Mekar Sari hampir mati karena sumur sekolah kering. Kepala sekolah lalu meminta sekolah lain meniru cara siswa kelas VI membuat penampung air hujan."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ikhtisar memuat gagasan pokok seluruh paragraf secara singkat. Pilihan pertama mencakup ketiga paragraf. Pilihan kedua hanya meringkas paragraf pertama. Pilihan ketiga keliru karena uang hasil penjualan dipakai untuk membeli benih, bukan drum. Pilihan keempat melebih-lebihkan isi teks dan tidak sesuai dengan harapan kepala sekolah."
+    },
+    {
+      "id": "bi-info-0104",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0060",
+      "stem": "Tentukan apakah setiap informasi berikut **tersurat** (tertulis langsung) atau **tersirat** (harus disimpulkan) dalam teks.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Hasil panen dimasak untuk menu makan siang setiap hari Jumat."
+        },
+        {
+          "id": "s2",
+          "text": "Siswa kelas VI peduli pada masalah yang dihadapi kebun sekolahnya."
+        },
+        {
+          "id": "s3",
+          "text": "Sumur sekolah hampir kering pada musim kemarau."
+        },
+        {
+          "id": "s4",
+          "text": "Kebun gizi dapat membiayai sebagian kebutuhannya sendiri."
+        }
+      ],
+      "categories": [
+        {
+          "id": "tersurat",
+          "label": "Tersurat"
+        },
+        {
+          "id": "tersirat",
+          "label": "Tersirat"
+        }
+      ],
+      "answer": {
+        "s1": "tersurat",
+        "s2": "tersirat",
+        "s3": "tersurat",
+        "s4": "tersirat"
+      },
+      "explanation": "Pernyataan s1 dan s3 tertulis langsung di teks, jadi tersurat. Kepedulian siswa kelas VI (s2) tidak ditulis, tetapi dapat disimpulkan dari usaha mereka membuat penampung air hujan. Pernyataan s4 disimpulkan dari kalimat bahwa uang hasil penjualan panen dipakai untuk membeli benih baru."
+    },
+    {
+      "id": "bi-info-0105",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0061",
+      "stem": "Manakah kalimat yang merupakan gagasan pendukung paragraf kedua? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gamelan memiliki peran penting dalam kehidupan masyarakat."
+        },
+        {
+          "id": "b",
+          "text": "Musik gamelan biasa mengiringi pertunjukan wayang kulit dan tari tradisional."
+        },
+        {
+          "id": "c",
+          "text": "Pada upacara pernikahan adat, gamelan dimainkan untuk menyambut tamu."
+        },
+        {
+          "id": "d",
+          "text": "Sebagian besar alat musik gamelan terbuat dari perunggu atau besi."
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "Gagasan pokok paragraf kedua ada pada kalimat pertamanya: gamelan memiliki peran penting dalam kehidupan masyarakat. Kalimat tentang wayang kulit dan upacara pernikahan adalah gagasan pendukung karena memberi contoh peran itu. Kalimat tentang perunggu atau besi berasal dari paragraf pertama."
+    },
+    {
+      "id": "bi-info-0106",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0061",
+      "stem": "Kalimat berikut yang *bukan* gagasan pendukung paragraf pertama adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gamelan adalah seperangkat alat musik tradisional yang berasal dari Jawa dan Bali."
+        },
+        {
+          "id": "b",
+          "text": "Sebagian besar alat musik gamelan terbuat dari perunggu atau besi."
+        },
+        {
+          "id": "c",
+          "text": "Alat-alat itu dimainkan dengan cara dipukul menggunakan pemukul yang disebut tabuh."
+        },
+        {
+          "id": "d",
+          "text": "Contohnya adalah gong, kenong, saron, dan bonang."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat \"Gamelan adalah seperangkat alat musik tradisional yang berasal dari Jawa dan Bali\" merupakan gagasan pokok paragraf pertama. Kalimat-kalimat lain menjelaskan bahan, cara memainkan, dan contoh alat gamelan, jadi semuanya gagasan pendukung."
+    },
+    {
+      "id": "bi-info-0107",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0061",
+      "stem": "Kata *gong*, *kenong*, *saron*, dan *bonang* dalam teks merupakan kata khusus dari kata umum ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "alat musik"
+        },
+        {
+          "id": "b",
+          "text": "perunggu"
+        },
+        {
+          "id": "c",
+          "text": "tabuh"
+        },
+        {
+          "id": "d",
+          "text": "wayang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Gong, kenong, saron, dan bonang adalah jenis-jenis alat musik, jadi kata umumnya *alat musik*. Perunggu adalah bahan pembuatnya, tabuh adalah alat pemukulnya, dan wayang adalah pertunjukan yang diiringi gamelan."
+    },
+    {
+      "id": "bi-info-0108",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0062",
+      "stem": "Pada kalimat (1), kata-kata yang seharusnya diawali huruf kapital adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "*sabtu*, *museum bahari*, dan *jakarta utara*"
+        },
+        {
+          "id": "b",
+          "text": "*hari*, *sabtu*, dan *jakarta utara*"
+        },
+        {
+          "id": "c",
+          "text": "*sabtu*, *siswa*, dan *museum bahari*"
+        },
+        {
+          "id": "d",
+          "text": "*hari*, *kelas*, dan *museum bahari*"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Huruf kapital dipakai pada nama hari (Sabtu), nama tempat atau lembaga tertentu (Museum Bahari), dan nama wilayah (Jakarta Utara). Kalimat yang benar: \"Pada hari Sabtu, siswa kelas VI SD Tunas Harapan berkunjung ke Museum Bahari di Jakarta Utara.\" Kata *hari*, *siswa*, dan *kelas* bukan nama diri, jadi tetap ditulis dengan huruf kecil."
+    },
+    {
+      "id": "bi-info-0109",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0062",
+      "stem": "Perbaikan penggunaan tanda koma pada kalimat (6) yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ada perahu pinisi, jangkar kuno, peta pelayaran, dan meriam tua."
+        },
+        {
+          "id": "b",
+          "text": "Ada perahu pinisi, jangkar kuno, peta pelayaran dan meriam tua."
+        },
+        {
+          "id": "c",
+          "text": "Ada, perahu pinisi, jangkar kuno, peta pelayaran, dan meriam tua."
+        },
+        {
+          "id": "d",
+          "text": "Ada perahu pinisi jangkar kuno, peta pelayaran, dan, meriam tua."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tanda koma dipakai di antara unsur-unsur dalam suatu rincian, termasuk sebelum kata *dan* jika rinciannya lebih dari dua. Jadi, setiap benda dipisahkan koma: perahu pinisi, jangkar kuno, peta pelayaran, dan meriam tua. Koma tidak diletakkan sesudah kata *Ada* atau sesudah kata *dan*."
+    },
+    {
+      "id": "bi-info-0110",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0062",
+      "stem": "Penulisan kalimat (4) yang benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kami tiba di sana tepat pukul delapan."
+        },
+        {
+          "id": "b",
+          "text": "Kami tiba disana tepat pukul delapan."
+        },
+        {
+          "id": "c",
+          "text": "Kami tiba di-sana tepat pukul delapan."
+        },
+        {
+          "id": "d",
+          "text": "Kami tiba disana, tepat pukul delapan."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kata *di* pada *di sana* adalah kata depan yang menunjukkan tempat, jadi ditulis terpisah dari kata yang mengikutinya. Kata depan tidak ditulis serangkai dan tidak memakai tanda hubung. Tanda koma sesudah *disana* juga tidak diperlukan."
+    }
+  ]
+}

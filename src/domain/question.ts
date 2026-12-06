@@ -3,13 +3,12 @@ import { figureSchema, type Figure } from './figure';
 import {
   DIFFICULTIES,
   QUESTION_TYPES,
-  SUBJECTS,
-  allCompetencyKeys,
-  allDomainKeys,
+  subjectSpec,
   type Difficulty,
+  type ExamDefinition,
   type QuestionType,
   type Subject,
-} from './blueprint';
+} from './exam';
 
 /**
  * The shape of a question item, shared by the bank validator, the scoring
@@ -188,11 +187,18 @@ export function numericValueOf(text: string): number | null {
   return Number.isFinite(value) ? value : null;
 }
 
-/** A single question as written in a bank file. */
+/** Subject keys follow the exam definition's rules; see exam.ts. */
+const subjectKey = z.string().regex(/^[a-z0-9_]{2,64}$/, 'lowercase letters, digits and underscores only');
+
+/**
+ * A single question as written in a bank file. Only the shape is checked here;
+ * whether its subject, strand and competency exist depends on the exam the
+ * file belongs to, and is checked by examQuestionIssues.
+ */
 export const bankQuestionSchema = z
   .object({
     id: idSlug,
-    subject: z.enum(SUBJECTS),
+    subject: subjectKey,
     domain: z.string().min(1),
     competency: z.string().min(1),
     difficulty: z.enum(DIFFICULTIES),
@@ -210,13 +216,6 @@ export const bankQuestionSchema = z
   .superRefine((q, ctx) => {
     const fail = (message: string, path: (string | number)[] = []) =>
       ctx.addIssue({ code: z.ZodIssueCode.custom, message, path });
-
-    if (!allDomainKeys(q.subject).includes(q.domain)) {
-      fail(`unknown strand "${q.domain}" for subject ${q.subject}`, ['domain']);
-    }
-    if (!allCompetencyKeys(q.subject).includes(q.competency)) {
-      fail(`unknown competency "${q.competency}" for subject ${q.subject}`, ['competency']);
-    }
 
     if (q.type === 'pgk_kategori') {
       if (!q.statements || q.statements.length < 2) {
@@ -300,9 +299,26 @@ export const bankQuestionSchema = z
 
 export type BankQuestion = z.infer<typeof bankQuestionSchema>;
 
+/** Problems with a bank question that only its exam's definition reveals. */
+export function examQuestionIssues(exam: ExamDefinition, q: BankQuestion): string[] {
+  const spec = subjectSpec(exam, q.subject);
+  if (!spec) return [`unknown subject "${q.subject}" for exam ${exam.id}`];
+  const issues: string[] = [];
+  if (!spec.domains.some((d) => d.key === q.domain)) {
+    issues.push(`unknown strand "${q.domain}" for subject ${q.subject}`);
+  }
+  if (!spec.competencies.some((c) => c.key === q.competency)) {
+    issues.push(`unknown competency "${q.competency}" for subject ${q.subject}`);
+  }
+  if (!exam.questionTypes.includes(q.type)) {
+    issues.push(`exam ${exam.id} does not use the ${q.type} format`);
+  }
+  return issues;
+}
+
 export const bankStimulusSchema = z.object({
   id: idSlug,
-  subject: z.enum(SUBJECTS),
+  subject: subjectKey,
   title: z.string().min(3),
   textType: z.string().min(2),
   body: z.string().min(50),

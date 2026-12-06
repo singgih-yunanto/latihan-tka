@@ -1,17 +1,38 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { bankFileSchema, type BankFile, type BankQuestion, type BankStimulus } from '../src/domain/question';
+import {
+  bankFileSchema,
+  examQuestionIssues,
+  type BankFile,
+  type BankQuestion,
+  type BankStimulus,
+} from '../src/domain/question';
+import { examDefinitionSchema, subjectSpec, type ExamDefinition } from '../src/domain/exam';
 import { fingerprintOf } from '../src/domain/fingerprint';
 import { svgRemovals } from '../src/lib/svg-sanitize';
 
-/** Shared bank loading and checking between bank:validate and bank:sync. */
+/**
+ * Shared bank loading and checking between bank:validate and bank:sync.
+ *
+ * Layout: one folder per exam, content/exams/<id>/, holding exam.json (the
+ * definition) and bank/*.json (the items). The folder decides which exam a
+ * bank file belongs to. Raster figures are shared in content/assets.
+ */
 
-export const BANK_DIR = path.resolve(process.cwd(), 'content/bank');
+export const EXAMS_DIR = path.resolve(process.cwd(), 'content/exams');
 export const ASSETS_DIR = path.resolve(process.cwd(), 'content/assets');
 export const PUBLIC_ASSETS_DIR = path.resolve(process.cwd(), 'public/bank-assets');
 
-export type LoadedFile = {
+export type LoadedExam = {
+  /** Shown in messages, e.g. "tka-sd/exam.json". */
   file: string;
+  definition: ExamDefinition;
+};
+
+export type LoadedFile = {
+  /** Shown in messages, e.g. "tka-sd/bank/mtk-data-01.json". */
+  file: string;
+  examId: string;
   data: BankFile;
 };
 
@@ -21,63 +42,121 @@ export type BankIssue = {
   message: string;
 };
 
-export function listBankFiles(): string[] {
-  if (!fs.existsSync(BANK_DIR)) return [];
-  return fs
-    .readdirSync(BANK_DIR)
-    .filter((f) => f.endsWith('.json'))
-    .sort()
-    .map((f) => path.join(BANK_DIR, f));
+function readJson(full: string, file: string, issues: BankIssue[]): unknown {
+  try {
+    return JSON.parse(fs.readFileSync(full, 'utf8'));
+  } catch (error) {
+    issues.push({ file, where: '-', message: `invalid JSON: ${(error as Error).message}` });
+    return undefined;
+  }
 }
 
-/** Load every bank file; schema errors are returned rather than thrown. */
-export function loadBank(): { files: LoadedFile[]; issues: BankIssue[] } {
+function pushZodIssues(file: string, error: { issues: { path: (string | number)[]; message: string }[] }, issues: BankIssue[]) {
+  for (const issue of error.issues) {
+    issues.push({ file, where: issue.path.join('.') || '-', message: issue.message });
+  }
+}
+
+/** Exam folders in name order. */
+export function listExamDirs(): string[] {
+  if (!fs.existsSync(EXAMS_DIR)) return [];
+  return fs
+    .readdirSync(EXAMS_DIR, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort();
+}
+
+/**
+ * Load every exam and its bank files; problems are returned rather than
+ * thrown. A bank file whose exam.json is broken is skipped, since nothing in
+ * it can be checked without the definition.
+ */
+export function loadBank(): { exams: LoadedExam[]; files: LoadedFile[]; issues: BankIssue[] } {
+  const exams: LoadedExam[] = [];
   const files: LoadedFile[] = [];
   const issues: BankIssue[] = [];
 
-  for (const full of listBankFiles()) {
-    const name = path.basename(full);
-    let raw: unknown;
-    try {
-      raw = JSON.parse(fs.readFileSync(full, 'utf8'));
-    } catch (error) {
-      issues.push({ file: name, where: '-', message: `invalid JSON: ${(error as Error).message}` });
+  for (const dir of listExamDirs()) {
+    const examFile = `${dir}/exam.json`;
+    const examPath = path.join(EXAMS_DIR, dir, 'exam.json');
+    if (!fs.existsSync(examPath)) {
+      issues.push({ file: examFile, where: '-', message: 'missing: every exam folder needs an exam.json' });
       continue;
     }
-
-    const parsed = bankFileSchema.safeParse(raw);
+    const raw = readJson(examPath, examFile, issues);
+    if (raw === undefined) continue;
+    const parsed = examDefinitionSchema.safeParse(raw);
     if (!parsed.success) {
-      for (const issue of parsed.error.issues) {
-        const where = issue.path.join('.') || '-';
-        issues.push({ file: name, where, message: issue.message });
-      }
+      pushZodIssues(examFile, parsed.error, issues);
       continue;
     }
-    files.push({ file: name, data: parsed.data });
+    if (parsed.data.id !== dir) {
+      issues.push({ file: examFile, where: 'id', message: `id "${parsed.data.id}" must match its folder name "${dir}"` });
+      continue;
+    }
+    exams.push({ file: examFile, definition: parsed.data });
+
+    const bankDir = path.join(EXAMS_DIR, dir, 'bank');
+    if (!fs.existsSync(bankDir)) continue;
+    for (const name of fs.readdirSync(bankDir).filter((f) => f.endsWith('.json')).sort()) {
+      const file = `${dir}/bank/${name}`;
+      const rawFile = readJson(path.join(bankDir, name), file, issues);
+      if (rawFile === undefined) continue;
+      const bank = bankFileSchema.safeParse(rawFile);
+      if (!bank.success) {
+        pushZodIssues(file, bank.error, issues);
+        continue;
+      }
+      files.push({ file, examId: dir, data: bank.data });
+    }
   }
 
-  return { files, issues };
+  return { exams, files, issues };
+}
+
+/** Subjects, strands, competencies and formats checked against each file's exam. */
+export function examIssues(exams: readonly LoadedExam[], files: readonly LoadedFile[]): BankIssue[] {
+  const byId = new Map(exams.map((e) => [e.definition.id, e.definition]));
+  const issues: BankIssue[] = [];
+  for (const { file, examId, data } of files) {
+    const exam = byId.get(examId);
+    if (!exam) continue;
+    for (const stimulus of data.stimuli) {
+      if (!subjectSpec(exam, stimulus.subject)) {
+        issues.push({ file, where: stimulus.id, message: `unknown subject "${stimulus.subject}" for exam ${examId}` });
+      }
+    }
+    for (const question of data.questions) {
+      for (const message of examQuestionIssues(exam, question)) {
+        issues.push({ file, where: question.id, message });
+      }
+    }
+  }
+  return issues;
 }
 
 /** Checks that are only possible once every file has been read. */
 export function crossFileIssues(files: readonly LoadedFile[]): BankIssue[] {
   const issues: BankIssue[] = [];
   const questionIds = new Map<string, string>();
-  const stimulusIds = new Map<string, string>();
+  const stimulusIds = new Map<string, { file: string; examId: string }>();
   const fingerprints = new Map<string, string>();
 
-  for (const { file, data } of files) {
+  for (const { file, examId, data } of files) {
     for (const stimulus of data.stimuli) {
       const seen = stimulusIds.get(stimulus.id);
       if (seen) {
-        issues.push({ file, where: stimulus.id, message: `stimulus id already used in ${seen}` });
+        issues.push({ file, where: stimulus.id, message: `stimulus id already used in ${seen.file}` });
       } else {
-        stimulusIds.set(stimulus.id, file);
+        stimulusIds.set(stimulus.id, { file, examId });
       }
     }
   }
 
-  for (const { file, data } of files) {
+  // Ids and fingerprints are unique across every exam: questions share one
+  // table, and a student's history is judged by both.
+  for (const { file, examId, data } of files) {
     for (const question of data.questions) {
       const seen = questionIds.get(question.id);
       if (seen) {
@@ -86,11 +165,18 @@ export function crossFileIssues(files: readonly LoadedFile[]): BankIssue[] {
         questionIds.set(question.id, file);
       }
 
-      if (question.stimulusId && !stimulusIds.has(question.stimulusId)) {
+      const stimulus = question.stimulusId ? stimulusIds.get(question.stimulusId) : undefined;
+      if (question.stimulusId && !stimulus) {
         issues.push({
           file,
           where: question.id,
           message: `references stimulus "${question.stimulusId}", which is not in the bank`,
+        });
+      } else if (stimulus && stimulus.examId !== examId) {
+        issues.push({
+          file,
+          where: question.id,
+          message: `references stimulus "${question.stimulusId}" from exam ${stimulus.examId}`,
         });
       }
 
@@ -168,25 +254,31 @@ export function missingAssetIssues(files: readonly LoadedFile[]): BankIssue[] {
   return issues;
 }
 
-export function allQuestions(files: readonly LoadedFile[]): { batch: string; question: BankQuestion }[] {
-  return files.flatMap(({ data }) =>
-    data.questions.map((question) => ({ batch: data.batch, question })),
+export function allQuestions(
+  files: readonly LoadedFile[],
+): { examId: string; batch: string; question: BankQuestion }[] {
+  return files.flatMap(({ examId, data }) =>
+    data.questions.map((question) => ({ examId, batch: data.batch, question })),
   );
 }
 
-export function allStimuli(files: readonly LoadedFile[]): { batch: string; stimulus: BankStimulus }[] {
-  return files.flatMap(({ data }) =>
-    data.stimuli.map((stimulus) => ({ batch: data.batch, stimulus })),
+export function allStimuli(
+  files: readonly LoadedFile[],
+): { examId: string; batch: string; stimulus: BankStimulus }[] {
+  return files.flatMap(({ examId, data }) =>
+    data.stimuli.map((stimulus) => ({ examId, batch: data.batch, stimulus })),
   );
 }
 
 /** Run every check. Used by bank:validate and by npm test. */
-export function validateBank(): { files: LoadedFile[]; issues: BankIssue[] } {
-  const { files, issues } = loadBank();
+export function validateBank(): { exams: LoadedExam[]; files: LoadedFile[]; issues: BankIssue[] } {
+  const { exams, files, issues } = loadBank();
   return {
+    exams,
     files,
     issues: [
       ...issues,
+      ...examIssues(exams, files),
       ...crossFileIssues(files),
       ...missingAssetIssues(files),
       ...svgSanitizerIssues(files),

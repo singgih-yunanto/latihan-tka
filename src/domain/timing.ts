@@ -1,35 +1,39 @@
 /**
  * Assignment time allowances.
  *
- * The real TKA gives 75 minutes for 30 items per subject, so the base rate is
- * 150 seconds per item. The budget covers the WHOLE assignment, not each item
- * and not each subject: students divide the time themselves and move between
- * questions freely.
+ * The proportional allowance follows each exam's real pace, set per subject in
+ * its definition (minutesInRealExam / itemsInRealExam; see examSeconds in
+ * exam.ts). The real TKA gives 75 minutes for 30 items per subject: 150 seconds
+ * per item. The budget covers the WHOLE assignment, not each item and not each
+ * subject: students divide the time themselves and move between questions
+ * freely.
  */
 
+/** TKA's pace, used where no exam is at hand. */
 export const SECONDS_PER_QUESTION = 150;
 
 export const TIMING_MODES = ['proporsional', 'custom', 'tanpa_batas'] as const;
 export type TimingMode = (typeof TIMING_MODES)[number];
 
 export const TIMING_MODE_LABEL: Record<TimingMode, string> = {
-  proporsional: 'Proporsional TKA',
+  proporsional: 'Sesuai ujian',
   custom: 'Atur sendiri',
   tanpa_batas: 'Tanpa batas waktu',
 };
 
-/** Proportional duration for a given number of items, in seconds. */
-export function proportionalSeconds(totalQuestions: number): number {
-  return Math.max(0, Math.trunc(totalQuestions)) * SECONDS_PER_QUESTION;
+/** Proportional duration for a given number of items at one pace, in seconds. */
+export function proportionalSeconds(totalQuestions: number, secondsPerItem = SECONDS_PER_QUESTION): number {
+  return Math.round(Math.max(0, Math.trunc(totalQuestions)) * secondsPerItem);
 }
 
 /**
  * Final duration of an assignment in seconds, or null when untimed.
+ * `proportional` is the exam-paced allowance in seconds (examSeconds);
  * `customMinutes` only applies in 'custom' mode.
  */
 export function resolveDurationSeconds(
   mode: TimingMode,
-  totalQuestions: number,
+  proportional: number,
   customMinutes?: number | null,
 ): number | null {
   switch (mode) {
@@ -46,7 +50,7 @@ export function resolveDurationSeconds(
     }
     case 'proporsional':
     default:
-      return proportionalSeconds(totalQuestions);
+      return Math.max(0, Math.round(proportional));
   }
 }
 

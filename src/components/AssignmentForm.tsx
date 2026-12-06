@@ -6,24 +6,22 @@ import { checkAvailability, createAssignment, type SectionInput } from '@/action
 import {
   DIFFICULTIES,
   DIFFICULTY_LABEL,
-  QUESTION_TYPES,
   QUESTION_TYPE_LABEL,
-  SUBJECTS,
-  SUBJECT_LABEL,
-  SUBJECT_SHORT,
+  difficultyMixOf,
+  examSeconds,
+  subjectLabel,
+  subjectShort,
   type Difficulty,
+  type ExamDefinition,
   type QuestionType,
   type Subject,
-} from '@/domain/blueprint';
-import { humanizeDuration, proportionalSeconds, resolveDurationSeconds, type TimingMode } from '@/domain/timing';
+} from '@/domain/exam';
+import { humanizeDuration, resolveDurationSeconds, type TimingMode } from '@/domain/timing';
 
-type BlueprintInfo = {
-  subject: Subject;
-  label: string;
-  provisional: boolean;
-  domains: { key: string; label: string }[];
-  competencies: { key: string; label: string }[];
-  tersedia: number;
+/** An exam the form can assign, with the drawable items per subject. */
+export type ExamOption = {
+  exam: ExamDefinition;
+  tersedia: Record<Subject, number>;
 };
 
 type UserOption = { id: number; nama: string };
@@ -42,24 +40,53 @@ type Availability = Awaited<ReturnType<typeof checkAvailability>>;
 
 /** Pre-filled values, e.g. a remedial practice built from a child's weakest strands. */
 export type AssignmentPreset = {
+  examId?: string;
   judul?: string;
   userIds?: number[];
   sections?: { subject: Subject; jumlahSoal: number; domains?: string[] }[];
 };
 
-const PRESETS = [
-  { label: 'TKA penuh (30 tiap mapel)', counts: { bahasa_indonesia: 30, matematika: 30, ipas: 30 } },
-  { label: 'Satu paket 30 soal', counts: { bahasa_indonesia: 10, matematika: 10, ipas: 10 } },
-  { label: 'Latihan singkat 15 soal', counts: { bahasa_indonesia: 5, matematika: 5, ipas: 5 } },
-] as const;
+/** Quick compositions, derived from the exam so they fit any of them. */
+function presetsFor(exam: ExamDefinition): { label: string; counts: Record<Subject, number> }[] {
+  const spread = (total: number) => {
+    const n = exam.subjects.length;
+    return Object.fromEntries(
+      exam.subjects.map((s, i) => [s.key, Math.floor(total / n) + (i < total % n ? 1 : 0)]),
+    );
+  };
+  const sizes = new Set(exam.subjects.map((s) => s.itemsInRealExam));
+  return [
+    {
+      label: `${exam.nama} penuh${sizes.size === 1 ? ` (${[...sizes][0]} tiap mapel)` : ''}`,
+      counts: Object.fromEntries(exam.subjects.map((s) => [s.key, s.itemsInRealExam])),
+    },
+    { label: 'Satu paket 30 soal', counts: spread(30) },
+    { label: 'Latihan singkat 15 soal', counts: spread(15) },
+  ];
+}
+
+function rowsFor(exam: ExamDefinition, preset?: AssignmentPreset): Row[] {
+  return exam.subjects.map(({ key }) => {
+    const given = preset?.sections?.find((section) => section.subject === key);
+    return {
+      subject: key,
+      jumlahSoal: given?.jumlahSoal ?? 0,
+      domains: given?.domains ?? [],
+      competencies: [],
+      difficulties: [],
+      types: [],
+      terbuka: Boolean(given?.domains?.length),
+    };
+  });
+}
 
 export function AssignmentForm({
-  blueprint,
+  exams,
   users,
   doneHref = '/admin/penugasan',
   preset,
 }: {
-  blueprint: BlueprintInfo[];
+  exams: ExamOption[];
   users: UserOption[];
   /** Where to go once the assignment exists -- differs for admin and parent. */
   doneHref?: string;
@@ -68,21 +95,12 @@ export function AssignmentForm({
   const router = useRouter();
   const [pending, startTransition] = useTransition();
 
-  const [judul, setJudul] = useState(preset?.judul ?? '');
-  const [rows, setRows] = useState<Row[]>(() =>
-    SUBJECTS.map((subject) => {
-      const given = preset?.sections?.find((section) => section.subject === subject);
-      return {
-        subject,
-        jumlahSoal: given?.jumlahSoal ?? 0,
-        domains: given?.domains ?? [],
-        competencies: [],
-        difficulties: [],
-        types: [],
-        terbuka: Boolean(given?.domains?.length),
-      };
-    }),
+  const [examId, setExamId] = useState(
+    () => exams.find((o) => o.exam.id === preset?.examId)?.exam.id ?? exams[0]?.exam.id ?? '',
   );
+  const option = exams.find((o) => o.exam.id === examId) ?? exams[0];
+  const [judul, setJudul] = useState(preset?.judul ?? '');
+  const [rows, setRows] = useState<Row[]>(() => (option ? rowsFor(option.exam, preset) : []));
   const [terpilih, setTerpilih] = useState<number[]>(() =>
     (preset?.userIds ?? []).filter((id) => users.some((u) => u.id === id)),
   );
@@ -96,12 +114,24 @@ export function AssignmentForm({
   const [error, setError] = useState<string | null>(null);
 
   const totalSoal = rows.reduce((sum, row) => sum + row.jumlahSoal, 0);
-  const durasi = resolveDurationSeconds(timingMode, totalSoal, customMinutes);
+  const exam = option?.exam;
+  const proporsional = exam ? examSeconds(exam, rows) : 0;
+  const durasi = resolveDurationSeconds(timingMode, proporsional, customMinutes);
+  const presets = useMemo(() => (exam ? presetsFor(exam) : []), [exam]);
 
   const infoBySubject = useMemo(
-    () => new Map(blueprint.map((item) => [item.subject, item])),
-    [blueprint],
+    () => new Map((exam?.subjects ?? []).map((spec) => [spec.key, spec])),
+    [exam],
   );
+
+  // Subjects belong to one exam, so switching exams starts the composition over.
+  const gantiUjian = (id: string) => {
+    const next = exams.find((o) => o.exam.id === id);
+    if (!next) return;
+    setExamId(id);
+    setRows(rowsFor(next.exam));
+    setAvailability(null);
+  };
 
   const patch = (subject: Subject, ubah: Partial<Row>) =>
     setRows((prev) => prev.map((row) => (row.subject === subject ? { ...row, ...ubah } : row)));
@@ -146,7 +176,7 @@ export function AssignmentForm({
   const lihatKetersediaan = () => {
     setError(null);
     startTransition(async () => {
-      setAvailability(await checkAvailability(toSectionInputs(), terpilih));
+      setAvailability(await checkAvailability(examId, toSectionInputs(), terpilih));
     });
   };
 
@@ -154,6 +184,7 @@ export function AssignmentForm({
     setError(null);
     startTransition(async () => {
       const result = await createAssignment({
+        examId,
         judul: judul.trim() || `Latihan ${totalSoal} soal`,
         sections: toSectionInputs(),
         userIds: terpilih,
@@ -176,8 +207,43 @@ export function AssignmentForm({
     baris.perSection.some((section) => section.tersedia < section.diminta),
   );
 
+  if (!exam) {
+    return (
+      <p className="rounded-2xl border border-line bg-surface p-8 text-center text-muted">
+        Belum ada ujian aktif. Jalankan <code>npm run bank:sync</code> di server.
+      </p>
+    );
+  }
+  const mix = difficultyMixOf(exam);
+  const mixText = DIFFICULTIES.filter((d) => mix[d] > 0)
+    .map((d) => `${Math.round(mix[d] * 100)}% ${DIFFICULTY_LABEL[d].toLowerCase()}`)
+    .join(', ');
+
   return (
     <div className="space-y-6">
+      {exams.length > 1 ? (
+        <section className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
+          <h2 className="mb-1.5 text-sm font-semibold">Ujian</h2>
+          <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Ujian">
+            {exams.map(({ exam: e }) => (
+              <button
+                key={e.id}
+                type="button"
+                role="radio"
+                aria-checked={e.id === exam.id}
+                onClick={() => gantiUjian(e.id)}
+                className={`rounded-lg border px-3 py-2 text-sm font-medium transition ${
+                  e.id === exam.id ? 'border-brand bg-brand text-white' : 'border-line text-muted hover:border-brand'
+                }`}
+              >
+                {e.nama}
+              </button>
+            ))}
+          </div>
+          {exam.deskripsi ? <p className="mt-2 text-sm text-muted">{exam.deskripsi}</p> : null}
+        </section>
+      ) : null}
+
       <section className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
         <label htmlFor="judul" className="mb-1.5 block text-sm font-semibold">
           Judul penugasan
@@ -186,7 +252,7 @@ export function AssignmentForm({
           id="judul"
           value={judul}
           onChange={(event) => setJudul(event.target.value)}
-          placeholder="Contoh: Latihan TKA pekan 1"
+          placeholder={`Contoh: Latihan ${exam.nama} pekan 1`}
           className="w-full rounded-xl border border-line bg-surface2 px-4 py-2.5 outline-none focus:border-brand"
         />
       </section>
@@ -195,7 +261,7 @@ export function AssignmentForm({
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-semibold">Komposisi soal per mata pelajaran</h2>
           <div className="flex flex-wrap gap-1.5">
-            {PRESETS.map((preset) => (
+            {presets.map((preset) => (
               <button
                 key={preset.label}
                 type="button"
@@ -244,17 +310,17 @@ export function AssignmentForm({
 
                   <div className="min-w-[10rem] flex-1">
                     <p className="font-semibold">
-                      {SUBJECT_LABEL[row.subject]}
+                      {subjectLabel(exam, row.subject)}
                       {info?.provisional ? (
                         <span
                           className="ml-2 rounded bg-warnsoft px-1.5 py-0.5 text-[11px] font-medium text-warn"
-                          title="Kisi-kisi resmi belum terbit; blueprint disusun dari CP Kurikulum Merdeka kelas 4-6"
+                          title="Kisi-kisi resmi belum terbit; materinya disusun sendiri"
                         >
                           provisional
                         </span>
                       ) : null}
                     </p>
-                    <p className="text-xs text-muted">{info?.tersedia ?? 0} soal aktif di bank</p>
+                    <p className="text-xs text-muted">{option.tersedia[row.subject] ?? 0} soal aktif di bank</p>
                   </div>
 
                   <div className="flex items-center gap-2">
@@ -262,7 +328,7 @@ export function AssignmentForm({
                       type="button"
                       onClick={() => patch(row.subject, { jumlahSoal: Math.max(0, row.jumlahSoal - 5) })}
                       className="h-10 w-10 rounded-lg border border-line font-bold"
-                      aria-label={`Kurangi soal ${SUBJECT_LABEL[row.subject]}`}
+                      aria-label={`Kurangi soal ${subjectLabel(exam, row.subject)}`}
                     >
                       −
                     </button>
@@ -277,13 +343,13 @@ export function AssignmentForm({
                         })
                       }
                       className="w-16 rounded-lg border border-line bg-surface px-2 py-2 text-center font-semibold"
-                      aria-label={`Jumlah soal ${SUBJECT_LABEL[row.subject]}`}
+                      aria-label={`Jumlah soal ${subjectLabel(exam, row.subject)}`}
                     />
                     <button
                       type="button"
                       onClick={() => patch(row.subject, { jumlahSoal: Math.min(100, row.jumlahSoal + 5) })}
                       className="h-10 w-10 rounded-lg border border-line font-bold"
-                      aria-label={`Tambah soal ${SUBJECT_LABEL[row.subject]}`}
+                      aria-label={`Tambah soal ${subjectLabel(exam, row.subject)}`}
                     >
                       +
                     </button>
@@ -316,7 +382,7 @@ export function AssignmentForm({
                     />
                     <FilterGroup
                       title="Bentuk soal"
-                      options={QUESTION_TYPES.map((t) => ({ value: t, label: QUESTION_TYPE_LABEL[t] }))}
+                      options={exam.questionTypes.map((t) => ({ value: t, label: QUESTION_TYPE_LABEL[t] }))}
                       selected={row.types}
                       onToggle={(value) => patch(row.subject, { types: toggleIn(row.types, value) })}
                     />
@@ -346,10 +412,10 @@ export function AssignmentForm({
             className="mt-0.5 h-4 w-4 accent-[var(--brand)]"
           />
           <span className="text-sm">
-            <span className="font-medium">Komposisi seperti TKA asli</span>
+            <span className="font-medium">Komposisi seperti {exam.nama} asli</span>
             <span className="block text-muted">
-              Materi dibagi sesuai kisi-kisi dan tingkat kesulitan 30% mudah, 50% sedang, 20% sulit.
-              Matikan untuk undian acak sepenuhnya.
+              Materi dibagi sesuai kisi-kisi dan tingkat kesulitan {mixText}. Matikan untuk undian
+              acak sepenuhnya.
             </span>
           </span>
         </label>
@@ -357,7 +423,7 @@ export function AssignmentForm({
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-brandsoft px-4 py-3">
           <span className="text-sm font-semibold text-brand">Total {totalSoal} soal</span>
           <span className="text-sm text-brand">
-            Waktu proporsional: {humanizeDuration(proportionalSeconds(totalSoal))}
+            Waktu proporsional: {humanizeDuration(proporsional)}
           </span>
         </div>
       </section>
@@ -422,7 +488,7 @@ export function AssignmentForm({
         <div className="space-y-2">
           {(
             [
-              ['proporsional', `Proporsional TKA — ${humanizeDuration(proportionalSeconds(totalSoal))} untuk ${totalSoal} soal`],
+              ['proporsional', `Sesuai ${exam.nama} — ${humanizeDuration(proporsional)} untuk ${totalSoal} soal`],
               ['custom', 'Atur sendiri'],
               ['tanpa_batas', 'Tanpa batas waktu'],
             ] as [TimingMode, string][]
@@ -509,8 +575,8 @@ export function AssignmentForm({
                   <th className="pb-2 pr-2">Murid</th>
                   {availability[0].perSection.map((section) => (
                     <th key={section.subject} className="px-1 pb-2 text-center">
-                      <span className="sm:hidden">{SUBJECT_SHORT[section.subject]}</span>
-                      <span className="hidden sm:inline">{SUBJECT_LABEL[section.subject]}</span>
+                      <span className="sm:hidden">{subjectShort(exam, section.subject)}</span>
+                      <span className="hidden sm:inline">{subjectLabel(exam, section.subject)}</span>
                     </th>
                   ))}
                 </tr>

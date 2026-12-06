@@ -279,7 +279,7 @@ questions to the bank"), then check it:
 ```bash
 npm run bank:validate
 npm test                 # tests/bank.test.ts also validates the bank
-git add content/bank content/assets
+git add content/exams content/assets
 git commit -m "Bank: 40 Matematika data & peluang"
 git push
 ```
@@ -298,8 +298,8 @@ touched.
 **No git on the server, or an urgent fix?** Copy the files in and skip the pull:
 
 ```bash
-scp content/bank/matematika-data_peluang-004.json server:/tmp/
-ssh server 'sudo install -o tka -g tka -m 644 /tmp/matematika-data_peluang-004.json /opt/tka/content/bank/ \
+scp content/exams/tka-sd/bank/mtk-data-05.json server:/tmp/
+ssh server 'sudo install -o tka -g tka -m 644 /tmp/mtk-data-05.json /opt/tka/content/exams/tka-sd/bank/ \
   && sudo -u tka bash /opt/tka/deploy/add-questions.sh --no-pull'
 ```
 

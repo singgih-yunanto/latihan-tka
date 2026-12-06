@@ -2,10 +2,12 @@ import { allQuestions, validateBank } from './bank-lib';
 
 /** Check every question bank file without touching the database. */
 function main() {
-  const { files, issues } = validateBank();
+  const { exams, files, issues } = validateBank();
   const total = allQuestions(files).length;
 
-  console.log(`Checking ${files.length} bank files (${total} questions).`);
+  console.log(
+    `Checking ${exams.length} exam(s) (${exams.map((e) => e.definition.id).join(', ')}): ${files.length} bank files, ${total} questions.`,
+  );
 
   if (issues.length === 0) {
     console.log('All questions passed.');

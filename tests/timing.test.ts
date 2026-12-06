@@ -9,6 +9,10 @@ import {
   remainingSeconds,
   resolveDurationSeconds,
 } from '../src/domain/timing';
+import { examSeconds, type ExamDefinition } from '../src/domain/exam';
+import { tkaExam } from './helpers/testDb';
+
+const TKA = tkaExam();
 
 describe('proportional timing', () => {
   it('matches the real exam: 30 questions = 75 minutes', () => {
@@ -19,13 +23,36 @@ describe('proportional timing', () => {
 
   it('is computed from the TOTAL question count, not per subject', () => {
     // A mix of BI 10 + MTK 15 + IPAS 5 = 30 questions still gets 75 minutes.
-    const total = 10 + 15 + 5;
-    expect(resolveDurationSeconds('proporsional', total)).toBe(4500);
+    const seconds = examSeconds(TKA, [
+      { subject: 'bahasa_indonesia', jumlahSoal: 10 },
+      { subject: 'matematika', jumlahSoal: 15 },
+      { subject: 'ipas', jumlahSoal: 5 },
+    ]);
+    expect(resolveDurationSeconds('proporsional', seconds)).toBe(4500);
   });
 
   it('computes the full TKA preset: 90 questions = 225 minutes', () => {
-    expect(resolveDurationSeconds('proporsional', 90)).toBe(13500);
+    const full = examSeconds(TKA, TKA.subjects.map((s) => ({ subject: s.key, jumlahSoal: 30 })));
+    expect(resolveDurationSeconds('proporsional', full)).toBe(13500);
     expect(13500 / 60).toBe(225);
+  });
+
+  it("follows each subject's own pace in another exam", () => {
+    const other: ExamDefinition = {
+      ...TKA,
+      id: 'lain',
+      subjects: [
+        { ...TKA.subjects[0], key: 'cepat', itemsInRealExam: 40, minutesInRealExam: 60 },
+        { ...TKA.subjects[1], key: 'lambat', itemsInRealExam: 20, minutesInRealExam: 60 },
+      ],
+    };
+    // 10 items at 90 s + 10 items at 180 s.
+    expect(examSeconds(other, [
+      { subject: 'cepat', jumlahSoal: 10 },
+      { subject: 'lambat', jumlahSoal: 10 },
+    ])).toBe(2700);
+    // A subject from somewhere else adds no time.
+    expect(examSeconds(other, [{ subject: 'matematika', jumlahSoal: 10 }])).toBe(0);
   });
 
   it('handles a zero question count', () => {

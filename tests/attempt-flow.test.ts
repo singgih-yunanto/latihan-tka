@@ -51,6 +51,7 @@ import { closeExpiredFor, gradeAndClose } from '@/lib/grading';
 import { csvCell } from '@/lib/csv';
 import { parseResponse } from '@/domain/question';
 import { SAVE_GRACE_SECONDS } from '@/domain/timing';
+import { seedExam } from './helpers/testDb';
 
 let ids: { admin: number; ayah: number; dina: number; bayu: number };
 
@@ -86,6 +87,7 @@ function addQuestion(id: string, correct = 'a') {
 async function newAttempt(userId = ids.dina, count = 3, extra: Record<string, unknown> = {}) {
   as(ids.admin, 'admin');
   const result = await createAssignment({
+    examId: 'tka-sd',
     judul: 'Uji',
     sections: [{ subject: 'matematika', jumlahSoal: count }],
     userIds: [userId],
@@ -102,6 +104,7 @@ async function newAttempt(userId = ids.dina, count = 3, extra: Record<string, un
 
 beforeAll(() => {
   migrate(drizzle(sqlite), { migrationsFolder: path.resolve('src/db/migrations') });
+  seedExam(sqlite);
   ids = {
     admin: addUser('Admin', 'admin'),
     ayah: addUser('Ayah', 'parent'),
@@ -126,6 +129,7 @@ describe('createAssignment input and scope', () => {
   it('refuses a parent naming a child that is not theirs', async () => {
     as(ids.ayah, 'parent');
     const result = await createAssignment({
+      examId: 'tka-sd',
       judul: 'x',
       sections: [{ subject: 'matematika', jumlahSoal: 1 }],
       userIds: [ids.bayu],
@@ -135,13 +139,14 @@ describe('createAssignment input and scope', () => {
     expect(result.ok).toBe(false);
   });
 
-  it.each([
+  it.each<[string, Record<string, unknown>]>([
     ['a string count', { jumlahSoal: '5' }],
-    ['an unknown subject', { subject: 'kimia' }],
     ['a fractional count', { jumlahSoal: 1.5 }],
+    ['an over-long subject key', { subject: 'x'.repeat(65) }],
   ])('rejects %s', async (_label, patch) => {
     as(ids.admin, 'admin');
     const result = await createAssignment({
+      examId: 'tka-sd',
       judul: 'x',
       sections: [{ subject: 'matematika', jumlahSoal: 1, ...patch }],
       userIds: [ids.dina],
@@ -149,6 +154,43 @@ describe('createAssignment input and scope', () => {
       allowRepeat: false,
     });
     expect(result).toEqual({ ok: false, error: 'Data penugasan tidak valid.' });
+  });
+
+  it('rejects a subject the exam does not have', async () => {
+    as(ids.admin, 'admin');
+    const result = await createAssignment({
+      examId: 'tka-sd',
+      judul: 'x',
+      sections: [{ subject: 'kimia', jumlahSoal: 1 }],
+      userIds: [ids.dina],
+      timingMode: 'proporsional',
+      allowRepeat: false,
+    });
+    expect(result).toMatchObject({ ok: false, error: expect.stringContaining('kimia') });
+  });
+
+  it('rejects an exam that does not exist', async () => {
+    as(ids.admin, 'admin');
+    const result = await createAssignment({
+      examId: 'tidak-ada',
+      judul: 'x',
+      sections: [{ subject: 'matematika', jumlahSoal: 1 }],
+      userIds: [ids.dina],
+      timingMode: 'proporsional',
+      allowRepeat: false,
+    });
+    expect(result.ok).toBe(false);
+  });
+
+  it('times a proportional assignment at the exam pace and freezes its scoring', async () => {
+    const { attemptId } = await newAttempt(ids.dina, 2);
+    const row = sqlite
+      .prepare(
+        `SELECT s.duration_seconds AS d, s.exam_id AS e, s.scoring_json AS r
+           FROM attempts a JOIN assignments s ON s.id = a.assignment_id WHERE a.id = ?`,
+      )
+      .get(attemptId) as { d: number; e: string; r: string };
+    expect(row).toEqual({ d: 300, e: 'tka-sd', r: JSON.stringify({ partialCredit: true, wrongPenalty: 0 }) });
   });
 
   it('rejects a non-string title without throwing', async () => {
@@ -159,6 +201,7 @@ describe('createAssignment input and scope', () => {
   it('treats an unusable custom time limit as an error, not as untimed', async () => {
     as(ids.admin, 'admin');
     const result = await createAssignment({
+      examId: 'tka-sd',
       judul: 'x',
       sections: [{ subject: 'matematika', jumlahSoal: 1 }],
       userIds: [ids.dina],
@@ -172,6 +215,7 @@ describe('createAssignment input and scope', () => {
   it('ignores a manual question list smuggled into the payload', async () => {
     as(ids.admin, 'admin');
     const result = await createAssignment({
+      examId: 'tka-sd',
       judul: 'x',
       sections: [{ subject: 'matematika', jumlahSoal: 1, manualQuestionIds: ['tidak-ada'] }],
       userIds: [ids.dina],
@@ -186,6 +230,7 @@ describe('createAssignment input and scope', () => {
   it('refuses an account still on its one-time password', async () => {
     as(ids.admin, 'admin', true);
     const result = await createAssignment({
+      examId: 'tka-sd',
       judul: 'x',
       sections: [{ subject: 'matematika', jumlahSoal: 1 }],
       userIds: [ids.dina],

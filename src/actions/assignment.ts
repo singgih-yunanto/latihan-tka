@@ -9,6 +9,7 @@ import { assignmentSections, assignments, attempts, questions, users } from '@/d
 import {
   NotEnoughQuestionsError,
   countAvailable,
+  blueprintWeights,
   drawForUser,
   recordHistory,
   type DrawSection,
@@ -28,12 +29,21 @@ import {
   type ItemSnapshot,
   type QuestionType,
 } from '@/domain/question';
-import { DIFFICULTIES, QUESTION_TYPES, SUBJECTS } from '@/domain/blueprint';
+import {
+  DIFFICULTIES,
+  QUESTION_TYPES,
+  examIdSchema,
+  examSeconds,
+  getExam,
+  subjectSpec,
+  type ExamDefinition,
+} from '@/domain/exam';
 
 /**
  * Assignment creation by the admin.
  *
- * One assignment holds several sections, one per subject, each with a question
+ * One assignment belongs to one exam (ujian) and holds several sections, one
+ * per subject of that exam, each with a question
  * count chosen by the admin. Every student gets their own attempt with its own
  * draw, so two children on the same assignment never receive an identical set.
  *
@@ -56,7 +66,7 @@ const filtersSchema = z
   .strict();
 
 const sectionSchema = z.object({
-  subject: z.enum(SUBJECTS),
+  subject: z.string().max(64),
   jumlahSoal: z.number().int().min(0).max(MAX_TOTAL_QUESTIONS),
   filters: filtersSchema.nullish(),
   blueprint: z.boolean().optional(),
@@ -65,6 +75,7 @@ const sectionSchema = z.object({
 const userIdsSchema = z.array(z.number().int().positive()).max(500);
 
 const createSchema = z.object({
+  examId: examIdSchema,
   judul: z.string().max(120),
   sections: z.array(sectionSchema).min(1).max(10),
   userIds: userIdsSchema,
@@ -106,6 +117,30 @@ function scopeUserIds(
   return { ok: true, ids: unique };
 }
 
+/**
+ * The exam, if it may take new work, and whether every section fits it. The
+ * form only offers the exam's own subjects and strands, but this is the gate.
+ */
+function checkSections(
+  examId: string,
+  sections: readonly SectionInput[],
+): { ok: true; exam: ExamDefinition } | { ok: false; error: string } {
+  const exam = getExam(sqlite, examId);
+  if (!exam || !exam.aktif) return { ok: false, error: 'Ujian ini tidak tersedia untuk penugasan baru.' };
+  for (const section of sections) {
+    const spec = subjectSpec(exam, section.subject);
+    if (!spec) return { ok: false, error: `Mata pelajaran "${section.subject}" tidak ada di ${exam.nama}.` };
+    const unknownDomain = section.filters?.domains?.find((d) => !spec.domains.some((x) => x.key === d));
+    const unknownCompetency = section.filters?.competencies?.find(
+      (c) => !spec.competencies.some((x) => x.key === c),
+    );
+    if (unknownDomain || unknownCompetency) {
+      return { ok: false, error: `Materi "${unknownDomain ?? unknownCompetency}" tidak ada di ${spec.label}.` };
+    }
+  }
+  return { ok: true, exam };
+}
+
 /** End of the given day in the app's timezone, as epoch seconds. */
 function endOfDay(date: string): number {
   // Asia/Jakarta has no daylight saving, so a fixed +07:00 offset is exact.
@@ -114,12 +149,15 @@ function endOfDay(date: string): number {
 
 /** Unseen question availability per student per subject, for the preview. */
 export async function checkAvailability(
+  examIdRaw: unknown,
   sectionsRaw: unknown,
   userIdsRaw: unknown,
-): Promise<{ userId: number; nama: string; perSection: { subject: (typeof SUBJECTS)[number]; diminta: number; tersedia: number }[] }[]> {
+): Promise<{ userId: number; nama: string; perSection: { subject: string; diminta: number; tersedia: number }[] }[]> {
+  const examId = examIdSchema.safeParse(examIdRaw);
   const sections = z.array(sectionSchema).max(10).safeParse(sectionsRaw);
   const userIds = userIdsSchema.safeParse(userIdsRaw);
-  if (!sections.success || !userIds.success || userIds.data.length === 0) return [];
+  if (!examId.success || !sections.success || !userIds.success || userIds.data.length === 0) return [];
+  if (!checkSections(examId.data, sections.data).ok) return [];
 
   const actor = await actionUser();
   if (!actor || actor.role === 'student') return [];
@@ -141,7 +179,7 @@ export async function checkAvailability(
       .map((section) => ({
         subject: section.subject,
         diminta: section.jumlahSoal,
-        tersedia: countAvailable(sqlite, murid.id, section.subject, section.filters),
+        tersedia: countAvailable(sqlite, murid.id, examId.data, section.subject, section.filters),
       })),
   }));
 }
@@ -169,6 +207,10 @@ export async function createAssignment(raw: unknown): Promise<CreateResult> {
   const scoped = scopeUserIds(actor, input.userIds);
   if (!scoped.ok) return scoped;
 
+  const checked = checkSections(input.examId, sections);
+  if (!checked.ok) return checked;
+  const { exam } = checked;
+
   const totalSoal = sections.reduce((sum, section) => sum + section.jumlahSoal, 0);
   if (totalSoal > MAX_TOTAL_QUESTIONS) {
     return {
@@ -183,7 +225,7 @@ export async function createAssignment(raw: unknown): Promise<CreateResult> {
   }
   const durationSeconds = resolveDurationSeconds(
     input.timingMode,
-    totalSoal,
+    examSeconds(exam, sections),
     input.customMinutes ?? null,
   );
 
@@ -193,10 +235,11 @@ export async function createAssignment(raw: unknown): Promise<CreateResult> {
   }
 
   const drawSections: DrawSection[] = sections.map((section) => ({
+    examId: exam.id,
     subject: section.subject,
     count: section.jumlahSoal,
     filters: section.filters ?? null,
-    blueprint: section.blueprint ?? false,
+    blueprint: section.blueprint ? blueprintWeights(exam, section.subject) : null,
   }));
 
   // Option order is shuffled once and then stored, so reloading never
@@ -229,6 +272,9 @@ export async function createAssignment(raw: unknown): Promise<CreateResult> {
         .insert(assignments)
         .values({
           judul,
+          examId: exam.id,
+          // Frozen here so a later change to exam.json never rescores this work.
+          scoringJson: JSON.stringify(exam.scoring),
           selectionMode: 'random',
           timingMode: input.timingMode,
           durationSeconds,

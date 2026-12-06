@@ -3,12 +3,7 @@ import { notFound, redirect } from 'next/navigation';
 import { ItemExplanation } from '@/components/ItemExplanation';
 import { listAttemptRuns, loadAttemptView, loadReviewExtras } from '@/lib/attempt';
 import { resetAttempt } from '@/actions/attempt';
-import {
-  SUBJECT_LABEL,
-  competencyLabel,
-  domainLabel,
-  type Subject,
-} from '@/domain/blueprint';
+import { competencyLabel, domainLabel, subjectLabel, type Subject } from '@/domain/exam';
 import { displayScore, parseBreakdown } from '@/domain/scoring';
 import { humanizeDuration } from '@/domain/timing';
 import { STATUS_LABEL, formatDateTime, scoreTone } from '@/lib/ui';
@@ -166,7 +161,7 @@ export async function AttemptReview({ attemptId, basePath, canReset = true, erro
         <section className="mt-5 grid gap-3 sm:grid-cols-3">
           {breakdown.bySubject.map((item) => (
             <div key={item.key} className="rounded-2xl border border-line bg-surface p-4">
-              <p className="text-xs text-muted">{SUBJECT_LABEL[item.key as Subject] ?? item.key}</p>
+              <p className="text-xs text-muted">{subjectLabel(view.exam, item.key)}</p>
               <p className={`mt-1 text-2xl font-bold ${scoreTone(item.percent)}`}>
                 {displayScore(item.percent)}
               </p>
@@ -194,7 +189,9 @@ export async function AttemptReview({ attemptId, basePath, canReset = true, erro
                 {items.map((item) => {
                   const [subject, key] = item.key.split(':') as [Subject, string];
                   const label =
-                    kind === 'domain' ? domainLabel(subject, key) : competencyLabel(subject, key);
+                    kind === 'domain'
+                      ? domainLabel(view.exam, subject, key)
+                      : competencyLabel(view.exam, subject, key);
                   return (
                     <li key={item.key} className="flex items-center justify-between gap-3">
                       <span className="min-w-0 truncate">{label}</span>
@@ -253,9 +250,9 @@ export async function AttemptReview({ attemptId, basePath, canReset = true, erro
                     />
                   </td>
                   <td className="hidden p-3 text-xs text-muted sm:table-cell">
-                    {SUBJECT_LABEL[question.subject]}
+                    {question.subjectLabel}
                     <br />
-                    {domainLabel(question.subject, question.domain)}
+                    {domainLabel(view.exam, question.subject, question.domain)}
                   </td>
                   <td className={`p-2 font-mono text-xs break-all sm:break-words sm:p-3 ${tepat ? 'text-ok' : 'text-bad'}`}>
                     {murid}

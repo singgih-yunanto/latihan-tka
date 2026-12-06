@@ -1,4 +1,3 @@
-import type { Subject } from '@/domain/blueprint';
 
 /** Small presentation helpers shared across pages. */
 
@@ -34,11 +33,33 @@ export function initials(nama: string): string {
   return parts.map((part) => part[0]?.toUpperCase() ?? '').join('') || '?';
 }
 
-export const SUBJECT_BADGE: Record<Subject, string> = {
-  bahasa_indonesia: 'bg-sky-500/15 text-sky-700 dark:text-sky-300',
-  matematika: 'bg-violet-500/15 text-violet-700 dark:text-violet-300',
-  ipas: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300',
+const BADGES = [
+  'bg-sky-500/15 text-sky-700 dark:text-sky-300',
+  'bg-violet-500/15 text-violet-700 dark:text-violet-300',
+  'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300',
+  'bg-amber-500/15 text-amber-700 dark:text-amber-300',
+  'bg-rose-500/15 text-rose-700 dark:text-rose-300',
+  'bg-teal-500/15 text-teal-700 dark:text-teal-300',
+];
+
+/** Familiar subjects keep their colour in every exam. */
+const KNOWN_BADGE: Record<string, string> = {
+  bahasa_indonesia: BADGES[0],
+  matematika: BADGES[1],
+  ipas: BADGES[2],
 };
+
+/**
+ * Badge colours for a subject key. Subjects are defined per exam, so any other
+ * key gets a stable colour picked from its name.
+ */
+export function subjectBadge(subject: string): string {
+  const known = KNOWN_BADGE[subject];
+  if (known) return known;
+  let hash = 0;
+  for (const char of subject) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return BADGES[hash % BADGES.length];
+}
 
 export const STATUS_LABEL: Record<string, string> = {
   belum_mulai: 'Belum dikerjakan',
@@ -106,6 +127,6 @@ export function sectionDrawLabel(filtersJson: string | null): string {
   const filtered = ['domains', 'competencies', 'difficulties', 'types'].some(
     (key) => Array.isArray(parsed[key]) && (parsed[key] as unknown[]).length > 0,
   );
-  const labels = [parsed.blueprint === true ? 'kisi TKA' : '', filtered ? 'difilter' : ''].filter(Boolean);
+  const labels = [parsed.blueprint === true ? 'kisi ujian' : '', filtered ? 'difilter' : ''].filter(Boolean);
   return labels.length ? ` (${labels.join(', ')})` : '';
 }

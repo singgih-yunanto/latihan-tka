@@ -3,9 +3,8 @@ import { sqlite } from '@/db/client';
 import { setRankingEnabled, setRankingHidden } from '@/actions/ranking';
 import { ActionForm } from '@/components/ActionForm';
 import { visibleStudentIds } from '@/domain/access';
-import { SUBJECTS, SUBJECT_SHORT, type Subject } from '@/domain/blueprint';
+import { isSubjectOf, listExams, subjectShort, type ExamDefinition, type Subject } from '@/domain/exam';
 import {
-  MIN_RANKING_ITEMS,
   RANKING_WINDOW_DAYS,
   computeRanking,
   windowStart,
@@ -18,7 +17,7 @@ import { closeExpiredFor } from '@/lib/grading';
 import { avatarClass, initials, scoreTone } from '@/lib/ui';
 
 /**
- * The shared ranking board, for every role.
+ * The shared ranking board, for every role, one board per exam.
  *
  * Students and parents see every ranked child here -- the one deliberate read
  * across families -- so the board shows aggregates only and links nowhere.
@@ -28,14 +27,30 @@ import { avatarClass, initials, scoreTone } from '@/lib/ui';
 type Mapel = Subject | 'semua';
 type Periode = '30' | 'semua';
 
-export type RankingSearch = { mapel?: string; periode?: string };
+export type RankingSearch = { ujian?: string; mapel?: string; periode?: string };
 
-function parseSearch(search: RankingSearch): { mapel: Mapel; periode: Periode } {
-  const mapel = (SUBJECTS as readonly string[]).includes(search.mapel ?? '')
-    ? (search.mapel as Subject)
-    : 'semua';
+function parseSearch(search: RankingSearch, exam: ExamDefinition): { mapel: Mapel; periode: Periode } {
+  const mapel = isSubjectOf(exam, search.mapel) ? search.mapel : 'semua';
   const periode = search.periode === 'semua' ? 'semua' : '30';
   return { mapel, periode };
+}
+
+/**
+ * Exams worth a tab: active ones, plus inactive ones that still have finished
+ * work to rank.
+ */
+function boardExams(): ExamDefinition[] {
+  const withWork = new Set(
+    (
+      sqlite
+        .prepare(
+          `SELECT DISTINCT s.exam_id FROM attempts a JOIN assignments s ON s.id = a.assignment_id
+            WHERE a.status = 'selesai'`,
+        )
+        .all() as { exam_id: string }[]
+    ).map((r) => r.exam_id),
+  );
+  return listExams(sqlite).filter((exam) => exam.aktif || withWork.has(exam.id));
 }
 
 type Props = {
@@ -61,14 +76,29 @@ export function RankingView({ actor, basePath, search }: Props) {
     );
   }
 
-  const { mapel, periode } = parseSearch(search);
+  const exams = boardExams();
+  const exam = exams.find((e) => e.id === search.ujian) ?? exams[0];
+  if (!exam) {
+    return (
+      <div>
+        <h1 className="text-2xl font-bold">Peringkat</h1>
+        <p className="mt-6 rounded-2xl border border-line bg-surface p-8 text-center text-muted">
+          Belum ada ujian. Jalankan <code>npm run bank:sync</code> di server.
+        </p>
+      </div>
+    );
+  }
+  const minItems = exam.ranking.minItems;
+  const { mapel, periode } = parseSearch(search, exam);
   const since = periode === '30' ? windowStart(RANKING_WINDOW_DAYS) : null;
 
   // Lapsed attempts are graded first, so they count on the board.
   closeExpiredFor(null);
   const { ranked, unqualified } = computeRanking(sqlite, {
+    examId: exam.id,
     subject: mapel === 'semua' ? null : mapel,
     since,
+    minItems,
   });
 
   const mine = new Set(isAdmin ? [] : visibleStudentIds(sqlite, actor));
@@ -79,8 +109,13 @@ export function RankingView({ actor, basePath, search }: Props) {
         .all() as { id: number; nama: string }[])
     : [];
 
-  const href = (next: Partial<{ mapel: Mapel; periode: Periode }>) => {
-    const params = new URLSearchParams({ mapel: next.mapel ?? mapel, periode: next.periode ?? periode });
+  const href = (next: Partial<{ ujian: string; mapel: Mapel; periode: Periode }>) => {
+    const params = new URLSearchParams({
+      ujian: next.ujian ?? exam.id,
+      // Subjects belong to one exam, so switching exams starts from "Semua".
+      mapel: next.ujian ? 'semua' : (next.mapel ?? mapel),
+      periode: next.periode ?? periode,
+    });
     return `${basePath}?${params}`;
   };
   const tab = (active: boolean) =>
@@ -94,8 +129,8 @@ export function RankingView({ actor, basePath, search }: Props) {
         <div>
           <h1 className="text-2xl font-bold">Peringkat</h1>
           <p className="mt-1 text-sm text-muted">
-            Rata-rata nilai dari semua tugas yang sudah selesai. Murid masuk peringkat setelah
-            mengerjakan minimal {MIN_RANKING_ITEMS} soal.
+            Rata-rata nilai dari semua tugas {exam.nama} yang sudah selesai. Murid masuk peringkat
+            setelah mengerjakan minimal {minItems} soal.
           </p>
         </div>
         {isAdmin ? (
@@ -117,13 +152,22 @@ export function RankingView({ actor, basePath, search }: Props) {
         </p>
       ) : null}
 
-      <nav aria-label="Mata pelajaran" className="mt-5 flex flex-wrap gap-2">
+      {exams.length > 1 ? (
+        <nav aria-label="Ujian" className="mt-5 -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+          {exams.map((e) => (
+            <Link key={e.id} href={href({ ujian: e.id })} className={`shrink-0 ${tab(e.id === exam.id)}`}>
+              {e.nama}
+            </Link>
+          ))}
+        </nav>
+      ) : null}
+      <nav aria-label="Mata pelajaran" className={`${exams.length > 1 ? 'mt-2' : 'mt-5'} flex flex-wrap gap-2`}>
         <Link href={href({ mapel: 'semua' })} className={tab(mapel === 'semua')}>
           Semua mapel
         </Link>
-        {SUBJECTS.map((subject) => (
-          <Link key={subject} href={href({ mapel: subject })} className={tab(mapel === subject)}>
-            {SUBJECT_SHORT[subject]}
+        {exam.subjects.map(({ key }) => (
+          <Link key={key} href={href({ mapel: key })} className={tab(mapel === key)}>
+            {subjectShort(exam, key)}
           </Link>
         ))}
       </nav>
@@ -149,7 +193,7 @@ export function RankingView({ actor, basePath, search }: Props) {
                 </p>
               ) : (
                 <p className="mt-1 font-semibold">
-                  Belum masuk peringkat · {row.items}/{MIN_RANKING_ITEMS} soal
+                  Belum masuk peringkat · {row.items}/{minItems} soal
                 </p>
               )}
             </li>
@@ -180,7 +224,7 @@ export function RankingView({ actor, basePath, search }: Props) {
                   mine.has(row.studentId) ? 'border-brand/50 bg-brandsoft' : 'border-line'
                 }`}
               >
-                {row.nama} <span className="text-muted">· {row.items}/{MIN_RANKING_ITEMS}</span>
+                {row.nama} <span className="text-muted">· {row.items}/{minItems}</span>
               </li>
             ))}
           </ul>

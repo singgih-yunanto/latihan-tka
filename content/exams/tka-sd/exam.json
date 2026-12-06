@@ -1,0 +1,75 @@
+{
+  "id": "tka-sd",
+  "nama": "TKA SD",
+  "deskripsi": "Tes Kemampuan Akademik kelas 6 SD: Bahasa Indonesia, Matematika dan IPAS. Bahasa Indonesia dan Matematika mengikuti kerangka asesmen Pusmendik (Perka BSKAP 045/H/AN/2025); kerangka IPAS belum terbit sehingga strand-nya diturunkan dari kurikulum IPAS kelas 4-6.",
+  "urutan": 1,
+  "aktif": true,
+  "subjects": [
+    {
+      "key": "bahasa_indonesia",
+      "label": "Bahasa Indonesia",
+      "short": "B. Indonesia",
+      "provisional": false,
+      "itemsInRealExam": 30,
+      "minutesInRealExam": 75,
+      "bankTarget": 120,
+      "domains": [
+        { "key": "teks_informasi", "label": "Teks informasi", "target": 72 },
+        { "key": "teks_fiksi", "label": "Teks fiksi", "target": 48 }
+      ],
+      "competencies": [
+        { "key": "tekstual", "label": "Pemahaman tekstual" },
+        { "key": "inferensial", "label": "Pemahaman inferensial" },
+        { "key": "evaluasi_apresiasi", "label": "Evaluasi & apresiasi" }
+      ]
+    },
+    {
+      "key": "matematika",
+      "label": "Matematika",
+      "provisional": false,
+      "itemsInRealExam": 30,
+      "minutesInRealExam": 75,
+      "bankTarget": 120,
+      "domains": [
+        { "key": "bilangan", "label": "Bilangan", "target": 48 },
+        { "key": "geometri_pengukuran", "label": "Geometri & Pengukuran", "target": 42 },
+        { "key": "data_peluang", "label": "Data & Peluang", "target": 30 }
+      ],
+      "competencies": [
+        { "key": "pengetahuan_matematis", "label": "Pengetahuan matematis" },
+        { "key": "representasi", "label": "Representasi matematis" },
+        { "key": "penalaran", "label": "Penalaran" },
+        { "key": "penyelesaian_masalah", "label": "Penyelesaian masalah" },
+        { "key": "koneksi", "label": "Koneksi matematis" }
+      ]
+    },
+    {
+      "key": "ipas",
+      "label": "IPAS",
+      "provisional": true,
+      "itemsInRealExam": 30,
+      "minutesInRealExam": 75,
+      "bankTarget": 120,
+      "domains": [
+        { "key": "makhluk_hidup", "label": "Makhluk hidup & ekosistem", "target": 20 },
+        { "key": "tubuh_manusia", "label": "Tubuh manusia & kesehatan", "target": 16 },
+        { "key": "zat_perubahan", "label": "Zat & perubahannya", "target": 12 },
+        { "key": "energi_gaya", "label": "Energi, gaya & gerak", "target": 20 },
+        { "key": "bumi_antariksa", "label": "Bumi & antariksa", "target": 16 },
+        { "key": "geografi", "label": "Manusia, tempat & lingkungan", "target": 14 },
+        { "key": "sejarah", "label": "Waktu & perubahan", "target": 12 },
+        { "key": "sosial_ekonomi", "label": "Sosial-budaya & ekonomi", "target": 10 }
+      ],
+      "competencies": [
+        { "key": "pemahaman_konsep", "label": "Pemahaman konsep" },
+        { "key": "penerapan", "label": "Penerapan" },
+        { "key": "penalaran_inkuiri", "label": "Penalaran & inkuiri" }
+      ]
+    }
+  ],
+  "questionTypes": ["pg", "pgk_multi", "pgk_kategori"],
+  "typeMix": { "pg": 0.7, "pgk_multi": 0.2, "pgk_kategori": 0.1 },
+  "difficultyMix": { "mudah": 0.3, "sedang": 0.5, "sulit": 0.2 },
+  "scoring": { "partialCredit": true, "wrongPenalty": 0 },
+  "ranking": { "minItems": 20 }
+}

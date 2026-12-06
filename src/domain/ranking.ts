@@ -1,5 +1,5 @@
 import type { Database } from 'better-sqlite3';
-import type { Subject } from './blueprint';
+import { DEFAULT_MIN_RANKING_ITEMS, type Subject } from './exam';
 import { parseIdList } from './question';
 import { parseBreakdown } from './scoring';
 
@@ -11,13 +11,16 @@ import { parseBreakdown } from './scoring';
  * avatar colour and pooled numbers. Never attempt ids, answers or anything a
  * page could link through to another child's work.
  *
+ * The board is per exam: scores from different exams measure different
+ * things, so they are never pooled together.
+ *
  * A score is pooled -- total points over total possible points -- rather than
  * a mean of per-attempt percentages, so a five-question quiz weighs a fifth of a
  * 25-question one instead of the same.
  */
 
 /** Fewer answered questions than this in a scope and a student is not ranked yet. */
-export const MIN_RANKING_ITEMS = 20;
+export const MIN_RANKING_ITEMS = DEFAULT_MIN_RANKING_ITEMS;
 
 /** The "last N days" window offered on the board. */
 export const RANKING_WINDOW_DAYS = 30;
@@ -42,15 +45,18 @@ export type RankingRow = {
 
 export type Ranking = {
   ranked: RankingRow[];
-  /** Students with some finished work, but below MIN_RANKING_ITEMS. */
+  /** Students with some finished work, but below the minimum. */
   unqualified: RankingRow[];
 };
 
 export type RankingOptions = {
-  /** null = every subject. */
+  examId: string;
+  /** null = every subject of the exam. */
   subject: Subject | null;
   /** Epoch seconds; only work submitted at or after this counts. null = all time. */
   since: number | null;
+  /** The exam's ranking.minItems; MIN_RANKING_ITEMS when absent. */
+  minItems?: number;
 };
 
 type AttemptRow = {
@@ -65,19 +71,24 @@ type AttemptRow = {
 
 type Tally = { points: number; max: number; items: number; correct: number; attempts: number };
 
-export function computeRanking(sqlite: Database, { subject, since }: RankingOptions): Ranking {
+export function computeRanking(
+  sqlite: Database,
+  { examId, subject, since, minItems = MIN_RANKING_ITEMS }: RankingOptions,
+): Ranking {
   const rows = sqlite
     .prepare(
       `SELECT a.user_id, u.nama, u.avatar_warna, a.score_points, a.score_max,
               a.score_breakdown_json, a.question_order_json
          FROM attempts a
          JOIN users u ON u.id = a.user_id
+         JOIN assignments s ON s.id = a.assignment_id
         WHERE a.status = 'selesai'
+          AND s.exam_id = ?
           AND a.score_max > 0
           AND u.role = 'student' AND u.aktif = 1 AND u.ranking_hidden = 0
           AND (? IS NULL OR a.submitted_at >= ?)`,
     )
-    .all(since, since) as AttemptRow[];
+    .all(examId, since, since) as AttemptRow[];
 
   const tallies = new Map<number, Tally & { nama: string; avatarWarna: string }>();
   for (const row of rows) {
@@ -108,7 +119,7 @@ export function computeRanking(sqlite: Database, { subject, since }: RankingOpti
   }));
 
   const ranked = all
-    .filter((r) => r.items >= MIN_RANKING_ITEMS)
+    .filter((r) => r.items >= minItems)
     .sort((a, b) => b.percent - a.percent || b.items - a.items || a.nama.localeCompare(b.nama, 'id'));
   ranked.forEach((row, i) => {
     const previous = ranked[i - 1];
@@ -116,7 +127,7 @@ export function computeRanking(sqlite: Database, { subject, since }: RankingOpti
   });
 
   const unqualified = all
-    .filter((r) => r.items < MIN_RANKING_ITEMS)
+    .filter((r) => r.items < minItems)
     .sort((a, b) => b.items - a.items || a.nama.localeCompare(b.nama, 'id'));
 
   return { ranked, unqualified };

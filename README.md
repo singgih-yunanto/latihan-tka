@@ -72,27 +72,30 @@ To install on a server, see **[docs/DEPLOY.md](docs/DEPLOY.md)**.
 | `npm run db:backup` | Back up the database (VACUUM INTO) |
 | `npm run bank:validate` | Check the question bank files |
 | `npm run bank:sync` | Sync the question bank into the database |
-| `npm run bank:stats` | Report bank coverage against the blueprint targets |
-| `npm run bank:simulate` | Estimate how many more full TKA papers each student can sit without repeats |
+| `npm run bank:stats` | Report bank coverage against each exam's targets (`-- --ujian <id>` for one) |
+| `npm run bank:simulate` | Estimate how many more full papers of an exam each student can sit without repeats |
 | `npm run seed:users -- "Name"` | Add students and issue their default credentials |
 | `npm run create:admin` | Create the first admin account (prompts for a password) |
 
 ## Adding questions
 
-The question bank is a set of JSON files under `content/bank/`, one file per
-batch. To add questions, write a new batch file there. The authoring rules live in
-[docs/BLUEPRINT-TKA.md](docs/BLUEPRINT-TKA.md) and
+The app runs one or more exams (*ujian*); TKA SD is the first. Each lives in
+its own folder, `content/exams/<id>/`, with an `exam.json` (subjects, strands,
+targets, timing, scoring) and a `bank/` of JSON batch files. To add questions,
+write a new batch file there; to add a whole exam, add a folder (see
+[docs/EXAMS.md](docs/EXAMS.md)). TKA's authoring rules live in
+[content/exams/tka-sd/BLUEPRINT.md](content/exams/tka-sd/BLUEPRINT.md) and
 [docs/FIGURE-GUIDE.md](docs/FIGURE-GUIDE.md). Afterwards run
 `npm run bank:validate && npm run bank:sync`.
 
 ## Project layout
 
 ```
-src/domain/      Core logic: blueprint, drawing, scoring, shuffling, timing, figures
+src/domain/      Core logic: exams, drawing, scoring, shuffling, timing, figures
 src/db/          Drizzle schema, SQLite connection, migrations
 src/app/         Student pages (/) and admin panel (/admin)
 src/components/  Question runner, figure component, assignment form
-content/bank/    Question bank (source of truth)
+content/exams/   Exams and their question banks (source of truth)
 scripts/         Command line tooling
 deploy/          systemd units, Nginx config, certificate and deploy scripts
 docs/            Blueprint, figure guide, admin guide, deployment guide
@@ -112,4 +115,4 @@ Bahasa Indonesia and Matematika follow the official Pusmendik assessment
 framework. IPAS is marked **provisional**: its addition to elementary TKA was
 only announced for 2027 and the official framework has not been published yet,
 so its strands are derived from the IPAS curriculum for grades 4–6. Once the
-official guidance is released, editing `src/domain/blueprint.ts` is enough.
+official guidance is released, editing `content/exams/tka-sd/exam.json` is enough.

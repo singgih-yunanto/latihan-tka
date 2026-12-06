@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { allQuestions, validateBank } from '../scripts/bank-lib';
-import { BLUEPRINT, SUBJECTS } from '../src/domain/blueprint';
+import { subjectSpec } from '../src/domain/exam';
 import { fingerprintOf } from '../src/domain/fingerprint';
 
 /**
@@ -8,8 +8,12 @@ import { fingerprintOf } from '../src/domain/fingerprint';
  * slip through in a broken state.
  */
 
-const { files, issues } = validateBank();
-const questions = allQuestions(files).map(({ question }) => question);
+const { exams, files, issues } = validateBank();
+const entries = allQuestions(files);
+const questions = entries.map(({ question }) => question);
+const examById = new Map(exams.map((e) => [e.definition.id, e.definition]));
+/** TKA's authoring rules (passages, figures) are its own, not every exam's. */
+const tka = entries.filter((e) => e.examId === 'tka-sd').map(({ question }) => question);
 
 describe('question bank files', () => {
   it('pass every schema and cross-file check', () => {
@@ -31,23 +35,28 @@ describe('question bank files', () => {
     expect(new Set(prints).size).toBe(prints.length);
   });
 
-  it('only use strands and competencies the blueprint knows', () => {
-    for (const q of questions) {
-      const spec = BLUEPRINT[q.subject];
-      expect(spec.domains.map((d) => d.key)).toContain(q.domain);
-      expect(spec.competencies.map((c) => c.key)).toContain(q.competency);
+  it('only use strands and competencies their exam knows', () => {
+    for (const { examId, question: q } of entries) {
+      const spec = subjectSpec(examById.get(examId)!, q.subject);
+      expect(spec, `${q.id}: subject ${q.subject}`).toBeDefined();
+      expect(spec!.domains.map((d) => d.key)).toContain(q.domain);
+      expect(spec!.competencies.map((c) => c.key)).toContain(q.competency);
     }
   });
 
+  it('has the TKA SD exam', () => {
+    expect(examById.has('tka-sd')).toBe(true);
+  });
+
   it('always attach Bahasa Indonesia items to a reading passage', () => {
-    const withoutStimulus = questions
+    const withoutStimulus = tka
       .filter((q) => q.subject === 'bahasa_indonesia' && !q.stimulusId)
       .map((q) => q.id);
     expect(withoutStimulus).toEqual([]);
   });
 
   it('give every Geometri & Pengukuran and Data & Peluang item a figure', () => {
-    const mustHaveFigure = questions.filter(
+    const mustHaveFigure = tka.filter(
       (q) =>
         q.subject === 'matematika' &&
         (q.domain === 'geometri_pengukuran' || q.domain === 'data_peluang'),
@@ -60,9 +69,12 @@ describe('question bank files', () => {
 });
 
 describe('question bank spread', () => {
-  it.each(SUBJECTS)('%s uses more than one question format', (subject) => {
-    const mine = questions.filter((q) => q.subject === subject);
+  const subjects = exams.flatMap(({ definition: exam }) =>
+    exam.questionTypes.length > 1 ? exam.subjects.map((s) => [exam.id, s.key] as const) : [],
+  );
+  it.each(subjects)('%s / %s uses more than one question format', (examId, subject) => {
+    const mine = entries.filter((e) => e.examId === examId && e.question.subject === subject);
     if (mine.length === 0) return;
-    expect(new Set(mine.map((q) => q.type)).size).toBeGreaterThanOrEqual(2);
+    expect(new Set(mine.map((e) => e.question.type)).size).toBeGreaterThanOrEqual(2);
   });
 });

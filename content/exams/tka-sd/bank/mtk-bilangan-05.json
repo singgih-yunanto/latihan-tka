@@ -1,0 +1,138 @@
+{
+  "batch": "mtk-bilangan-05",
+  "note": "Matematika - Bilangan: mixed fraction/decimal operations, LCM in prime-factor form, comparing fractions/decimals/percents (Erlangga pattern gap)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-bil-0080",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hasil dari $\\frac{3}{4} \\times 12 - 1{,}5 : \\frac{3}{5}$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$6\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$12\\frac{1}{2}$"
+        },
+        {
+          "id": "c",
+          "text": "$8\\frac{1}{10}$"
+        },
+        {
+          "id": "d",
+          "text": "$5\\frac{1}{2}$"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perkalian dan pembagian dikerjakan lebih dulu daripada pengurangan. $\\frac{3}{4} \\times 12 = 9$. $1{,}5 : \\frac{3}{5} = \\frac{3}{2} \\times \\frac{5}{3} = \\frac{5}{2} = 2\\frac{1}{2}$. Jadi $9 - 2\\frac{1}{2} = 6\\frac{1}{2}$. Jawaban $12\\frac{1}{2}$ muncul jika pengurangan dikerjakan lebih dulu, dan $8\\frac{1}{10}$ muncul jika membagi dengan $\\frac{3}{5}$ dikira sama dengan mengalikan $\\frac{3}{5}$."
+    },
+    {
+      "id": "mtk-bil-0081",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Nisa mempunyai $1{,}25$ kg gula. Ia membeli lagi $\\frac{3}{4}$ kg gula. Nisa lalu membuat 4 loyang kue. Setiap loyang memerlukan $\\frac{3}{8}$ kg gula. Sisa gula Nisa sekarang adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{2}$ kg"
+        },
+        {
+          "id": "b",
+          "text": "$1\\frac{5}{8}$ kg"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{7}{8}$ kg"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{4}$ kg"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Gula seluruhnya $1{,}25 + \\frac{3}{4} = 1\\frac{1}{4} + \\frac{3}{4} = 2$ kg. Gula yang dipakai $4 \\times \\frac{3}{8} = \\frac{12}{8} = 1\\frac{1}{2}$ kg. Sisa gula $2 - 1\\frac{1}{2} = \\frac{1}{2}$ kg. Jawaban $1\\frac{5}{8}$ kg muncul jika gula untuk satu loyang saja yang dikurangkan."
+    },
+    {
+      "id": "mtk-bil-0082",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "KPK dari 18, 24, dan 45 dalam bentuk faktorisasi prima adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2^3 \\times 3^2 \\times 5$"
+        },
+        {
+          "id": "b",
+          "text": "$2^3 \\times 3^3 \\times 5$"
+        },
+        {
+          "id": "c",
+          "text": "$2 \\times 3^2 \\times 5$"
+        },
+        {
+          "id": "d",
+          "text": "$2^2 \\times 3^2 \\times 5$"
+        }
+      ],
+      "answer": "a",
+      "explanation": "$18 = 2 \\times 3^2$, $24 = 2^3 \\times 3$, dan $45 = 3^2 \\times 5$. KPK diambil dari semua faktor prima dengan pangkat terbesar: $2^3$, $3^2$, dan $5$. Jadi KPK $= 2^3 \\times 3^2 \\times 5 = 360$. Pilihan $2^3 \\times 3^3 \\times 5$ keliru karena pangkat 3 yang terbesar hanya $3^2$; pangkat tidak dijumlahkan."
+    },
+    {
+      "id": "mtk-bil-0083",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$0{,}4$ sama dengan $\\frac{2}{5}$."
+        },
+        {
+          "id": "s2",
+          "text": "$75\\%$ lebih kecil daripada $\\frac{3}{5}$."
+        },
+        {
+          "id": "s3",
+          "text": "$0{,}35$ lebih besar daripada $30\\%$."
+        },
+        {
+          "id": "s4",
+          "text": "$\\frac{7}{8}$ sama dengan $0{,}78$."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar",
+        "s4": "salah"
+      },
+      "explanation": "Ubah semuanya ke bentuk desimal. $\\frac{2}{5} = 0{,}4$, jadi s1 benar. $75\\% = 0{,}75$ dan $\\frac{3}{5} = 0{,}6$; $0{,}75$ lebih besar, jadi s2 salah. $30\\% = 0{,}30$, dan $0{,}35 > 0{,}30$, jadi s3 benar. $\\frac{7}{8} = 7 : 8 = 0{,}875$, bukan $0{,}78$, jadi s4 salah."
+    }
+  ]
+}

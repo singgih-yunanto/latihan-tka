@@ -2,7 +2,7 @@ import { Figure } from '@/components/Figure';
 import { ReportQuestionButton } from '@/components/ReportQuestionButton';
 import type { ReviewExtras, RunnerQuestion } from '@/lib/attempt';
 import type { AnswerKey, Response } from '@/domain/question';
-import { SUBJECT_BADGE } from '@/lib/ui';
+import { subjectBadge } from '@/lib/ui';
 
 /**
  * One reviewed item: stem, figure, the options marked with key and pick, and
@@ -50,7 +50,7 @@ export function ItemExplanation({
       <div className="mb-3 flex flex-wrap items-center gap-2">
         <span className="text-sm font-bold">Soal {number}</span>
         <span
-          className={`rounded-md px-2 py-0.5 text-xs font-semibold ${SUBJECT_BADGE[question.subject]}`}
+          className={`rounded-md px-2 py-0.5 text-xs font-semibold ${subjectBadge(question.subject)}`}
         >
           {question.subjectLabel}
         </span>

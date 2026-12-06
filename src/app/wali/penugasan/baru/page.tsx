@@ -13,10 +13,10 @@ export const dynamic = 'force-dynamic';
 export default async function WaliBuatPenugasanPage({
   searchParams,
 }: {
-  searchParams: Promise<{ untuk?: string; latih?: string }>;
+  searchParams: Promise<{ ujian?: string; untuk?: string; latih?: string }>;
 }) {
   const me = await requireUser('parent');
-  const { blueprint, students } = assignmentFormData(me);
+  const { exams, students } = assignmentFormData(me);
   const preset = presetFromSearch(await searchParams);
 
   if (students.length === 0) {
@@ -42,7 +42,7 @@ export default async function WaliBuatPenugasanPage({
         </p>
       </div>
 
-      <AssignmentForm blueprint={blueprint} users={students} doneHref="/wali" preset={preset} />
+      <AssignmentForm exams={exams} users={students} doneHref="/wali" preset={preset} />
     </div>
   );
 }

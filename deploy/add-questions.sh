@@ -6,7 +6,7 @@
 # Usage:  sudo -u tka /opt/tka/deploy/add-questions.sh            # git pull first
 #         sudo -u tka /opt/tka/deploy/add-questions.sh --no-pull  # files already copied in
 #
-# Steps: fetch content/bank/*.json, validate it, back up the database, run
+# Steps: fetch content/exams/ (each exam's exam.json and bank/*.json), validate it, back up the database, run
 # bank:sync, and copy any raster figures into the live release. Inline SVG
 # figures live in the database, so new items are drawable the moment the sync
 # finishes. New *raster* files (content/assets/) are the exception: the

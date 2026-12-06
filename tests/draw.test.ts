@@ -3,12 +3,15 @@ import type Database from 'better-sqlite3';
 import {
   NotEnoughQuestionsError,
   apportion,
+  blueprintWeights,
   countAvailable,
   drawForUser,
   drawSection,
   recordHistory,
 } from '../src/domain/draw';
-import { addQuestion, addUser, makeTestDb, seedQuestions } from './helpers/testDb';
+import { addQuestion, addUser, makeTestDb, seedQuestions, tkaExam } from './helpers/testDb';
+
+const TKA = tkaExam();
 
 function setup(): { sqlite: Database.Database; userId: number } {
   const sqlite = makeTestDb();
@@ -21,11 +24,11 @@ describe('no-repeat drawing', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 60);
 
-    const first = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 30 }]);
+    const first = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 30 }]);
     recordHistory(sqlite, userId, first, null);
     expect(first).toHaveLength(30);
 
-    const second = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 30 }]);
+    const second = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 30 }]);
     recordHistory(sqlite, userId, second, null);
 
     expect(second).toHaveLength(30);
@@ -38,8 +41,8 @@ describe('no-repeat drawing', () => {
     seedQuestions(sqlite, 'ipas', 20);
 
     const drawn = drawForUser(sqlite, userId, [
-      { subject: 'ipas', count: 5 },
-      { subject: 'ipas', count: 5 },
+      { examId: 'tka-sd', subject: 'ipas', count: 5 },
+      { examId: 'tka-sd', subject: 'ipas', count: 5 },
     ]);
 
     expect(new Set(drawn).size).toBe(drawn.length);
@@ -51,7 +54,7 @@ describe('no-repeat drawing', () => {
     const users = ['Adi', 'Bima', 'Citra'].map((nama) => addUser(sqlite, nama));
 
     const sets = users.map((userId) => {
-      const drawn = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 30 }]);
+      const drawn = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 30 }]);
       recordHistory(sqlite, userId, drawn, null);
       return drawn;
     });
@@ -68,9 +71,9 @@ describe('no-repeat drawing', () => {
     seedQuestions(sqlite, 'ipas', 30, 'ipas');
 
     const drawn = drawForUser(sqlite, userId, [
-      { subject: 'bahasa_indonesia', count: 10 },
-      { subject: 'matematika', count: 15 },
-      { subject: 'ipas', count: 5 },
+      { examId: 'tka-sd', subject: 'bahasa_indonesia', count: 10 },
+      { examId: 'tka-sd', subject: 'matematika', count: 15 },
+      { examId: 'tka-sd', subject: 'ipas', count: 5 },
     ]);
 
     expect(drawn).toHaveLength(30);
@@ -93,6 +96,7 @@ describe('no-repeat drawing', () => {
     seedQuestions(sqlite, 'matematika', 10, 'lain');
 
     const drawn = drawSection(sqlite, userId, {
+      examId: 'tka-sd',
       subject: 'matematika',
       count: 5,
       filters: { domains: ['geometri_pengukuran'] },
@@ -108,7 +112,7 @@ describe('running out of questions', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 10);
 
-    expect(() => drawForUser(sqlite, userId, [{ subject: 'matematika', count: 20 }])).toThrow(
+    expect(() => drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 20 }])).toThrow(
       NotEnoughQuestionsError,
     );
   });
@@ -117,11 +121,11 @@ describe('running out of questions', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 10);
 
-    const drawn = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 10 }]);
+    const drawn = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 10 }]);
     recordHistory(sqlite, userId, drawn, null);
-    expect(countAvailable(sqlite, userId, 'matematika')).toBe(0);
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'matematika')).toBe(0);
 
-    const repeated = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 6 }], true);
+    const repeated = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 6 }], true);
     expect(repeated).toHaveLength(6);
     expect(new Set(repeated).size).toBe(6);
   });
@@ -130,10 +134,10 @@ describe('running out of questions', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'ipas', 25);
 
-    expect(countAvailable(sqlite, userId, 'ipas')).toBe(25);
-    const drawn = drawForUser(sqlite, userId, [{ subject: 'ipas', count: 10 }]);
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'ipas')).toBe(25);
+    const drawn = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'ipas', count: 10 }]);
     recordHistory(sqlite, userId, drawn, null);
-    expect(countAvailable(sqlite, userId, 'ipas')).toBe(15);
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'ipas')).toBe(15);
   });
 
   it('one student history does not affect another student', () => {
@@ -142,11 +146,11 @@ describe('running out of questions', () => {
     const eka = addUser(sqlite, 'Eka');
     seedQuestions(sqlite, 'matematika', 30);
 
-    const drawn = drawForUser(sqlite, dina, [{ subject: 'matematika', count: 30 }]);
+    const drawn = drawForUser(sqlite, dina, [{ examId: 'tka-sd', subject: 'matematika', count: 30 }]);
     recordHistory(sqlite, dina, drawn, null);
 
-    expect(countAvailable(sqlite, dina, 'matematika')).toBe(0);
-    expect(countAvailable(sqlite, eka, 'matematika')).toBe(30);
+    expect(countAvailable(sqlite, dina, 'tka-sd', 'matematika')).toBe(0);
+    expect(countAvailable(sqlite, eka, 'tka-sd', 'matematika')).toBe(30);
   });
 });
 
@@ -155,7 +159,7 @@ describe('content fingerprints', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 5);
 
-    const first = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 5 }]);
+    const first = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 5 }]);
     recordHistory(sqlite, userId, first, null);
 
     // The same question, copied into the bank under a fresh id.
@@ -164,8 +168,8 @@ describe('content fingerprints', () => {
       .prepare('UPDATE questions SET fingerprint = (SELECT fingerprint FROM questions WHERE id = ?) WHERE id = ?')
       .run(first[0], 'mtk-baru-001');
 
-    expect(countAvailable(sqlite, userId, 'matematika')).toBe(0);
-    expect(() => drawForUser(sqlite, userId, [{ subject: 'matematika', count: 1 }])).toThrow(
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'matematika')).toBe(0);
+    expect(() => drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 1 }])).toThrow(
       NotEnoughQuestionsError,
     );
   });
@@ -177,9 +181,9 @@ describe('retired items', () => {
     seedQuestions(sqlite, 'ipas', 10);
     sqlite.prepare("UPDATE questions SET retired_by_admin = 1 WHERE id = 'ipas-000'").run();
 
-    const drawn = drawForUser(sqlite, userId, [{ subject: 'ipas', count: 9 }]);
+    const drawn = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'ipas', count: 9 }]);
     expect(drawn).not.toContain('ipas-000');
-    expect(countAvailable(sqlite, userId, 'ipas')).toBe(9);
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'ipas')).toBe(9);
   });
 });
 
@@ -189,8 +193,8 @@ describe('the same subject in two sections', () => {
     seedQuestions(sqlite, 'ipas', 10);
 
     const drawn = drawForUser(sqlite, userId, [
-      { subject: 'ipas', count: 5 },
-      { subject: 'ipas', count: 5 },
+      { examId: 'tka-sd', subject: 'ipas', count: 5 },
+      { examId: 'tka-sd', subject: 'ipas', count: 5 },
     ]);
 
     expect(drawn).toHaveLength(10);
@@ -203,8 +207,8 @@ describe('the same subject in two sections', () => {
 
     expect(() =>
       drawForUser(sqlite, userId, [
-        { subject: 'ipas', count: 5 },
-        { subject: 'ipas', count: 5 },
+        { examId: 'tka-sd', subject: 'ipas', count: 5 },
+        { examId: 'tka-sd', subject: 'ipas', count: 5 },
       ]),
     ).toThrow(NotEnoughQuestionsError);
   });
@@ -223,7 +227,7 @@ describe('blueprint-shaped draws', () => {
       }
     }
 
-    const drawn = drawSection(sqlite, userId, { subject: 'matematika', count: 30, blueprint: true });
+    const drawn = drawSection(sqlite, userId, { examId: 'tka-sd', subject: 'matematika', count: 30, blueprint: blueprintWeights(TKA, 'matematika') });
     expect(drawn).toHaveLength(30);
 
     const domainOf = sqlite.prepare('SELECT content_domain AS d, difficulty AS k FROM questions WHERE id = ?');
@@ -247,7 +251,7 @@ describe('blueprint-shaped draws', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 20); // all bilangan, all sedang
 
-    const drawn = drawSection(sqlite, userId, { subject: 'matematika', count: 15, blueprint: true });
+    const drawn = drawSection(sqlite, userId, { examId: 'tka-sd', subject: 'matematika', count: 15, blueprint: blueprintWeights(TKA, 'matematika') });
     expect(drawn).toHaveLength(15);
     expect(new Set(drawn).size).toBe(15);
   });
@@ -264,26 +268,26 @@ describe('repeats when the bank runs dry', () => {
   it('rotates through the pool instead of serving the same oldest items', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'matematika', 6);
-    const all = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 6 }]);
+    const all = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 6 }]);
     recordHistory(sqlite, userId, all, null);
     // Make the order of first sight explicit.
     all.forEach((id, i) =>
       sqlite.prepare('UPDATE user_question_history SET seen_at = ? WHERE question_id = ?').run(1000 + i, id),
     );
 
-    const round1 = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 3 }], true);
+    const round1 = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 3 }], true);
     expect(round1.sort()).toEqual(all.slice(0, 3).sort());
     recordHistory(sqlite, userId, round1, null);
 
     // Those three were just seen again, so the next repeat takes the other three.
-    const round2 = drawForUser(sqlite, userId, [{ subject: 'matematika', count: 3 }], true);
+    const round2 = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'matematika', count: 3 }], true);
     expect(round2.sort()).toEqual(all.slice(3).sort());
   });
 
   it('repeats items the student got wrong before ones they got right', () => {
     const { sqlite, userId } = setup();
     seedQuestions(sqlite, 'ipas', 4);
-    const all = drawForUser(sqlite, userId, [{ subject: 'ipas', count: 4 }]);
+    const all = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'ipas', count: 4 }]);
 
     const assignment = sqlite.prepare("INSERT INTO assignments (judul) VALUES ('x')").run();
     const attempt = sqlite
@@ -303,7 +307,22 @@ describe('repeats when the bank runs dry', () => {
         .run(attempt.lastInsertRowid, id, id === wrong ? 0 : 1);
     }
 
-    const repeat = drawForUser(sqlite, userId, [{ subject: 'ipas', count: 1 }], true);
+    const repeat = drawForUser(sqlite, userId, [{ examId: 'tka-sd', subject: 'ipas', count: 1 }], true);
     expect(repeat).toEqual([wrong]);
+  });
+});
+
+describe('several exams in one bank', () => {
+  it('draws only from the assignment\'s own exam, even with a shared subject key', () => {
+    const { sqlite, userId } = setup();
+    seedQuestions(sqlite, 'matematika', 10, 'tka');
+    seedQuestions(sqlite, 'matematika', 10, 'lain', 'ujian-lain');
+
+    const drawn = drawForUser(sqlite, userId, [{ examId: 'ujian-lain', subject: 'matematika', count: 10 }]);
+    expect(drawn.every((id) => id.startsWith('lain-'))).toBe(true);
+    expect(countAvailable(sqlite, userId, 'tka-sd', 'matematika')).toBe(10);
+    expect(() =>
+      drawForUser(sqlite, userId, [{ examId: 'ujian-lain', subject: 'matematika', count: 11 }]),
+    ).toThrow(NotEnoughQuestionsError);
   });
 });

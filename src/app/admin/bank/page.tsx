@@ -1,23 +1,22 @@
 import Link from 'next/link';
 import { revalidatePath } from 'next/cache';
 import { and, count, desc, eq, inArray, isNull, like, or, type SQL } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import { questionReports, questions, stimuli, users } from '@/db/schema';
 import { Figure } from '@/components/Figure';
 import { buildRunnerQuestion } from '@/lib/attempt';
 import {
-  BLUEPRINT,
   DIFFICULTY_LABEL,
   QUESTION_TYPE_LABEL,
-  SUBJECTS,
-  SUBJECT_LABEL,
   domainLabel,
-  isSubject,
+  isSubjectOf,
+  listExams,
+  subjectLabel,
+  subjectSpec,
   type Difficulty,
   type QuestionType,
-  type Subject,
-} from '@/domain/blueprint';
-import { SUBJECT_BADGE } from '@/lib/ui';
+} from '@/domain/exam';
+import { subjectBadge } from '@/lib/ui';
 import { actionUser, requireUser } from '@/lib/auth';
 import { resolveReport } from '@/actions/report';
 import { ActionForm } from '@/components/ActionForm';
@@ -30,14 +29,19 @@ const PER_HALAMAN = 20;
 export default async function BankSoalPage({
   searchParams,
 }: {
-  searchParams: Promise<{ mapel?: string; materi?: string; cari?: string; hal?: string }>;
+  searchParams: Promise<{ ujian?: string; mapel?: string; materi?: string; cari?: string; hal?: string }>;
 }) {
   await requireUser('admin');
-  const { mapel, materi, cari, hal } = await searchParams;
+  const { ujian, mapel, materi, cari, hal } = await searchParams;
   const halaman = Math.max(1, Number(hal ?? '1') || 1);
 
+  const exams = listExams(sqlite);
+  const exam = exams.find((e) => e.id === ujian) ?? exams.find((e) => e.aktif) ?? exams[0] ?? null;
+  const mapelAktif = exam && isSubjectOf(exam, mapel) ? mapel : null;
+
   const filters: SQL[] = [];
-  if (mapel && isSubject(mapel)) filters.push(eq(questions.subject, mapel));
+  if (exam) filters.push(eq(questions.examId, exam.id));
+  if (mapelAktif) filters.push(eq(questions.subject, mapelAktif));
   if (materi) filters.push(eq(questions.contentDomain, materi));
   if (cari) {
     const pola = `%${cari}%`;
@@ -63,23 +67,24 @@ export default async function BankSoalPage({
     : [];
   const stimulusById = new Map(stimulusRows.map((row) => [row.id, row]));
 
-  const ringkasan = SUBJECTS.map((subject) => ({
-    subject,
-    label: SUBJECT_LABEL[subject],
-    target: BLUEPRINT[subject].bankTarget,
+  const ringkasan = (exam?.subjects ?? []).map((spec) => ({
+    subject: spec.key,
+    label: spec.label,
+    target: spec.bankTarget,
     jumlah:
       db
         .select({ n: count() })
         .from(questions)
         .where(
           and(
-            eq(questions.subject, subject),
+            eq(questions.examId, exam!.id),
+            eq(questions.subject, spec.key),
             eq(questions.aktif, true),
             eq(questions.retiredByAdmin, false),
           ),
         )
         .get()?.n ?? 0,
-    domains: BLUEPRINT[subject].domains.map((domain) => ({
+    domains: spec.domains.map((domain) => ({
       ...domain,
       jumlah:
         db
@@ -87,7 +92,8 @@ export default async function BankSoalPage({
           .from(questions)
           .where(
             and(
-              eq(questions.subject, subject),
+              eq(questions.examId, exam!.id),
+              eq(questions.subject, spec.key),
               eq(questions.contentDomain, domain.key),
               eq(questions.aktif, true),
               eq(questions.retiredByAdmin, false),
@@ -120,9 +126,11 @@ export default async function BankSoalPage({
       pesan: questionReports.pesan,
       createdAt: questionReports.createdAt,
       pelapor: users.nama,
+      examId: questions.examId,
     })
     .from(questionReports)
     .leftJoin(users, eq(users.id, questionReports.userId))
+    .leftJoin(questions, eq(questions.id, questionReports.questionId))
     .where(isNull(questionReports.resolvedAt))
     .orderBy(desc(questionReports.id))
     .limit(50)
@@ -131,7 +139,7 @@ export default async function BankSoalPage({
   const totalHalaman = Math.max(1, Math.ceil(total / PER_HALAMAN));
   const queryDasar = (patch: Record<string, string | undefined>) => {
     const params = new URLSearchParams();
-    const gabungan = { mapel, materi, cari, ...patch };
+    const gabungan = { ujian: exam?.id, mapel: mapelAktif ?? undefined, materi, cari, ...patch };
     for (const [key, value] of Object.entries(gabungan)) {
       if (value) params.set(key, value);
     }
@@ -139,15 +147,32 @@ export default async function BankSoalPage({
     return query ? `/admin/bank?${query}` : '/admin/bank';
   };
 
-  const mapelAktif = mapel && isSubject(mapel) ? mapel : null;
-
   return (
     <div>
       <h1 className="text-2xl font-bold">Bank soal</h1>
       <p className="mt-1 text-sm text-muted">
-        Sumber kebenarannya ada di <code>content/bank/*.json</code>. Tambah file batch baru di sana,
-        lalu jalankan <code>npm run bank:sync</code>.
+        Sumber kebenarannya ada di <code>content/exams/&lt;ujian&gt;/bank/*.json</code>. Tambah file
+        batch baru di sana, lalu jalankan <code>npm run bank:sync</code>.
       </p>
+
+      {exams.length > 1 ? (
+        <nav aria-label="Ujian" className="mt-4 -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+          {exams.map((e) => (
+            <Link
+              key={e.id}
+              href={`/admin/bank?ujian=${e.id}`}
+              className={`shrink-0 rounded-lg px-3 py-2 text-sm font-medium transition ${
+                e.id === exam?.id
+                  ? 'bg-brand text-white'
+                  : 'border border-line text-muted hover:border-brand hover:text-ink'
+              }`}
+            >
+              {e.nama}
+              {e.aktif ? '' : ' (nonaktif)'}
+            </Link>
+          ))}
+        </nav>
+      ) : null}
 
       {laporan.length > 0 ? (
         <section className="mt-5 rounded-2xl border border-warn bg-warnsoft/40 p-4 sm:p-5">
@@ -160,7 +185,13 @@ export default async function BankSoalPage({
               >
                 <div className="min-w-0 flex-1">
                   <Link
-                    href={queryDasar({ mapel: undefined, materi: undefined, cari: item.questionId, hal: undefined })}
+                    href={queryDasar({
+                      ujian: item.examId ?? undefined,
+                      mapel: undefined,
+                      materi: undefined,
+                      cari: item.questionId,
+                      hal: undefined,
+                    })}
                     className="font-mono text-xs text-brand underline underline-offset-2 break-words"
                   >
                     {item.questionId}
@@ -184,7 +215,7 @@ export default async function BankSoalPage({
             ))}
           </ul>
           <p className="mt-3 text-xs text-muted">
-            Perbaiki di <code>content/bank/*.json</code> lalu jalankan <code>npm run bank:sync</code>,
+            Perbaiki di <code>content/exams/&lt;ujian&gt;/bank/*.json</code> lalu jalankan <code>npm run bank:sync</code>,
             atau tarik soalnya dengan tombol di bawah. Nilai yang sudah diberikan tidak berubah: kunci
             dibekukan di tiap pengerjaan.
           </p>
@@ -222,6 +253,7 @@ export default async function BankSoalPage({
       </section>
 
       <form method="get" className="mt-6 flex flex-wrap gap-2 rounded-2xl border border-line bg-surface p-4">
+        {exam ? <input type="hidden" name="ujian" value={exam.id} /> : null}
         <select
           name="mapel"
           defaultValue={mapel ?? ''}
@@ -229,14 +261,14 @@ export default async function BankSoalPage({
           aria-label="Saring mata pelajaran"
         >
           <option value="">Semua mapel</option>
-          {SUBJECTS.map((subject) => (
-            <option key={subject} value={subject}>
-              {SUBJECT_LABEL[subject]}
+          {(exam?.subjects ?? []).map((spec) => (
+            <option key={spec.key} value={spec.key}>
+              {spec.label}
             </option>
           ))}
         </select>
 
-        {mapelAktif ? (
+        {exam && mapelAktif ? (
           <select
             name="materi"
             defaultValue={materi ?? ''}
@@ -244,7 +276,7 @@ export default async function BankSoalPage({
             aria-label="Saring materi"
           >
             <option value="">Semua materi</option>
-            {BLUEPRINT[mapelAktif].domains.map((domain) => (
+            {(subjectSpec(exam, mapelAktif)?.domains ?? []).map((domain) => (
               <option key={domain.key} value={domain.key}>
                 {domain.label}
               </option>
@@ -262,7 +294,7 @@ export default async function BankSoalPage({
           Terapkan
         </button>
         <Link
-          href="/admin/bank"
+          href={exam ? `/admin/bank?ujian=${exam.id}` : '/admin/bank'}
           className="rounded-xl border border-line px-4 py-2.5 text-sm font-medium"
         >
           Reset
@@ -279,8 +311,10 @@ export default async function BankSoalPage({
             row,
             row.stimulusId ? stimulusById.get(row.stimulusId) ?? null : null,
             undefined,
+            undefined,
+            exam,
           );
-          const subject = row.subject as Subject;
+          const subject = row.subject;
 
           return (
             <li
@@ -290,11 +324,11 @@ export default async function BankSoalPage({
               }`}
             >
               <div className="mb-3 flex flex-wrap items-center gap-2">
-                <span className={`rounded-md px-2 py-1 text-xs font-semibold ${SUBJECT_BADGE[subject]}`}>
-                  {SUBJECT_LABEL[subject]}
+                <span className={`rounded-md px-2 py-1 text-xs font-semibold ${subjectBadge(subject)}`}>
+                  {subjectLabel(exam, subject)}
                 </span>
                 <span className="rounded-md bg-surface2 px-2 py-1 text-xs text-muted">
-                  {domainLabel(subject, row.contentDomain)}
+                  {domainLabel(exam, subject, row.contentDomain)}
                 </span>
                 <span className="rounded-md bg-surface2 px-2 py-1 text-xs text-muted">
                   {QUESTION_TYPE_LABEL[row.type as QuestionType]}

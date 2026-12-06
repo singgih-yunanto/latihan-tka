@@ -1,6 +1,6 @@
 import { eq, inArray } from 'drizzle-orm';
 import { db, sqlite } from '@/db/client';
-import { attemptAnswers, attempts, questions } from '@/db/schema';
+import { assignments, attemptAnswers, attempts, questions } from '@/db/schema';
 import { isPastGrace } from '@/domain/timing';
 import { scoreAttempt, scoreItem, type ScoredItem } from '@/domain/scoring';
 import {
@@ -10,7 +10,7 @@ import {
   parseSnapshots,
   type Response,
 } from '@/domain/question';
-import type { Subject } from '@/domain/blueprint';
+import { parseScoringRules, type Subject } from '@/domain/exam';
 
 /**
  * The core of attempt grading.
@@ -38,6 +38,13 @@ export function gradeAndClose(attemptId: number): GradeOutcome | null {
     : [];
   const byId = new Map(rows.map((row) => [row.id, row]));
   const snapshots = parseSnapshots(attempt.itemSnapshotJson);
+  // The exam's rules as frozen when the assignment was made.
+  const assignment = db
+    .select({ scoringJson: assignments.scoringJson })
+    .from(assignments)
+    .where(eq(assignments.id, attempt.assignmentId))
+    .get();
+  const rules = parseScoringRules(assignment?.scoringJson);
 
   const answerRows = db
     .select()
@@ -81,7 +88,7 @@ export function gradeAndClose(attemptId: number): GradeOutcome | null {
       const item = effectiveItem(row, snapshots[questionId]);
       const response = responseById.get(questionId) ?? null;
       const result = item.answer
-        ? scoreItem(item.type, item.answer, response)
+        ? scoreItem(item.type, item.answer, response, rules)
         : { points: 0, pointsMax: 1, isCorrect: false };
 
       scored.push({

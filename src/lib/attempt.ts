@@ -1,5 +1,5 @@
 import { and, eq, inArray } from 'drizzle-orm';
-import { db } from '@/db/client';
+import { db, sqlite } from '@/db/client';
 import {
   assignmentSections,
   assignments,
@@ -10,7 +10,13 @@ import {
   stimuli,
   users,
 } from '@/db/schema';
-import { SUBJECT_LABEL, type Subject, type QuestionType } from '@/domain/blueprint';
+import {
+  getExam,
+  subjectLabel,
+  type ExamDefinition,
+  type QuestionType,
+  type Subject,
+} from '@/domain/exam';
 import type { Figure } from '@/domain/figure';
 import { purifySvg } from './svg-sanitize';
 import { applyOrder } from '@/domain/shuffle';
@@ -84,6 +90,8 @@ export type ReviewExtras = {
 export type AttemptView = {
   attempt: typeof attempts.$inferSelect;
   assignment: typeof assignments.$inferSelect;
+  /** The assignment's exam; null only if its definition is unreadable. */
+  exam: ExamDefinition | null;
   user: typeof users.$inferSelect;
   sections: (typeof assignmentSections.$inferSelect)[];
   questions: RunnerQuestion[];
@@ -111,7 +119,8 @@ export function buildRunnerQuestion(
   row: typeof questions.$inferSelect,
   stimulusRow: typeof stimuli.$inferSelect | null,
   optionOrder: string[] | undefined,
-  snapshot?: ItemSnapshot,
+  snapshot: ItemSnapshot | undefined,
+  exam: ExamDefinition | null,
 ): RunnerQuestion {
   const item = effectiveItem(row, snapshot);
   const body: QuestionBody = item.body ?? { kind: 'choices', choices: [] };
@@ -119,7 +128,7 @@ export function buildRunnerQuestion(
   const base = {
     id: row.id,
     subject: row.subject as Subject,
-    subjectLabel: SUBJECT_LABEL[row.subject as Subject] ?? row.subject,
+    subjectLabel: subjectLabel(exam, row.subject),
     domain: row.contentDomain,
     competency: row.competency,
     type: item.type as QuestionType,
@@ -164,6 +173,7 @@ export async function loadAttemptView(attemptId: number): Promise<AttemptView | 
     .get();
   const user = db.select().from(users).where(eq(users.id, attempt.userId)).get();
   if (!assignment || !user) return null;
+  const exam = getExam(sqlite, assignment.examId);
 
   const sections = db
     .select()
@@ -196,6 +206,7 @@ export async function loadAttemptView(attemptId: number): Promise<AttemptView | 
         row.stimulusId ? stimulusById.get(row.stimulusId) ?? null : null,
         optionOrders[row.id],
         snapshots[row.id],
+        exam,
       ),
     );
 
@@ -216,7 +227,7 @@ export async function loadAttemptView(attemptId: number): Promise<AttemptView | 
 
   const flagged = parseIdList(attempt.flaggedJson);
 
-  return { attempt, assignment, user, sections, questions: prepared, responses, points, flagged };
+  return { attempt, assignment, exam, user, sections, questions: prepared, responses, points, flagged };
 }
 
 /**

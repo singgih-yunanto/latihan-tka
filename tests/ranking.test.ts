@@ -11,9 +11,9 @@ function addFinished(
   sqlite: Database.Database,
   userId: number,
   parts: Part[],
-  { status = 'selesai', submittedAt = Math.floor(Date.now() / 1000) } = {},
+  { status = 'selesai', submittedAt = Math.floor(Date.now() / 1000), examId = 'tka-sd' } = {},
 ): void {
-  const assignment = sqlite.prepare("INSERT INTO assignments (judul) VALUES ('x')").run();
+  const assignment = sqlite.prepare("INSERT INTO assignments (judul, exam_id) VALUES ('x', ?)").run(examId);
   const points = parts.reduce((n, p) => n + p.points, 0);
   const max = parts.reduce((n, p) => n + p.max, 0);
   const breakdown = {
@@ -50,7 +50,7 @@ function addFinished(
 const mtk = (points: number, count = 20): Part => ({ subject: 'matematika', points, max: count, count });
 const ipas = (points: number, count = 20): Part => ({ subject: 'ipas', points, max: count, count });
 
-const all = { subject: null, since: null } as const;
+const all = { examId: 'tka-sd', subject: null, since: null } as const;
 
 describe('computeRanking', () => {
   it('pools points across attempts rather than averaging percentages', () => {
@@ -72,15 +72,15 @@ describe('computeRanking', () => {
     addFinished(sqlite, dina, [mtk(18), ipas(5)]);
     addFinished(sqlite, bayu, [mtk(10), ipas(19)]);
 
-    const matematika = computeRanking(sqlite, { subject: 'matematika', since: null });
+    const matematika = computeRanking(sqlite, { examId: 'tka-sd', subject: 'matematika', since: null });
     expect(matematika.ranked.map((r) => r.studentId)).toEqual([dina, bayu]);
     expect(matematika.ranked[0].percent).toBe(90);
 
-    const science = computeRanking(sqlite, { subject: 'ipas', since: null });
+    const science = computeRanking(sqlite, { examId: 'tka-sd', subject: 'ipas', since: null });
     expect(science.ranked.map((r) => r.studentId)).toEqual([bayu, dina]);
 
     // Bahasa Indonesia: nobody has any, so nobody appears at all.
-    const bahasa = computeRanking(sqlite, { subject: 'bahasa_indonesia', since: null });
+    const bahasa = computeRanking(sqlite, { examId: 'tka-sd', subject: 'bahasa_indonesia', since: null });
     expect(bahasa.ranked).toEqual([]);
     expect(bahasa.unqualified).toEqual([]);
   });
@@ -144,7 +144,7 @@ describe('computeRanking', () => {
     addFinished(sqlite, dina, [mtk(10)], { submittedAt: now - 86_400 });
 
     expect(computeRanking(sqlite, all).ranked[0].percent).toBe(75);
-    const recent = computeRanking(sqlite, { subject: null, since: now - 30 * 86_400 });
+    const recent = computeRanking(sqlite, { examId: 'tka-sd', subject: null, since: now - 30 * 86_400 });
     expect(recent.ranked[0]).toMatchObject({ percent: 50, attempts: 1 });
   });
 
@@ -157,7 +157,7 @@ describe('computeRanking', () => {
       .run(JSON.stringify(Array.from({ length: 20 }, (_, i) => `q${i}`)), dina);
 
     expect(computeRanking(sqlite, all).ranked[0]).toMatchObject({ percent: 75, items: 20 });
-    expect(computeRanking(sqlite, { subject: 'matematika', since: null }).ranked).toEqual([]);
+    expect(computeRanking(sqlite, { examId: 'tka-sd', subject: 'matematika', since: null }).ranked).toEqual([]);
   });
 });
 
@@ -169,5 +169,27 @@ describe('ranking switch', () => {
     expect(isRankingEnabled(sqlite)).toBe(false);
     setSetting(sqlite, RANKING_ENABLED, '1');
     expect(isRankingEnabled(sqlite)).toBe(true);
+  });
+});
+
+describe('one board per exam', () => {
+  it('never pools work from different exams, even under a shared subject key', () => {
+    const sqlite = makeTestDb();
+    const dina = addUser(sqlite, 'Dina');
+    const eka = addUser(sqlite, 'Eka');
+    addFinished(sqlite, dina, [mtk(20)]);
+    addFinished(sqlite, eka, [mtk(5)], { examId: 'ujian-lain' });
+
+    expect(computeRanking(sqlite, all).ranked.map((r) => r.studentId)).toEqual([dina]);
+    const lain = computeRanking(sqlite, { examId: 'ujian-lain', subject: 'matematika', since: null });
+    expect(lain.ranked).toMatchObject([{ studentId: eka, percent: 25 }]);
+  });
+
+  it("uses the exam's own minimum", () => {
+    const sqlite = makeTestDb();
+    const dina = addUser(sqlite, 'Dina');
+    addFinished(sqlite, dina, [mtk(5, 10)]);
+    expect(computeRanking(sqlite, all).ranked).toEqual([]);
+    expect(computeRanking(sqlite, { ...all, minItems: 10 }).ranked).toHaveLength(1);
   });
 });
