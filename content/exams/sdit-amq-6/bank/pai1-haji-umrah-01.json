@@ -1,0 +1,941 @@
+{
+  "batch": "pai1-haji-umrah-01",
+  "note": "PAI semester 1, Bab 3: haji dan umrah (pengertian, syarat, rukun, wajib, urutan manasik, bacaan, hikmah)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-005",
+      "subject": "pai_smt1",
+      "title": "Tabungan Haji Pak Darmo",
+      "textType": "cerita",
+      "body": "Sudah dua belas tahun Pak Darmo dan Bu Siti menyisihkan uang untuk berangkat haji. Tabungan mereka hampir cukup untuk biaya pergi, tinggal di sana, pulang, dan nafkah anak-anak selama ditinggal.\n\nSuatu hari, Pak Karim, tetangga mereka, jatuh sakit keras. Ia harus segera dioperasi, tetapi tidak punya biaya. Pak Darmo dan Bu Siti bermusyawarah, lalu memakai sebagian tabungan haji untuk membantu pengobatan Pak Karim.\n\n\"Insyaallah kita menabung lagi,\" kata Pak Darmo kepada anak-anaknya. \"Menolong orang yang sedang kesusahan juga ibadah yang besar.\"",
+      "source": "Cerita latihan, disusun mengikuti pesan buku PAI kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-pai-0001",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Ibadah haji termasuk rukun Islam yang ke- ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tiga"
+        },
+        {
+          "id": "b",
+          "text": "empat"
+        },
+        {
+          "id": "c",
+          "text": "lima"
+        },
+        {
+          "id": "d",
+          "text": "dua"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Rukun Islam: syahadat, salat, zakat, puasa, haji. Haji adalah rukun Islam kelima."
+    },
+    {
+      "id": "amq6-pai-0002",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Secara bahasa, kata *haji* berarti ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyengaja atau menuju"
+        },
+        {
+          "id": "b",
+          "text": "berkunjung"
+        },
+        {
+          "id": "c",
+          "text": "berjalan cepat"
+        },
+        {
+          "id": "d",
+          "text": "berdiam diri"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Haji artinya menyengaja/menuju. \"Berkunjung\" adalah arti kata umrah."
+    },
+    {
+      "id": "amq6-pai-0003",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Hukum ibadah haji bagi muslim yang mampu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "wajib sekali seumur hidup"
+        },
+        {
+          "id": "b",
+          "text": "wajib setiap tahun"
+        },
+        {
+          "id": "c",
+          "text": "sunah sekali seumur hidup"
+        },
+        {
+          "id": "d",
+          "text": "mubah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Haji wajib dikerjakan sekali seumur hidup oleh muslim yang mampu."
+    },
+    {
+      "id": "amq6-pai-0004",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk syarat wajib haji? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "beragama Islam"
+        },
+        {
+          "id": "b",
+          "text": "baligh dan berakal"
+        },
+        {
+          "id": "c",
+          "text": "mampu"
+        },
+        {
+          "id": "d",
+          "text": "sudah menikah"
+        },
+        {
+          "id": "e",
+          "text": "pernah berumrah"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Syarat wajib haji ada lima: Islam, baligh, berakal, merdeka, dan mampu. Menikah dan pernah umrah bukan syarat."
+    },
+    {
+      "id": "amq6-pai-0005",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Seseorang disebut *mampu* berhaji jika ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sehat, cukup biaya pergi-pulang termasuk nafkah keluarga yang ditinggal, dan perjalanannya aman"
+        },
+        {
+          "id": "b",
+          "text": "cukup biaya untuk berangkat, walaupun keluarga di rumah kekurangan"
+        },
+        {
+          "id": "c",
+          "text": "sudah pensiun dari pekerjaannya"
+        },
+        {
+          "id": "d",
+          "text": "sudah hafal seluruh Al-Qur'an"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Mampu meliputi tiga hal: fisik (sehat), harta (biaya perjalanan dan nafkah keluarga yang ditinggal), dan aman dalam perjalanan."
+    },
+    {
+      "id": "amq6-pai-0006",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk rukun haji? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ihram (niat)"
+        },
+        {
+          "id": "b",
+          "text": "wukuf di Arafah"
+        },
+        {
+          "id": "c",
+          "text": "tawaf ifadhah"
+        },
+        {
+          "id": "d",
+          "text": "mabit di Muzdalifah"
+        },
+        {
+          "id": "e",
+          "text": "tawaf wada'"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Rukun haji: ihram, wukuf di Arafah, tawaf ifadhah, dan sa'i. Mabit di Muzdalifah dan tawaf wada' termasuk wajib haji."
+    },
+    {
+      "id": "amq6-pai-0007",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap amalan berikut termasuk rukun haji atau wajib haji.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "wukuf di Arafah"
+        },
+        {
+          "id": "s2",
+          "text": "sa'i antara Shafa dan Marwah"
+        },
+        {
+          "id": "s3",
+          "text": "mabit di Mina pada hari tasyrik"
+        },
+        {
+          "id": "s4",
+          "text": "melontar jumrah"
+        },
+        {
+          "id": "s5",
+          "text": "tawaf ifadhah"
+        },
+        {
+          "id": "s6",
+          "text": "tawaf wada' sebelum pulang"
+        }
+      ],
+      "categories": [
+        {
+          "id": "rukun",
+          "label": "Rukun haji"
+        },
+        {
+          "id": "wajib",
+          "label": "Wajib haji"
+        }
+      ],
+      "answer": {
+        "s1": "rukun",
+        "s2": "rukun",
+        "s3": "wajib",
+        "s4": "wajib",
+        "s5": "rukun",
+        "s6": "wajib"
+      },
+      "explanation": "Rukun haji: ihram, wukuf, tawaf ifadhah, sa'i. Wajib haji: ihram dari miqat, mabit di Muzdalifah, melontar jumrah, mabit di Mina, tahallul, tawaf wada'."
+    },
+    {
+      "id": "amq6-pai-0008",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Apa akibatnya jika seorang jamaah meninggalkan salah satu **rukun** haji?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hajinya tidak sah dan harus diulang"
+        },
+        {
+          "id": "b",
+          "text": "hajinya sah, tetapi harus membayar dam"
+        },
+        {
+          "id": "c",
+          "text": "hajinya tetap sah tanpa syarat apa pun"
+        },
+        {
+          "id": "d",
+          "text": "cukup diganti dengan puasa sunah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rukun adalah bagian pokok. Jika ditinggalkan, haji tidak sah dan harus diulang."
+    },
+    {
+      "id": "amq6-pai-0009",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Apa akibatnya jika seorang jamaah meninggalkan salah satu **wajib** haji?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hajinya tetap sah, tetapi harus membayar dam"
+        },
+        {
+          "id": "b",
+          "text": "hajinya tidak sah dan harus diulang tahun depan"
+        },
+        {
+          "id": "c",
+          "text": "hajinya batal dan diganti umrah"
+        },
+        {
+          "id": "d",
+          "text": "tidak ada akibat apa pun"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wajib haji yang ditinggalkan tidak membatalkan haji, tetapi harus diganti dengan dam."
+    },
+    {
+      "id": "amq6-pai-0010",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Dam dalam ibadah haji adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyembelih hewan sebagai denda karena meninggalkan wajib haji"
+        },
+        {
+          "id": "b",
+          "text": "mencukur rambut setelah melontar jumrah"
+        },
+        {
+          "id": "c",
+          "text": "bermalam di Mina"
+        },
+        {
+          "id": "d",
+          "text": "berdoa di Multazam"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dam berarti menyembelih hewan sebagai pengganti wajib haji yang ditinggalkan. Mencukur rambut disebut tahallul."
+    },
+    {
+      "id": "amq6-pai-0011",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Wukuf di Arafah, yang menjadi inti ibadah haji, dilaksanakan pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 Zulhijjah"
+        },
+        {
+          "id": "b",
+          "text": "9 Zulhijjah"
+        },
+        {
+          "id": "c",
+          "text": "10 Zulhijjah"
+        },
+        {
+          "id": "d",
+          "text": "11 Zulhijjah"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Wukuf dilaksanakan pada 9 Zulhijjah (hari Arafah). Tanggal 8 adalah hari Tarwiyah, 10 adalah hari melontar jumrah Aqabah."
+    },
+    {
+      "id": "amq6-pai-0012",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sa'i adalah berjalan atau berlari kecil sebanyak tujuh kali antara bukit ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Shafa dan Marwah"
+        },
+        {
+          "id": "b",
+          "text": "Arafah dan Mina"
+        },
+        {
+          "id": "c",
+          "text": "Mina dan Muzdalifah"
+        },
+        {
+          "id": "d",
+          "text": "Uhud dan Tsur"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sa'i dilakukan antara bukit Shafa dan Marwah sebanyak tujuh kali."
+    },
+    {
+      "id": "amq6-pai-0013",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ibadah sa'i mengingatkan kita pada kisah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Siti Hajar yang berusaha mencari air untuk Nabi Ismail"
+        },
+        {
+          "id": "b",
+          "text": "Nabi Ibrahim yang menolak godaan setan"
+        },
+        {
+          "id": "c",
+          "text": "Nabi Muhammad saw. yang hijrah ke Madinah"
+        },
+        {
+          "id": "d",
+          "text": "Nabi Nuh yang membuat kapal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Siti Hajar berlari tujuh kali antara Shafa dan Marwah mencari air, lalu muncul air Zamzam. Pelajarannya: berikhtiar lalu bertawakal."
+    },
+    {
+      "id": "amq6-pai-0014",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Melontar jumrah mengingatkan jamaah haji pada ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Nabi Ibrahim yang menolak godaan setan"
+        },
+        {
+          "id": "b",
+          "text": "Siti Hajar yang mencari air"
+        },
+        {
+          "id": "c",
+          "text": "peristiwa di Padang Mahsyar"
+        },
+        {
+          "id": "d",
+          "text": "pembangunan Ka'bah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Melontar jumrah mengenang Nabi Ibrahim yang menolak godaan setan."
+    },
+    {
+      "id": "amq6-pai-0015",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tawaf adalah mengelilingi Ka'bah sebanyak tujuh kali, dimulai dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hajar Aswad"
+        },
+        {
+          "id": "b",
+          "text": "Maqam Ibrahim"
+        },
+        {
+          "id": "c",
+          "text": "bukit Shafa"
+        },
+        {
+          "id": "d",
+          "text": "sumur Zamzam"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tawaf dimulai dan diakhiri sejajar dengan Hajar Aswad. Setelah tawaf, jamaah salat dua rakaat di belakang Maqam Ibrahim."
+    },
+    {
+      "id": "amq6-pai-0016",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Pada tanggal 10 Zulhijjah, jamaah haji melakukan beberapa kegiatan. Urutan yang benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "melontar jumrah Aqabah → tahallul → tawaf ifadhah → sa'i"
+        },
+        {
+          "id": "b",
+          "text": "tawaf ifadhah → melontar jumrah Aqabah → sa'i → tahallul"
+        },
+        {
+          "id": "c",
+          "text": "tahallul → sa'i → melontar jumrah Aqabah → tawaf ifadhah"
+        },
+        {
+          "id": "d",
+          "text": "sa'i → tawaf ifadhah → tahallul → melontar jumrah Aqabah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tanggal 10 Zulhijjah: melontar jumrah Aqabah, tahallul (mencukur/memotong rambut), tawaf ifadhah, lalu sa'i."
+    },
+    {
+      "id": "amq6-pai-0017",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Urutan rangkaian ibadah umrah yang benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ihram → tawaf → sa'i → tahallul"
+        },
+        {
+          "id": "b",
+          "text": "tawaf → ihram → tahallul → sa'i"
+        },
+        {
+          "id": "c",
+          "text": "ihram → sa'i → tahallul → tawaf"
+        },
+        {
+          "id": "d",
+          "text": "sa'i → tawaf → ihram → tahallul"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Umrah: berihram dan berniat di miqat, tawaf tujuh putaran, sa'i tujuh kali, lalu tahallul."
+    },
+    {
+      "id": "amq6-pai-0018",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Menurut buku, manakah yang termasuk rukun umrah? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ihram"
+        },
+        {
+          "id": "b",
+          "text": "tawaf"
+        },
+        {
+          "id": "c",
+          "text": "sa'i"
+        },
+        {
+          "id": "d",
+          "text": "wukuf di Arafah"
+        },
+        {
+          "id": "e",
+          "text": "melontar jumrah"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Rukun umrah ada tiga: ihram, tawaf, dan sa'i. Wukuf dan melontar jumrah hanya ada pada ibadah haji."
+    },
+    {
+      "id": "amq6-pai-0019",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap amalan berikut hanya ada pada ibadah haji atau ada pada haji dan umrah.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "wukuf di Arafah"
+        },
+        {
+          "id": "s2",
+          "text": "tawaf mengelilingi Ka'bah"
+        },
+        {
+          "id": "s3",
+          "text": "sa'i antara Shafa dan Marwah"
+        },
+        {
+          "id": "s4",
+          "text": "melontar jumrah"
+        },
+        {
+          "id": "s5",
+          "text": "mabit di Mina"
+        },
+        {
+          "id": "s6",
+          "text": "tahallul"
+        }
+      ],
+      "categories": [
+        {
+          "id": "haji",
+          "label": "Hanya pada haji"
+        },
+        {
+          "id": "keduanya",
+          "label": "Pada haji dan umrah"
+        }
+      ],
+      "answer": {
+        "s1": "haji",
+        "s2": "keduanya",
+        "s3": "keduanya",
+        "s4": "haji",
+        "s5": "haji",
+        "s6": "keduanya"
+      },
+      "explanation": "Tawaf, sa'i, dan tahallul dilakukan pada haji maupun umrah. Wukuf, melontar jumrah, dan mabit di Mina hanya pada haji."
+    },
+    {
+      "id": "amq6-pai-0020",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan bacaan berikut.\n\nلَبَّيْكَ اللّٰهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ\n\nBacaan tersebut disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "talbiyah"
+        },
+        {
+          "id": "b",
+          "text": "tahlil"
+        },
+        {
+          "id": "c",
+          "text": "tasbih"
+        },
+        {
+          "id": "d",
+          "text": "takbir"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ini bacaan talbiyah: \"Labbaik Allahumma labbaik, labbaika la syarika laka labbaik\". Talbiyah banyak dibaca sejak berihram."
+    },
+    {
+      "id": "amq6-pai-0021",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bacaan berikut diucapkan ketika ....\n\nلَبَّيْكَ اللّٰهُمَّ عُمْرَةً",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berniat ihram untuk umrah di miqat"
+        },
+        {
+          "id": "b",
+          "text": "berniat ihram untuk haji di miqat"
+        },
+        {
+          "id": "c",
+          "text": "memulai tawaf di Hajar Aswad"
+        },
+        {
+          "id": "d",
+          "text": "selesai bertahallul"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Labbaika Allahumma 'umratan\" adalah niat ihram umrah. Untuk haji, bacaannya \"Labbaika Allahumma hajjan\"."
+    },
+    {
+      "id": "amq6-pai-0022",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Doa berikut (QS. Al-Baqarah [2]: 201) dianjurkan dibaca ketika tawaf.\n\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ\n\nArtinya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka."
+        },
+        {
+          "id": "b",
+          "text": "Ya Allah, berkahilah rezeki yang Engkau berikan kepada kami dan lindungilah kami dari siksa neraka."
+        },
+        {
+          "id": "c",
+          "text": "Aku penuhi panggilan-Mu ya Allah, aku penuhi panggilan-Mu."
+        },
+        {
+          "id": "d",
+          "text": "Segala puji bagi Allah yang telah memberi kami makan dan minum."
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina 'adzaban-nar\" adalah doa sapu jagat."
+    },
+    {
+      "id": "amq6-pai-0023",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ibadah haji hanya dapat dilaksanakan pada bulan ...., sedangkan umrah dapat dilaksanakan kapan saja.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Zulhijjah"
+        },
+        {
+          "id": "b",
+          "text": "Ramadan"
+        },
+        {
+          "id": "c",
+          "text": "Syawal"
+        },
+        {
+          "id": "d",
+          "text": "Muharram"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Haji terikat waktu, yaitu bulan Zulhijjah. Umrah bisa dikerjakan sepanjang tahun."
+    },
+    {
+      "id": "amq6-pai-0024",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Menurut hadis riwayat Bukhari, umrah yang dikerjakan pada bulan Ramadan pahalanya setara dengan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ibadah haji"
+        },
+        {
+          "id": "b",
+          "text": "salat seribu rakaat"
+        },
+        {
+          "id": "c",
+          "text": "puasa sebulan penuh"
+        },
+        {
+          "id": "d",
+          "text": "sedekah seluruh harta"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rasulullah saw. bersabda bahwa umrah di bulan Ramadan setara (pahalanya) dengan haji."
+    },
+    {
+      "id": "amq6-pai-0025",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tawaf wada' adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tawaf perpisahan sebelum meninggalkan Makkah"
+        },
+        {
+          "id": "b",
+          "text": "tawaf pertama ketika tiba di Makkah"
+        },
+        {
+          "id": "c",
+          "text": "tawaf yang menjadi rukun haji setelah wukuf"
+        },
+        {
+          "id": "d",
+          "text": "tawaf yang dilakukan pada malam hari saja"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wada' berarti perpisahan. Tawaf wada' termasuk wajib haji, dilakukan sebelum pulang. Tawaf setelah wukuf disebut tawaf ifadhah."
+    },
+    {
+      "id": "amq6-pai-0026",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dalam QS. Al-Baqarah [2]: 197, orang yang sedang berhaji dilarang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berkata kotor, berbuat fasik, dan berbantah-bantahan"
+        },
+        {
+          "id": "b",
+          "text": "berdoa dengan suara pelan"
+        },
+        {
+          "id": "c",
+          "text": "minum air Zamzam"
+        },
+        {
+          "id": "d",
+          "text": "memakai pakaian ihram berwarna putih"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ayat itu melarang rafats (kata-kata kotor), fasik (maksiat), dan jidal (berbantah-bantahan) selama haji."
+    },
+    {
+      "id": "amq6-pai-0027",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan hikmah ibadah haji? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Semua jamaah memakai pakaian ihram yang sama, sehingga tampak persamaan derajat manusia."
+        },
+        {
+          "id": "b",
+          "text": "Umat Islam dari berbagai negara bertemu, sehingga persaudaraan makin kuat."
+        },
+        {
+          "id": "c",
+          "text": "Berkumpul di Arafah mengingatkan pada Padang Mahsyar."
+        },
+        {
+          "id": "d",
+          "text": "Jamaah dapat memamerkan kekayaannya kepada orang lain."
+        },
+        {
+          "id": "e",
+          "text": "Haji hanyalah kesempatan untuk berwisata."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Pakaian ihram yang sama menunjukkan persamaan derajat; haji mempererat ukhuwah; wukuf di Arafah mengingatkan pada Padang Mahsyar."
+    },
+    {
+      "id": "amq6-pai-0028",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-005",
+      "stem": "Pesan utama yang dapat diambil dari sikap Pak Darmo dan Bu Siti adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Menolong orang yang sedang kesusahan juga merupakan ibadah yang besar."
+        },
+        {
+          "id": "b",
+          "text": "Ibadah haji tidak perlu direncanakan dengan menabung."
+        },
+        {
+          "id": "c",
+          "text": "Uang tabungan haji tidak boleh dipakai untuk apa pun."
+        },
+        {
+          "id": "d",
+          "text": "Orang yang sakit harus menanggung biayanya sendiri."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Keluarga itu menunda sebagian rencana hajinya untuk menolong tetangga yang sakit, karena menolong sesama juga ibadah yang besar."
+    },
+    {
+      "id": "amq6-pai-0029",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-005",
+      "stem": "Setelah sebagian tabungannya dipakai, uang Pak Darmo belum cukup untuk biaya haji dan nafkah keluarga. Bagaimana hukum haji bagi Pak Darmo saat itu?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Belum wajib, karena salah satu syarat wajib haji, yaitu mampu, belum terpenuhi."
+        },
+        {
+          "id": "b",
+          "text": "Tetap wajib berangkat tahun itu juga dengan meminjam uang."
+        },
+        {
+          "id": "c",
+          "text": "Gugur selamanya, sehingga ia tidak perlu berhaji lagi."
+        },
+        {
+          "id": "d",
+          "text": "Wajib diganti dengan umrah di bulan Ramadan."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Haji wajib bagi yang mampu, termasuk mampu secara harta (biaya perjalanan dan nafkah keluarga). Selama belum mampu, haji belum wajib; ia bisa menabung lagi."
+    }
+  ]
+}

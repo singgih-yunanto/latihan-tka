@@ -1,0 +1,801 @@
+{
+  "batch": "pai1-asmaul-husna-01",
+  "note": "PAI semester 1, Bab 4: Asmaul Husna (Ash-Shamad, Al-Qadir, Al-Muqtadir, Al-Muqaddim, Al-Mu'akhkhir, Al-Baqi), al-baqiyatus shalihah, tawakal",
+  "stimuli": [
+    {
+      "id": "amq6-stim-006",
+      "subject": "pai_smt1",
+      "title": "Kios Keluarga Nadia",
+      "textType": "cerita",
+      "body": "Pada suatu malam, kios kelontong milik keluarga Nadia terbakar. Barang dagangan dan uang di dalamnya habis dalam waktu singkat. Nadia menangis karena takut keluarganya tidak bisa berjualan lagi.\n\nAyah memeluknya. \"Harta bisa habis kapan saja, Nak. Hanya Allah yang kekal. Kita tetap bergantung kepada-Nya, lalu berusaha lagi.\"\n\nKeesokan harinya para tetangga datang membantu membersihkan puing, dan seorang tetangga meminjamkan modal. Sejak itu Nadia selalu berdoa setiap selesai salat agar usaha keluarganya dimudahkan.",
+      "source": "Cerita latihan, disusun mengikuti pesan buku PAI kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-pai-0030",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Asmaul Husna artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "nama-nama Allah yang baik"
+        },
+        {
+          "id": "b",
+          "text": "sifat-sifat para nabi"
+        },
+        {
+          "id": "c",
+          "text": "nama-nama malaikat Allah"
+        },
+        {
+          "id": "d",
+          "text": "kitab-kitab yang diturunkan Allah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Asmaul Husna adalah nama-nama Allah yang baik dan indah."
+    },
+    {
+      "id": "amq6-pai-0031",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Jumlah Asmaul Husna adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "99"
+        },
+        {
+          "id": "d",
+          "text": "114"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Asmaul Husna berjumlah 99 nama. 25 adalah jumlah nabi dan rasul yang wajib diketahui, 114 jumlah surah Al-Qur'an."
+    },
+    {
+      "id": "amq6-pai-0032",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti nama Allah berikut adalah ....\n\nاَلصَّمَدُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Allah tempat bergantung semua makhluk"
+        },
+        {
+          "id": "b",
+          "text": "Allah Maha Kekal"
+        },
+        {
+          "id": "c",
+          "text": "Allah Maha Kuasa"
+        },
+        {
+          "id": "d",
+          "text": "Allah Yang Maha Mendahulukan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ash-Shamad artinya Allah tempat bergantung segala sesuatu."
+    },
+    {
+      "id": "amq6-pai-0033",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Al-Baqi artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Allah Maha Kekal, tidak akan binasa"
+        },
+        {
+          "id": "b",
+          "text": "Allah Maha Kuasa atas segala sesuatu"
+        },
+        {
+          "id": "c",
+          "text": "Allah tempat bergantung semua makhluk"
+        },
+        {
+          "id": "d",
+          "text": "Allah Yang Maha Mengakhirkan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Al-Baqi artinya Maha Kekal. Semua makhluk akan binasa, hanya Allah yang kekal (QS. Ar-Rahman [55]: 26–27)."
+    },
+    {
+      "id": "amq6-pai-0034",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Nama Allah Al-Qadir artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Maha Kuasa atas segala sesuatu"
+        },
+        {
+          "id": "b",
+          "text": "Maha Kekal"
+        },
+        {
+          "id": "c",
+          "text": "Maha Mengakhirkan"
+        },
+        {
+          "id": "d",
+          "text": "tempat bergantung"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Al-Qadir artinya Allah Maha Kuasa atas segala sesuatu. Al-Muqtadir juga bermakna Maha Kuasa dan Maha Menentukan."
+    },
+    {
+      "id": "amq6-pai-0035",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Al-Muqaddim dan Al-Mu'akhkhir secara berurutan artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Yang Maha Mendahulukan dan Yang Maha Mengakhirkan"
+        },
+        {
+          "id": "b",
+          "text": "Yang Maha Mengakhirkan dan Yang Maha Mendahulukan"
+        },
+        {
+          "id": "c",
+          "text": "Yang Maha Kuasa dan Yang Maha Kekal"
+        },
+        {
+          "id": "d",
+          "text": "Yang Maha Kekal dan tempat bergantung"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Al-Muqaddim: Allah Yang Maha Mendahulukan. Al-Mu'akhkhir: Allah Yang Maha Mengakhirkan."
+    },
+    {
+      "id": "amq6-pai-0036",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Ayat berikut terdapat dalam surah ....\n\nاَللّٰهُ الصَّمَدُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Al-Ikhlas"
+        },
+        {
+          "id": "b",
+          "text": "Al-Falaq"
+        },
+        {
+          "id": "c",
+          "text": "An-Nas"
+        },
+        {
+          "id": "d",
+          "text": "Al-Kafirun"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Allahus-shamad\" (Allah tempat bergantung segala sesuatu) adalah QS. Al-Ikhlas [112] ayat 2."
+    },
+    {
+      "id": "amq6-pai-0037",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Nama Allah yang berarti *Maha Kekal* dalam tulisan Arab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "اَلْبَاقِي"
+        },
+        {
+          "id": "b",
+          "text": "اَلصَّمَدُ"
+        },
+        {
+          "id": "c",
+          "text": "اَلْقَادِرُ"
+        },
+        {
+          "id": "d",
+          "text": "اَلْمُقَدِّمُ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "اَلْبَاقِي dibaca Al-Baqi, artinya Maha Kekal."
+    },
+    {
+      "id": "amq6-pai-0038",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tulisan Arab berikut dibaca ....\n\nاَلْمُقْتَدِرُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Al-Muqtadir"
+        },
+        {
+          "id": "b",
+          "text": "Al-Muqaddim"
+        },
+        {
+          "id": "c",
+          "text": "Al-Mu'akhkhir"
+        },
+        {
+          "id": "d",
+          "text": "Al-Qadir"
+        }
+      ],
+      "answer": "a",
+      "explanation": "اَلْمُقْتَدِرُ dibaca Al-Muqtadir, artinya Maha Kuasa dan Maha Menentukan."
+    },
+    {
+      "id": "amq6-pai-0039",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap pernyataan dengan nama Allah yang paling sesuai.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Semua makhluk membutuhkan Allah, sedangkan Allah tidak membutuhkan siapa pun."
+        },
+        {
+          "id": "s2",
+          "text": "Tidak ada sesuatu pun yang sulit bagi Allah untuk diwujudkan."
+        },
+        {
+          "id": "s3",
+          "text": "Dunia dan seisinya akan rusak, tetapi Allah tetap ada selamanya."
+        },
+        {
+          "id": "s4",
+          "text": "Kita mengawali setiap kegiatan dengan berdoa karena kita membutuhkan pertolongan Allah."
+        }
+      ],
+      "categories": [
+        {
+          "id": "shamad",
+          "label": "Ash-Shamad"
+        },
+        {
+          "id": "qadir",
+          "label": "Al-Qadir"
+        },
+        {
+          "id": "baqi",
+          "label": "Al-Baqi"
+        }
+      ],
+      "answer": {
+        "s1": "shamad",
+        "s2": "qadir",
+        "s3": "baqi",
+        "s4": "shamad"
+      },
+      "explanation": "Tempat bergantung = Ash-Shamad; Maha Kuasa = Al-Qadir; Maha Kekal = Al-Baqi."
+    },
+    {
+      "id": "amq6-pai-0040",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah perilaku yang mencerminkan sikap meneladani nama Allah Ash-Shamad? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mengawali setiap kegiatan penting dengan berdoa."
+        },
+        {
+          "id": "b",
+          "text": "Menyampaikan keluhan kepada Allah lebih dahulu sebelum kepada manusia."
+        },
+        {
+          "id": "c",
+          "text": "Bersyukur karena semua nikmat berasal dari Allah."
+        },
+        {
+          "id": "d",
+          "text": "Mengeluh kepada banyak orang setiap kali ada masalah."
+        },
+        {
+          "id": "e",
+          "text": "Berdoa saja tanpa mau berusaha."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tiga langkah meneladani Ash-Shamad: berdoa sebelum kegiatan, mengadu kepada Allah lebih dahulu, dan bersyukur atas nikmat-Nya."
+    },
+    {
+      "id": "amq6-pai-0041",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ilham belajar sungguh-sungguh untuk ujian. Setelah berusaha, ia menerima apa pun hasilnya karena yakin Allah Maha Kuasa menentukan segala sesuatu. Sikap Ilham mencerminkan keyakinan kepada nama Allah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Al-Qadir"
+        },
+        {
+          "id": "b",
+          "text": "Al-Baqi"
+        },
+        {
+          "id": "c",
+          "text": "Al-Mu'akhkhir"
+        },
+        {
+          "id": "d",
+          "text": "Ash-Shamad"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Yakin bahwa Allah Maha Kuasa dan Maha Menentukan adalah wujud iman kepada Al-Qadir."
+    },
+    {
+      "id": "amq6-pai-0042",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Salma gagal dalam lomba. Ia tidak putus asa, terus berdoa memohon pertolongan, dan berlatih lagi karena merasa selalu membutuhkan Allah. Sikap Salma mencerminkan keyakinan kepada nama Allah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ash-Shamad"
+        },
+        {
+          "id": "b",
+          "text": "Al-Baqi"
+        },
+        {
+          "id": "c",
+          "text": "Al-Muqaddim"
+        },
+        {
+          "id": "d",
+          "text": "Al-Muqtadir"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Terus berdoa dan menggantungkan harapan kepada Allah adalah cerminan iman kepada Ash-Shamad."
+    },
+    {
+      "id": "amq6-pai-0043",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dimas yakin bahwa suatu saat alam semesta akan hancur, tetapi Allah tetap ada selamanya. Karena itu ia memperbanyak amal saleh. Keyakinan Dimas sesuai dengan nama Allah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Al-Baqi"
+        },
+        {
+          "id": "b",
+          "text": "Al-Qadir"
+        },
+        {
+          "id": "c",
+          "text": "Ash-Shamad"
+        },
+        {
+          "id": "d",
+          "text": "Al-Muqaddim"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Hanya Allah yang kekal (Al-Baqi). Orang yang meyakininya memperbanyak amal yang pahalanya kekal."
+    },
+    {
+      "id": "amq6-pai-0044",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "QS. Al-Mujadalah [58]: 11 menjelaskan bahwa Allah meninggikan derajat orang beriman dan berilmu. Sikap yang tepat bagi pelajar yang meyakini Allah Al-Muqaddim adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rajin belajar dan beribadah agar Allah meninggikan derajatnya"
+        },
+        {
+          "id": "b",
+          "text": "menunggu nasib baik tanpa belajar"
+        },
+        {
+          "id": "c",
+          "text": "merasa lebih tinggi daripada teman-temannya"
+        },
+        {
+          "id": "d",
+          "text": "belajar hanya ketika akan ujian"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Allah Al-Muqaddim mendahulukan dan meninggikan siapa yang Dia kehendaki, antara lain orang beriman dan berilmu. Maka kita rajin belajar dan beribadah."
+    },
+    {
+      "id": "amq6-pai-0045",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Al-baqiyatus shalihah artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "amal saleh yang kekal pahalanya"
+        },
+        {
+          "id": "b",
+          "text": "nama-nama Allah yang baik"
+        },
+        {
+          "id": "c",
+          "text": "berserah diri setelah berusaha"
+        },
+        {
+          "id": "d",
+          "text": "tempat bergantung semua makhluk"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Al-baqiyatus shalihah adalah amal saleh yang kekal pahalanya, misalnya tasbih, tahmid, tahlil, dan takbir."
+    },
+    {
+      "id": "amq6-pai-0046",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk al-baqiyatus shalihah? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "membaca *Subhanallah*"
+        },
+        {
+          "id": "b",
+          "text": "membaca *Alhamdulillah*"
+        },
+        {
+          "id": "c",
+          "text": "membaca *Allahu Akbar*"
+        },
+        {
+          "id": "d",
+          "text": "menghabiskan waktu bermain gim"
+        },
+        {
+          "id": "e",
+          "text": "membeli barang mahal"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tasbih, tahmid, takbir, dan tahlil termasuk amal yang kekal pahalanya (HR. Ahmad)."
+    },
+    {
+      "id": "amq6-pai-0047",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan benar atau salah arti bacaan zikir berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "*Subhanallah* artinya Maha Suci Allah."
+        },
+        {
+          "id": "s2",
+          "text": "*Alhamdulillah* artinya Allah Maha Besar."
+        },
+        {
+          "id": "s3",
+          "text": "*La ilaha illallah* artinya tiada tuhan selain Allah."
+        },
+        {
+          "id": "s4",
+          "text": "*Allahu Akbar* artinya segala puji bagi Allah."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar",
+        "s4": "salah"
+      },
+      "explanation": "Alhamdulillah = segala puji bagi Allah; Allahu Akbar = Allah Maha Besar."
+    },
+    {
+      "id": "amq6-pai-0048",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dalam wirid sederhana setelah salat, bacaan *Subhanallah*, *Alhamdulillah*, dan *Allahu Akbar* masing-masing dibaca sebanyak ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33 kali"
+        },
+        {
+          "id": "b",
+          "text": "7 kali"
+        },
+        {
+          "id": "c",
+          "text": "10 kali"
+        },
+        {
+          "id": "d",
+          "text": "99 kali"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tasbih, tahmid, dan takbir masing-masing 33 kali, lalu ditutup dengan La ilaha illallah."
+    },
+    {
+      "id": "amq6-pai-0049",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tawakal artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berserah diri kepada Allah setelah berusaha"
+        },
+        {
+          "id": "b",
+          "text": "berserah diri tanpa berusaha"
+        },
+        {
+          "id": "c",
+          "text": "meminta bantuan kepada teman"
+        },
+        {
+          "id": "d",
+          "text": "menyesali kegagalan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tawakal adalah berserah diri kepada Allah setelah berusaha sungguh-sungguh."
+    },
+    {
+      "id": "amq6-pai-0050",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Menjaga 99 nama Allah tidak cukup hanya menghafal lafalnya. Tiga hal yang perlu dilakukan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menghafal lafalnya, memahami artinya, dan mengamalkannya dalam sikap sehari-hari"
+        },
+        {
+          "id": "b",
+          "text": "menghafal lafalnya, menuliskannya, dan memajangnya di dinding"
+        },
+        {
+          "id": "c",
+          "text": "membacanya, menyanyikannya, dan melombakannya"
+        },
+        {
+          "id": "d",
+          "text": "memahami artinya saja tanpa perlu menghafal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Menjaga Asmaul Husna berarti menghafal lafalnya, memahami artinya, dan mengamalkannya."
+    },
+    {
+      "id": "amq6-pai-0051",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-006",
+      "stem": "Ucapan ayah Nadia, \"Hanya Allah yang kekal,\" menunjukkan keyakinan kepada nama Allah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Al-Baqi"
+        },
+        {
+          "id": "b",
+          "text": "Al-Qadir"
+        },
+        {
+          "id": "c",
+          "text": "Al-Muqaddim"
+        },
+        {
+          "id": "d",
+          "text": "Al-Mu'akhkhir"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Harta bisa habis, tetapi Allah Maha Kekal (Al-Baqi)."
+    },
+    {
+      "id": "amq6-pai-0052",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-006",
+      "stem": "Sikap apa saja dalam cerita yang patut dicontoh? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ayah tidak putus asa dan tetap bergantung kepada Allah."
+        },
+        {
+          "id": "b",
+          "text": "Ayah bertekad berusaha lagi setelah musibah."
+        },
+        {
+          "id": "c",
+          "text": "Para tetangga datang menolong keluarga Nadia."
+        },
+        {
+          "id": "d",
+          "text": "Nadia menyalahkan orang lain atas kebakaran itu."
+        },
+        {
+          "id": "e",
+          "text": "Keluarga Nadia berhenti berdoa karena kecewa."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Ayah bergantung kepada Allah (Ash-Shamad) lalu berusaha lagi, dan tetangga saling menolong. Menyalahkan orang lain dan berhenti berdoa tidak ada dalam cerita dan tidak patut dicontoh."
+    },
+    {
+      "id": "amq6-pai-0053",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Orang yang meyakini bahwa Allah Al-Baqi (Maha Kekal) sedangkan harta tidak kekal akan menggunakan hartanya untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bersedekah dan kebaikan lain yang pahalanya kekal"
+        },
+        {
+          "id": "b",
+          "text": "membeli barang mewah agar dipuji orang"
+        },
+        {
+          "id": "c",
+          "text": "disimpan saja tanpa pernah dipakai menolong orang"
+        },
+        {
+          "id": "d",
+          "text": "dipamerkan di media sosial"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Harta akan habis, tetapi pahala amal saleh kekal. Maka harta dipakai untuk kebaikan."
+    },
+    {
+      "id": "amq6-pai-0054",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Mengapa orang yang beriman kepada Al-Qadir tidak boleh sombong atas kepandaiannya?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Karena semua kemampuan berasal dari Allah Yang Maha Kuasa dan dapat diambil kapan saja."
+        },
+        {
+          "id": "b",
+          "text": "Karena orang pandai tidak boleh berteman."
+        },
+        {
+          "id": "c",
+          "text": "Karena kepandaian tidak ada gunanya."
+        },
+        {
+          "id": "d",
+          "text": "Karena hanya guru yang boleh pandai."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Allah Maha Kuasa atas segala sesuatu; kepandaian adalah titipan-Nya, sehingga kita bersyukur, bukan sombong."
+    }
+  ]
+}

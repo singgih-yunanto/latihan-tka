@@ -110,6 +110,22 @@ item snapshots make for answer keys.
 The exam then appears on the assignment form, and once someone finishes work in
 it, as its own tab on **Peringkat**, **Analitik** and **Bank soal**.
 
+### Scripts beyond Latin and Arabic
+
+Latin and Arabic text display on every device. Other scripts may not: iOS,
+iPadOS and Windows have no font for aksara Sunda, for example. Such a script
+needs a bundled open-licence font in `public/fonts/` and an `@font-face` with a
+`unicode-range` in `src/app/globals.css`, so it only loads where the script
+appears. Noto Sans Sundanese is already bundled this way; aksara Jawa or other
+scripts would follow the same pattern. `src/proxy.ts` already allows
+`font-src 'self'`.
+
+Arabic needs no bundled font, but at body size its harakat are too small to
+read. `globals.css` therefore draws Arabic letters alone from a local system
+font scaled up (`size-adjust`), and `renderRichText` gives a paragraph that
+opens with Arabic `dir="rtl"`, so an ayat or du'a written as its own paragraph
+reads right to left with extra line height.
+
 ## Enrolling students
 
 Each student follows one or more exams (table `exam_students`). Enrolment

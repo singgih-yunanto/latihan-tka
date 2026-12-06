@@ -1,0 +1,1138 @@
+{
+  "batch": "sunda1-riwayat-01",
+  "note": "Basa Sunda semester 1, Pangajaran 1: riwayat hirup (Margonda, R.E. Martadinata, Déwi Sartika), biografi/otobiografi, pancakaki, babasan, undak usuk basa, kecap pagawéan jeung bilangan",
+  "stimuli": [
+    {
+      "id": "amq6-stim-001",
+      "subject": "basa_sunda_smt1",
+      "title": "Margonda",
+      "textType": "riwayat hirup",
+      "body": "Jalan Margonda nu meulah Kota Dépok téh dingaranan ku ngaran hiji pamuda anu gagah jeung wani. Ngaran aslina Margana. Anjeunna dibabarkeun di Bogor tanggal 1 Maret 1918.\n\nTaun 1940 Margonda milu pelatihan penerbangan di Departemén penerbangan Walanda. Teu lila ti harita Walanda nyerah, kakawasaan pindah ka tantara Jepang. Sanggeus merdéka, Margonda asup jadi anggota BKR di Bogor, tuluy ngagabung jeung Batalion I di Dépok.\n\nMargonda gugur tanggal 16 Nopémber 1945 dina pertempuran ngalawan tantara Inggris di Kalibata, Dépok. Layonna dibawa ka Bogor sarta dimakamkeun di Taman Makam Pahlawan Dreded.",
+      "source": "Disusun deui tina Sasaka Basa kelas VI, Pangajaran 1"
+    },
+    {
+      "id": "amq6-stim-002",
+      "subject": "basa_sunda_smt1",
+      "title": "R.E. Martadinata",
+      "textType": "riwayat hirup",
+      "body": "Laksamana Radén Éddy Martadinata gumelar di Bandung tanggal 29 Maret 1921. Anjeunna salah saurang inohong ALRI sarta pahlawan nasional Indonésia.\n\nMartadinata sakola di HIS Lahat (1927–1934), tuluy ka MULO-B Bandung (1934–1938), lajeng ka AMS Jakarta (1938–1941). Sanggeusna anjeunna asup ka sakola pelayaran, tapi teu bisa namatkeun lantaran Jepang datang ngajajah. Taun 1943 anjeunna asup ka Sakola Pelayaran Tinggi (SPT) di Jakarta, malah tuluy diangkat jadi guru di dinya. Taun 1953 anjeunna neruskeun atikan ka sakola angkatan laut di Amérika Sarikat.\n\nMartadinata tilar dunya tanggal 6 Oktober 1966 di Riung Gunung alatan kacilakaan hélikopter, sarta dikurebkeun di Taman Makam Pahlawan Kalibata, Jakarta.",
+      "source": "Disusun deui tina Sasaka Basa kelas VI, Asésmen Pangajaran 1"
+    },
+    {
+      "id": "amq6-stim-003",
+      "subject": "basa_sunda_smt1",
+      "title": "Radén Déwi Sartika",
+      "textType": "riwayat hirup",
+      "body": "Radén Déwi Sartika gumelar di Cicaléngka, Bandung, tanggal 4 Désémber 1884. Bapana, Radén Somanagara, jadi patih di Bandung, ari indungna Radén Ayu Rajapermas, putri bupati Bandung.\n\nDéwi Sartika dianggap pamingpin pajoangan atikan pikeun kaum wanoja di Jawa Kulon. Anjeunna ngadegkeun Sakola Kautamaan Istri di Bandung. Taun 1922 anjeunna meunang tanda jasa béntang pérak, taun 1940 meunang béntang emas.\n\nDéwi Sartika maot di Cinéam, Tasikmalaya, tanggal 11 Séptémber 1947. Taun 1966 pamaréntah ngangkat anjeunna jadi Pahlawan Nasional.",
+      "source": "Disusun deui tina Sasaka Basa kelas VI, Asésmen Semester 1"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-sun-0001",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Dumasar téks di luhur, ngaran asli Margonda téh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Margana"
+        },
+        {
+          "id": "b",
+          "text": "Margona"
+        },
+        {
+          "id": "c",
+          "text": "Marjana"
+        },
+        {
+          "id": "d",
+          "text": "Margani"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dina téks ditulis: \"Ngaran aslina Margana.\""
+    },
+    {
+      "id": "amq6-sun-0002",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Margonda dibabarkeun di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dépok"
+        },
+        {
+          "id": "b",
+          "text": "Bogor"
+        },
+        {
+          "id": "c",
+          "text": "Bandung"
+        },
+        {
+          "id": "d",
+          "text": "Kalibata"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Margonda dibabarkeun (dilahirkeun) di Bogor, 1 Maret 1918."
+    },
+    {
+      "id": "amq6-sun-0003",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Margonda gugur dina pertempuran ngalawan tantara ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Walanda"
+        },
+        {
+          "id": "b",
+          "text": "Jepang"
+        },
+        {
+          "id": "c",
+          "text": "Inggris"
+        },
+        {
+          "id": "d",
+          "text": "Portugis"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Margonda gugur 16 Nopémber 1945 dina pertempuran ngalawan tantara Inggris di Kalibata."
+    },
+    {
+      "id": "amq6-sun-0004",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Layon Margonda dimakamkeun di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Taman Makam Pahlawan Kalibata, Jakarta"
+        },
+        {
+          "id": "b",
+          "text": "Taman Makam Pahlawan Dreded, Bogor"
+        },
+        {
+          "id": "c",
+          "text": "Taman Makam Pahlawan Cikutra, Bandung"
+        },
+        {
+          "id": "d",
+          "text": "pakuburan umum di Dépok"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Layonna dibawa ka Bogor sarta dimakamkeun di Taman Makam Pahlawan Dreded."
+    },
+    {
+      "id": "amq6-sun-0005",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Contréng kajadian anu enya dialaman ku Margonda numutkeun téks. Jawaban bisa leuwih ti hiji.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "milu pelatihan penerbangan di Departemén penerbangan Walanda"
+        },
+        {
+          "id": "b",
+          "text": "jadi anggota BKR di Bogor"
+        },
+        {
+          "id": "c",
+          "text": "ngagabung jeung Batalion I di Dépok"
+        },
+        {
+          "id": "d",
+          "text": "sakola di Akademi Militer Magelang"
+        },
+        {
+          "id": "e",
+          "text": "jadi guru di Sakola Pelayaran Tinggi"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tilu kajadian munggaran aya dina téks Margonda. Jadi guru di SPT mah riwayat R.E. Martadinata, ari Akademi Militer Magelang teu disebut."
+    },
+    {
+      "id": "amq6-sun-0006",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-001",
+      "stem": "Ngaran Margonda dijadikeun ngaran jalan utama di Kota Dépok. Naon maksudna?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sangkan jalan éta gampang diapalkeun ku sopir"
+        },
+        {
+          "id": "b",
+          "text": "Pikeun ngajénan jasa pamuda nu gugur ngabéla nagara"
+        },
+        {
+          "id": "c",
+          "text": "Sabab Margonda nu nyieun jalan éta"
+        },
+        {
+          "id": "d",
+          "text": "Sabab Margonda dibabarkeun di sisi jalan éta"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Ngaran pahlawan dipaké ngaran jalan pikeun ngajénan jeung ngélingan jasa-jasana. Margonda gugur ngabéla kamerdékaan."
+    },
+    {
+      "id": "amq6-sun-0007",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-002",
+      "stem": "R.E. Martadinata gumelar di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Riung Gunung"
+        },
+        {
+          "id": "b",
+          "text": "Bandung"
+        },
+        {
+          "id": "c",
+          "text": "Jakarta"
+        },
+        {
+          "id": "d",
+          "text": "Bogor"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Gumelar = dilahirkeun (basa hormat). Martadinata gumelar di Bandung, 29 Maret 1921."
+    },
+    {
+      "id": "amq6-sun-0008",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-002",
+      "stem": "Naon sababna R.E. Martadinata tilar dunya?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gugur di medan perang"
+        },
+        {
+          "id": "b",
+          "text": "Gering parna"
+        },
+        {
+          "id": "c",
+          "text": "Kacilakaan hélikopter"
+        },
+        {
+          "id": "d",
+          "text": "Kacilakaan kapal laut"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Téks nétélakeun Martadinata tilar dunya di Riung Gunung alatan kacilakaan hélikopter."
+    },
+    {
+      "id": "amq6-sun-0009",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-002",
+      "stem": "Tangtukeun bener atawa salah unggal pernyataan numutkeun téks R.E. Martadinata.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Martadinata téh salah saurang inohong ALRI."
+        },
+        {
+          "id": "s2",
+          "text": "Martadinata dikurebkeun di Taman Makam Pahlawan Kalibata."
+        },
+        {
+          "id": "s3",
+          "text": "Taun 1953 Martadinata neruskeun atikan ka Amérika Sarikat."
+        },
+        {
+          "id": "s4",
+          "text": "Martadinata tamat ti sakola pelayaran saméméh Jepang datang."
+        }
+      ],
+      "categories": [
+        {
+          "id": "bener",
+          "label": "Bener"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "bener",
+        "s2": "bener",
+        "s3": "bener",
+        "s4": "salah"
+      },
+      "explanation": "Pernyataan 1–3 aya dina téks. Pernyataan 4 salah: lantaran Jepang datang ngajajah, anjeunna teu bisa namatkeun sakola pelayaran."
+    },
+    {
+      "id": "amq6-sun-0010",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-002",
+      "stem": "Runtuyan sakola R.E. Martadinata anu bener nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "HIS → MULO-B → AMS → SPT"
+        },
+        {
+          "id": "b",
+          "text": "MULO-B → HIS → AMS → SPT"
+        },
+        {
+          "id": "c",
+          "text": "HIS → AMS → MULO-B → SPT"
+        },
+        {
+          "id": "d",
+          "text": "SPT → HIS → MULO-B → AMS"
+        }
+      ],
+      "answer": "a",
+      "explanation": "HIS (1927–1934), MULO-B (1934–1938), AMS (1938–1941), tuluy SPT (1943). Téks riwayat hirup disusun kronologis (merenah runtuyan waktuna)."
+    },
+    {
+      "id": "amq6-sun-0011",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-003",
+      "stem": "Radén Déwi Sartika gumelar di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cinéam"
+        },
+        {
+          "id": "b",
+          "text": "Cicaléngka"
+        },
+        {
+          "id": "c",
+          "text": "Garut"
+        },
+        {
+          "id": "d",
+          "text": "Indramayu"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Déwi Sartika gumelar di Cicaléngka, Bandung, 4 Désémber 1884. Cinéam mah tempat anjeunna maot."
+    },
+    {
+      "id": "amq6-sun-0012",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-003",
+      "stem": "Sakola anu diadegkeun ku Déwi Sartika nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sakola Merdéka"
+        },
+        {
+          "id": "b",
+          "text": "Sakola Kautamaan Istri"
+        },
+        {
+          "id": "c",
+          "text": "Sakola Pelayaran Tinggi"
+        },
+        {
+          "id": "d",
+          "text": "Sakola Taruna Bangsa"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Déwi Sartika ngadegkeun Sakola Kautamaan Istri di Bandung."
+    },
+    {
+      "id": "amq6-sun-0013",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-003",
+      "stem": "Pamaréntah Indonésia ngangkat Déwi Sartika jadi Pahlawan Nasional dina taun ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1922"
+        },
+        {
+          "id": "b",
+          "text": "1940"
+        },
+        {
+          "id": "c",
+          "text": "1947"
+        },
+        {
+          "id": "d",
+          "text": "1966"
+        }
+      ],
+      "answer": "d",
+      "explanation": "1922 béntang pérak, 1940 béntang emas, 1947 maot, 1966 diangkat Pahlawan Nasional."
+    },
+    {
+      "id": "amq6-sun-0014",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-003",
+      "stem": "Ajén (nilai) naon anu pangpentingna bisa diconto tina riwayat hirup Déwi Sartika?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kudu boga kolot nu jadi pajabat"
+        },
+        {
+          "id": "b",
+          "text": "Merjuangkeun atikan sangkan kaum wanoja bisa sakola"
+        },
+        {
+          "id": "c",
+          "text": "Resep ngumpulkeun tanda jasa"
+        },
+        {
+          "id": "d",
+          "text": "Pindah-pindah tempat cicing"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Déwi Sartika disebut pamingpin pajoangan atikan pikeun wanoja; anjeunna ngadegkeun sakola pikeun awéwé. Téks riwayat hirup biasana mawa ajén nu bisa diconto."
+    },
+    {
+      "id": "amq6-sun-0015",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Téks anu eusina nyaritakeun riwayat hirup hiji jalma disebutna ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "biodata"
+        },
+        {
+          "id": "b",
+          "text": "biologi"
+        },
+        {
+          "id": "c",
+          "text": "biografi"
+        },
+        {
+          "id": "d",
+          "text": "bibliografi"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Téks anu eusina riwayat hirup hiji jalma disebut biografi."
+    },
+    {
+      "id": "amq6-sun-0016",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kecap biografi asalna tina basa Yunani: bio jeung graphy. Hartina ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hirup jeung tulisan"
+        },
+        {
+          "id": "b",
+          "text": "buku jeung gambar"
+        },
+        {
+          "id": "c",
+          "text": "jalma jeung carita"
+        },
+        {
+          "id": "d",
+          "text": "sajarah jeung waktu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bio = hirup, graphy = tulisan. Jadi biografi = tulisan ngeunaan hirup hiji jalma."
+    },
+    {
+      "id": "amq6-sun-0017",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Naon bédana otobiografi jeung biografi?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Otobiografi leuwih pondok batan biografi"
+        },
+        {
+          "id": "b",
+          "text": "Otobiografi ditulis ku nu bogana sorangan, biografi ditulis ku batur"
+        },
+        {
+          "id": "c",
+          "text": "Otobiografi ngan ngeunaan pahlawan"
+        },
+        {
+          "id": "d",
+          "text": "Otobiografi teu make basa Sunda"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Biografi ditulis ku jalma séjén; otobiografi (autos = sorangan) ditulis ku jalma nu dicaritakeunana sorangan."
+    },
+    {
+      "id": "amq6-sun-0018",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bagian pambuka téks riwayat hirup anu eusina ngaran, kulawarga, jeung mangsa budak leutik tokoh disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "orientasi"
+        },
+        {
+          "id": "b",
+          "text": "komplikasi"
+        },
+        {
+          "id": "c",
+          "text": "resolusi"
+        },
+        {
+          "id": "d",
+          "text": "kacindekan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Struktur téks riwayat hirup: orientasi (wanoh tokoh), komplikasi (kajadian penting), resolusi (prestasi/pangajaran tina hirupna)."
+    },
+    {
+      "id": "amq6-sun-0019",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Unsur naon waé anu kudu aya dina otobiografi? Jawaban bisa leuwih ti hiji.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ngaran, padumukan, titimangsa lahir"
+        },
+        {
+          "id": "b",
+          "text": "informasi kulawarga"
+        },
+        {
+          "id": "c",
+          "text": "riwayat atikan"
+        },
+        {
+          "id": "d",
+          "text": "pancakaki tujuh turunan"
+        },
+        {
+          "id": "e",
+          "text": "dongéng karesep"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Otobiografi eusina ngaran/padumukan/titimangsa lahir, informasi kulawarga, riwayat atikan, prestasi, jeung jasa. Pancakaki jeung dongéng lain unsur otobiografi."
+    },
+    {
+      "id": "amq6-sun-0020",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Téks riwayat hirup disebut kronologis. Naon hartina?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Eusina ngan ukur pamadegan nu nulis"
+        },
+        {
+          "id": "b",
+          "text": "Kajadianana dicaritakeun merenah numutkeun runtuyan waktu"
+        },
+        {
+          "id": "c",
+          "text": "Ditulis dina wangun sajak"
+        },
+        {
+          "id": "d",
+          "text": "Ngan nyaritakeun kajadian nu pikasieuneun"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Kronologis = runtuyan kajadian luyu jeung waktuna, ti mimiti lahir nepi ka kiwari atawa tungtung hirupna."
+    },
+    {
+      "id": "amq6-sun-0021",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Anak ti lanceuk urang disebutna ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "suan"
+        },
+        {
+          "id": "b",
+          "text": "alo"
+        },
+        {
+          "id": "c",
+          "text": "incu"
+        },
+        {
+          "id": "d",
+          "text": "kapiadi"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Anak lanceuk disebut alo, ari anak adi disebut suan."
+    },
+    {
+      "id": "amq6-sun-0022",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rina putrana Bu Ani. Bu Ani kagungan ibu, namina Bu Éti. Hubungan pancakaki Rina ka Bu Éti nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bibi"
+        },
+        {
+          "id": "b",
+          "text": "ua"
+        },
+        {
+          "id": "c",
+          "text": "nini"
+        },
+        {
+          "id": "d",
+          "text": "buyut"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Bu Éti indungna Bu Ani, jadi pikeun Rina mah nini."
+    },
+    {
+      "id": "amq6-sun-0023",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Indungna nini urang disebutna ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "buyut"
+        },
+        {
+          "id": "b",
+          "text": "bao"
+        },
+        {
+          "id": "c",
+          "text": "ua"
+        },
+        {
+          "id": "d",
+          "text": "incu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ti kuring ka luhur: indung/bapa, nini/aki, buyut, bao."
+    },
+    {
+      "id": "amq6-sun-0024",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Pasangkeun unggal jalma jeung sebutan pancakaki nu merenah (ditempo ti kuring).",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Anak ti lanceuk kuring"
+        },
+        {
+          "id": "s2",
+          "text": "Anak ti adi kuring"
+        },
+        {
+          "id": "s3",
+          "text": "Anak ti ua kuring"
+        },
+        {
+          "id": "s4",
+          "text": "Anak ti emang kuring"
+        }
+      ],
+      "categories": [
+        {
+          "id": "alo",
+          "label": "Alo"
+        },
+        {
+          "id": "suan",
+          "label": "Suan"
+        },
+        {
+          "id": "kapilanceuk",
+          "label": "Kapilanceuk"
+        },
+        {
+          "id": "kapiadi",
+          "label": "Kapiadi"
+        }
+      ],
+      "answer": {
+        "s1": "alo",
+        "s2": "suan",
+        "s3": "kapilanceuk",
+        "s4": "kapiadi"
+      },
+      "explanation": "Anak lanceuk = alo; anak adi = suan; anak ua = kapilanceuk; anak bibi/emang = kapiadi."
+    },
+    {
+      "id": "amq6-sun-0025",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Babasan \"leutik burih\" hartina ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "borangan (sieunan)"
+        },
+        {
+          "id": "b",
+          "text": "gampang dititah"
+        },
+        {
+          "id": "c",
+          "text": "beuki ngomong"
+        },
+        {
+          "id": "d",
+          "text": "hésé dititah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Leutik burih = borangan, penakut."
+    },
+    {
+      "id": "amq6-sun-0026",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Si Ujang mah ...., dititah naon waé ku indungna sok gancang dipigawé.\nBabasan anu merenah pikeun ngeusian kalimah di luhur nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "beurat birit"
+        },
+        {
+          "id": "b",
+          "text": "leuleus awak"
+        },
+        {
+          "id": "c",
+          "text": "laér gado"
+        },
+        {
+          "id": "d",
+          "text": "kawas towéd"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Leuleus awak = gampang dititah. Beurat birit sabalikna (hésé dititah)."
+    },
+    {
+      "id": "amq6-sun-0027",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stem": "Contréng pasangan babasan jeung hartina anu BENER. Jawaban bisa leuwih ti hiji.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "beurat birit = hésé dititah"
+        },
+        {
+          "id": "b",
+          "text": "héjo tihang = resep pipindahan, gunta-ganti pagawéan"
+        },
+        {
+          "id": "c",
+          "text": "kawas towéd = beuki ngomong"
+        },
+        {
+          "id": "d",
+          "text": "laér gado = borangan"
+        },
+        {
+          "id": "e",
+          "text": "banting tulang = digawé lalaunan"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Laér gado = sok kabitaan ku dahareun batur; banting tulang = digawé popohoan (sakuat tanaga)."
+    },
+    {
+      "id": "amq6-sun-0028",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Mun teu nyaho, ulah éra tatanya. Babasan pikeun jalma nu bodo tapi daék tatanya nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bodo aléwoh"
+        },
+        {
+          "id": "b",
+          "text": "kolot sapeuting"
+        },
+        {
+          "id": "c",
+          "text": "gedé hulu"
+        },
+        {
+          "id": "d",
+          "text": "pucuk awian"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bodo aléwoh = bodo tapi daék tatanya. Kolot sapeuting = geus kolot tapi teu boga pangaweruh; gedé hulu = sombong."
+    },
+    {
+      "id": "amq6-sun-0029",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Basa hormat (lemes) kecap \"imah\" keur batur nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rorompok"
+        },
+        {
+          "id": "b",
+          "text": "bumi"
+        },
+        {
+          "id": "c",
+          "text": "saung"
+        },
+        {
+          "id": "d",
+          "text": "wangsul"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Imah keur batur = bumi; keur sorangan = rorompok."
+    },
+    {
+      "id": "amq6-sun-0030",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kalimah anu ngagunakeun basa hormat kalawan merenah nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bapa nuju neda di dapur."
+        },
+        {
+          "id": "b",
+          "text": "Bapa nuju tuang di dapur."
+        },
+        {
+          "id": "c",
+          "text": "Abdi nuju tuang di dapur."
+        },
+        {
+          "id": "d",
+          "text": "Bapa keur dahar di dapur."
+        }
+      ],
+      "answer": "b",
+      "explanation": "Tuang dipaké keur batur (Bapa), neda dipaké keur sorangan (abdi). \"Dahar\" lain basa hormat."
+    },
+    {
+      "id": "amq6-sun-0031",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kecap \"dahar\" dina basa hormat keur sorangan nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tuang"
+        },
+        {
+          "id": "b",
+          "text": "neda"
+        },
+        {
+          "id": "c",
+          "text": "leueut"
+        },
+        {
+          "id": "d",
+          "text": "kulem"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Dahar: keur sorangan = neda, keur batur = tuang."
+    },
+    {
+      "id": "amq6-sun-0032",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tangtukeun naha kecap di handap dipaké keur sorangan atawa keur batur.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "mios (indit)"
+        },
+        {
+          "id": "s2",
+          "text": "sumping (datang)"
+        },
+        {
+          "id": "s3",
+          "text": "mésér (meuli)"
+        },
+        {
+          "id": "s4",
+          "text": "mulih (balik)"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sorangan",
+          "label": "Keur sorangan"
+        },
+        {
+          "id": "batur",
+          "label": "Keur batur"
+        }
+      ],
+      "answer": {
+        "s1": "sorangan",
+        "s2": "batur",
+        "s3": "sorangan",
+        "s4": "batur"
+      },
+      "explanation": "Mios jeung mésér keur sorangan (keur batur: angkat jeung ngagaleuh); sumping jeung mulih keur batur (keur sorangan: dongkap jeung wangsul)."
+    },
+    {
+      "id": "amq6-sun-0033",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Lemesna kalimah \"Kuring indit ka sakola\" nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kuring angkat ka sakola."
+        },
+        {
+          "id": "b",
+          "text": "Abdi mios ka sakola."
+        },
+        {
+          "id": "c",
+          "text": "Abdi angkat ka sakola."
+        },
+        {
+          "id": "d",
+          "text": "Kuring mios ka sakola."
+        }
+      ],
+      "answer": "b",
+      "explanation": "Keur sorangan: kuring → abdi, indit → mios. \"Angkat\" mah keur batur."
+    },
+    {
+      "id": "amq6-sun-0034",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kalimah anu ngandung kecap pagawéan transitif (butuh objék) nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dadan diuk."
+        },
+        {
+          "id": "b",
+          "text": "Manéhna seuri."
+        },
+        {
+          "id": "c",
+          "text": "Suci nepikeun surat."
+        },
+        {
+          "id": "d",
+          "text": "Mar lumpat."
+        }
+      ],
+      "answer": "c",
+      "explanation": "Nepikeun butuh objék (surat). Diuk, seuri, jeung lumpat mah intransitif, teu butuh objék."
+    },
+    {
+      "id": "amq6-sun-0035",
+      "subject": "basa_sunda_smt1",
+      "domain": "riwayat_hirup",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Kecap bilangan anu nuduhkeun tingkat (runtuyan) nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hiji"
+        },
+        {
+          "id": "b",
+          "text": "kahiji"
+        },
+        {
+          "id": "c",
+          "text": "sapuluh"
+        },
+        {
+          "id": "d",
+          "text": "saratus"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Kecap bilangan tingkat make ka-: kahiji, kadua, katilu. Hiji, sapuluh, saratus mah kecap bilangan jumlah."
+    }
+  ]
+}

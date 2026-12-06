@@ -1,0 +1,886 @@
+{
+  "batch": "sunda1-aksara-01",
+  "note": "Basa Sunda semester 1, Pangajaran 2: sajarah jeung wangun aksara Sunda, aksara swara/ngalagena/angka, aksara nu mirip, rarangkén, maca jeung nulis kecap",
+  "stimuli": [
+    {
+      "id": "amq6-stim-004",
+      "subject": "basa_sunda_smt1",
+      "title": "Sajarah Aksara Sunda",
+      "textType": "informasi",
+      "body": "Aksara Sunda asalna tina aksara Brahmi ti India, anu dibawa ka Nusantara ku para padagang kira-kira abad ka-4 Maséhi. Baheula aksara Sunda dipaké dina prasasti jeung naskah-naskah kuna, ku kituna disebut aksara Sunda kuna. Prasasti nu kapanggih mimiti ngagunakeun aksara Sunda kuna nyaéta prasasti Kawali di wewengkon Ciamis, dijieun kira-kira abad ka-15 Maséhi.\n\nAksara Sunda kuna dipaké nepi ka ahir abad ka-17 Maséhi. Satuluyna kasilih ku aksara Cacarakan (ti Jawa), aksara Pégon (Arab-Sunda), jeung kiwari aksara Latén. Nepi ka ahir taun 1980-an, urang Sunda leuwih wawuh ka aksara Cacarakan, malah sok disebut aksara Sunda. Padahal Cacarakan lain aksara asli Sunda.",
+      "source": "Disusun deui tina Sasaka Basa kelas VI, Asésmen Pangajaran 2"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-sun-0036",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-004",
+      "stem": "Aksara Sunda asalna tina aksara Brahmi ti ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "India"
+        },
+        {
+          "id": "b",
+          "text": "Arab"
+        },
+        {
+          "id": "c",
+          "text": "Cina"
+        },
+        {
+          "id": "d",
+          "text": "Walanda"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Aksara Sunda asalna tina aksara Brahmi ti India, dibawa ka Nusantara ku padagang kira-kira abad ka-4 M."
+    },
+    {
+      "id": "amq6-sun-0037",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-004",
+      "stem": "Prasasti nu kapanggih mimiti ngagunakeun aksara Sunda kuna nyaéta prasasti ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ciaruteun"
+        },
+        {
+          "id": "b",
+          "text": "Kawali"
+        },
+        {
+          "id": "c",
+          "text": "Kabantenan"
+        },
+        {
+          "id": "d",
+          "text": "Yupa"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Prasasti Kawali di wewengkon Ciamis, dijieun kira-kira abad ka-15 M."
+    },
+    {
+      "id": "amq6-sun-0038",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-004",
+      "stem": "Tangtukeun bener atawa salah unggal pernyataan numutkeun téks.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Baheula aksara Sunda dipaké dina prasasti jeung naskah kuna."
+        },
+        {
+          "id": "s2",
+          "text": "Aksara Sunda kuna dipaké nepi ka ahir abad ka-17 M."
+        },
+        {
+          "id": "s3",
+          "text": "Aksara Cacarakan téh aksara asli Sunda."
+        },
+        {
+          "id": "s4",
+          "text": "Kiwari urang Sunda leuwih loba make aksara Latén."
+        }
+      ],
+      "categories": [
+        {
+          "id": "bener",
+          "label": "Bener"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "bener",
+        "s2": "bener",
+        "s3": "salah",
+        "s4": "bener"
+      },
+      "explanation": "Cacarakan asalna ti Jawa, lain aksara asli Sunda, sanajan baheula sok disebut aksara Sunda."
+    },
+    {
+      "id": "amq6-sun-0039",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-004",
+      "stem": "Saatosna aksara Sunda kuna teu dipaké, kasilihna ku aksara naon waé?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cacarakan, Pégon, jeung Latén"
+        },
+        {
+          "id": "b",
+          "text": "Brahmi, Kawi, jeung Latén"
+        },
+        {
+          "id": "c",
+          "text": "Arab, Cina, jeung Latén"
+        },
+        {
+          "id": "d",
+          "text": "Pégon, Brahmi, jeung Kawi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Téks: kasilih ku aksara Cacarakan (Jawa), aksara Pégon (Arab-Sunda), jeung kiwari aksara Latén."
+    },
+    {
+      "id": "amq6-sun-0040",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Aksara swara (vokal) dina aksara Sunda jumlahna aya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lima"
+        },
+        {
+          "id": "b",
+          "text": "genep"
+        },
+        {
+          "id": "c",
+          "text": "tujuh"
+        },
+        {
+          "id": "d",
+          "text": "dalapan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Aksara swara aya tujuh: a, é, i, o, u, e, eu."
+    },
+    {
+      "id": "amq6-sun-0041",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Aksara ngalagena sampakan jumlahna aya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Aksara ngalagena aya 23: 18 ngalagena sampakan jeung 5 ngalagena serepan."
+    },
+    {
+      "id": "amq6-sun-0042",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Nu kaasup aksara ngalagena serepan nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "<ka>, <ga>, <nga>, <ca>"
+        },
+        {
+          "id": "b",
+          "text": "<fa>, <va>, <qa>, <xa>"
+        },
+        {
+          "id": "c",
+          "text": "<na>, <ba>, <ma>, <ra>"
+        },
+        {
+          "id": "d",
+          "text": "<ja>, <nya>, <ta>, <da>"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Ngalagena serepan aya 5: fa, va, qa, xa, za. Sésana kaasup ngalagena sampakan."
+    },
+    {
+      "id": "amq6-sun-0043",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Contréng nu kaasup aksara swara. Jawaban bisa leuwih ti hiji.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "<a>"
+        },
+        {
+          "id": "b",
+          "text": "<é>"
+        },
+        {
+          "id": "c",
+          "text": "<eu>"
+        },
+        {
+          "id": "d",
+          "text": "<ka>"
+        },
+        {
+          "id": "e",
+          "text": "<sa>"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Aksara swara: a, é, i, o, u, e, eu. <ka> jeung <sa> mah aksara ngalagena."
+    },
+    {
+      "id": "amq6-sun-0044",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Dina basa Sunda aya tilu rupa aksara Sunda. Contréng tilu rupa éta.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "aksara swara"
+        },
+        {
+          "id": "b",
+          "text": "aksara ngalagena"
+        },
+        {
+          "id": "c",
+          "text": "aksara angka"
+        },
+        {
+          "id": "d",
+          "text": "aksara Latén"
+        },
+        {
+          "id": "e",
+          "text": "aksara Pégon"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tilu rupa aksara Sunda: aksara swara (vokal), aksara ngalagena (konsonan), jeung aksara angka."
+    },
+    {
+      "id": "amq6-sun-0045",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Naha aksara Sunda sok disebut aksara Kaganga?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sabab dijieun di Kaganga"
+        },
+        {
+          "id": "b",
+          "text": "Sabab tilu aksara awalna <ka>, <ga>, <nga>"
+        },
+        {
+          "id": "c",
+          "text": "Sabab ngan aya tilu aksara"
+        },
+        {
+          "id": "d",
+          "text": "Sabab ditulis ti katuhu ka kénca"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Disebut Kaganga dumasar runtuyan tilu aksara awalna: ka, ga, nga."
+    },
+    {
+      "id": "amq6-sun-0046",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Cara nulis aksara Sunda téh ti kénca ka ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "luhur"
+        },
+        {
+          "id": "b",
+          "text": "katuhu"
+        },
+        {
+          "id": "c",
+          "text": "gigir"
+        },
+        {
+          "id": "d",
+          "text": "handap"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Aksara Sunda ditulis ti kénca ka katuhu, sarua jeung aksara Latén."
+    },
+    {
+      "id": "amq6-sun-0047",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Aksara ngalagena <ka> (ᮊ) wangunna mirip jeung aksara ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "<sa> (ᮞ)"
+        },
+        {
+          "id": "b",
+          "text": "<ma> (ᮙ)"
+        },
+        {
+          "id": "c",
+          "text": "<ja> (ᮏ)"
+        },
+        {
+          "id": "d",
+          "text": "<nya> (ᮑ)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wangun ka jeung sa mirip; bédana sa boga garis meuntas di tengahna."
+    },
+    {
+      "id": "amq6-sun-0048",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Wangun aksara swara <u> (ᮅ) mirip pisan jeung aksara angka ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Aksara swara u (ᮅ) mirip jeung aksara angka 3 (|᮳|). Aksara angka sok diapit ku tanda | | sangkan teu pahili."
+    },
+    {
+      "id": "amq6-sun-0049",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Aksara ngalagena <la> (ᮜ) wangunna mirip jeung aksara angka ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Ngalagena la mirip jeung aksara angka 7 (|᮷|)."
+    },
+    {
+      "id": "amq6-sun-0050",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Aksara Sunda sipatna silabis (ngalagena). Naon hartina?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Unggal aksara konsonan geus ngandung sora vokal <a>"
+        },
+        {
+          "id": "b",
+          "text": "Unggal aksara ngan ukur hiji hurup"
+        },
+        {
+          "id": "c",
+          "text": "Aksarana teu bisa dirobah sorana"
+        },
+        {
+          "id": "d",
+          "text": "Ditulis ngan ku hurup kapital"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Misalna <ka> = konsonan k + vokal a. Pikeun ngarobah atawa ngaleungitkeun vokalna dipaké rarangkén."
+    },
+    {
+      "id": "amq6-sun-0051",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Aksara Sunda ᮘᮕ dibaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "papa"
+        },
+        {
+          "id": "b",
+          "text": "baba"
+        },
+        {
+          "id": "c",
+          "text": "bapa"
+        },
+        {
+          "id": "d",
+          "text": "mama"
+        }
+      ],
+      "answer": "c",
+      "explanation": "ᮘ = ba, ᮕ = pa. Jadi ᮘᮕ = bapa."
+    },
+    {
+      "id": "amq6-sun-0052",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pék baca tulisan ieu: ᮘᮛᮚ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "baraya"
+        },
+        {
+          "id": "b",
+          "text": "barayana"
+        },
+        {
+          "id": "c",
+          "text": "baroya"
+        },
+        {
+          "id": "d",
+          "text": "bayara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "ᮘ ba + ᮛ ra + ᮚ ya = baraya."
+    },
+    {
+      "id": "amq6-sun-0053",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tulisan ᮏᮏᮊ dibaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jajaka"
+        },
+        {
+          "id": "b",
+          "text": "jaka"
+        },
+        {
+          "id": "c",
+          "text": "kajaja"
+        },
+        {
+          "id": "d",
+          "text": "jajakan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "ᮏ ja + ᮏ ja + ᮊ ka = jajaka."
+    },
+    {
+      "id": "amq6-sun-0054",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Pék baca tulisan ieu: ᮞᮞᮛᮕ᮪",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sasara"
+        },
+        {
+          "id": "b",
+          "text": "sasarap"
+        },
+        {
+          "id": "c",
+          "text": "sarasap"
+        },
+        {
+          "id": "d",
+          "text": "sasarapa"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Aksara pamungkas ᮕ᮪ make pamaéh, jadi sorana \"p\" (pareum). ᮞᮞᮛᮕ᮪ = sasarap."
+    },
+    {
+      "id": "amq6-sun-0055",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Pék baca tulisan ieu: ᮊᮨᮜᮞ᮪ ᮌᮨᮔᮨᮕ᮪",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kalas ganap"
+        },
+        {
+          "id": "b",
+          "text": "kelas genep"
+        },
+        {
+          "id": "c",
+          "text": "kelas enam"
+        },
+        {
+          "id": "d",
+          "text": "kolas gonop"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Rarangkén pamepet ngarobah vokal a jadi e (pepet). Aksara tungtung make pamaéh. ᮊᮨᮜᮞ᮪ ᮌᮨᮔᮨᮕ᮪ = kelas genep."
+    },
+    {
+      "id": "amq6-sun-0056",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kecap \"sapi\" lamun ditulis ku aksara Sunda jadi ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ᮞᮕᮤ"
+        },
+        {
+          "id": "b",
+          "text": "ᮞᮕᮥ"
+        },
+        {
+          "id": "c",
+          "text": "ᮞᮧᮕᮤ"
+        },
+        {
+          "id": "d",
+          "text": "ᮞᮨᮕᮤ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "sa (ᮞ) + pi: pa dibéré panghulu (ᮕᮤ) = ᮞᮕᮤ."
+    },
+    {
+      "id": "amq6-sun-0057",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Kecap \"dalapan\" lamun ditulis ku aksara Sunda jadi ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ᮓᮜᮕᮔ᮪"
+        },
+        {
+          "id": "b",
+          "text": "ᮓᮜᮕᮔ"
+        },
+        {
+          "id": "c",
+          "text": "ᮓᮜᮕ"
+        },
+        {
+          "id": "d",
+          "text": "ᮓᮜᮥᮕᮔ᮪"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Aksara <na> di tungtung dibéré pamaéh sangkan sorana pareum: ᮓᮜᮕᮔ᮪ = da-la-pa-n."
+    },
+    {
+      "id": "amq6-sun-0058",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rarangkén anu ngarobah sora vokal <a> jadi <i> nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "panyuku"
+        },
+        {
+          "id": "b",
+          "text": "panghulu"
+        },
+        {
+          "id": "c",
+          "text": "panolong"
+        },
+        {
+          "id": "d",
+          "text": "pamaéh"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Panghulu (di luhur aksara) → i; panyuku (di handap) → u; panolong → o; pamaéh ngaleungitkeun vokal."
+    },
+    {
+      "id": "amq6-sun-0059",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rarangkén pikeun ngaleungitkeun sora vokal dina aksara ngalagena (sangkan jadi konsonan pareum) nyaéta ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pamaéh"
+        },
+        {
+          "id": "b",
+          "text": "panyecek"
+        },
+        {
+          "id": "c",
+          "text": "panglayar"
+        },
+        {
+          "id": "d",
+          "text": "paneuleung"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pamaéh \"maéhan\" vokal, misalna dina tungtung kecap sasarap atawa dalapan."
+    },
+    {
+      "id": "amq6-sun-0060",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Pasangkeun unggal rarangkén jeung sora vokal anu dihasilkeunana.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "panghulu"
+        },
+        {
+          "id": "s2",
+          "text": "panyuku"
+        },
+        {
+          "id": "s3",
+          "text": "panolong"
+        },
+        {
+          "id": "s4",
+          "text": "pamepet"
+        }
+      ],
+      "categories": [
+        {
+          "id": "i",
+          "label": "i"
+        },
+        {
+          "id": "u",
+          "label": "u"
+        },
+        {
+          "id": "o",
+          "label": "o"
+        },
+        {
+          "id": "e",
+          "label": "e"
+        }
+      ],
+      "answer": {
+        "s1": "i",
+        "s2": "u",
+        "s3": "o",
+        "s4": "e"
+      },
+      "explanation": "Panghulu = i, panyuku = u, panolong = o, pamepet = e (pepet). Aya ogé panéléng = é jeung paneuleung = eu."
+    },
+    {
+      "id": "amq6-sun-0061",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Aksara angka dasar dina aksara Sunda jumlahna aya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tujuh"
+        },
+        {
+          "id": "b",
+          "text": "salapan"
+        },
+        {
+          "id": "c",
+          "text": "sapuluh"
+        },
+        {
+          "id": "d",
+          "text": "dua belas"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Aksara angka dasar aya sapuluh: 0, 1, 2, 3, 4, 5, 6, 7, 8, jeung 9."
+    },
+    {
+      "id": "amq6-sun-0062",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Aksara angka |᮱᮰᮴| dibaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "140"
+        },
+        {
+          "id": "b",
+          "text": "104"
+        },
+        {
+          "id": "c",
+          "text": "401"
+        },
+        {
+          "id": "d",
+          "text": "114"
+        }
+      ],
+      "answer": "b",
+      "explanation": "|᮱| = 1, |᮰| = 0, |᮴| = 4. Jadi |104|. Aksara angka diapit ku tanda | |."
+    },
+    {
+      "id": "amq6-sun-0063",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Angka 267 lamun ditulis ku aksara angka Sunda jadi ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "|᮲᮶᮷|"
+        },
+        {
+          "id": "b",
+          "text": "|᮲᮷᮶|"
+        },
+        {
+          "id": "c",
+          "text": "|᮶᮲᮷|"
+        },
+        {
+          "id": "d",
+          "text": "|᮷᮶᮲|"
+        }
+      ],
+      "answer": "a",
+      "explanation": "2 = |᮲|, 6 = |᮶|, 7 = |᮷|. Jadi 267 = |᮲᮶᮷|."
+    }
+  ]
+}

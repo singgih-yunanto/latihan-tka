@@ -1,0 +1,53 @@
+{
+  "id": "sdit-amq-6",
+  "nama": "SDIT Al Muqorrobin Kelas 6",
+  "deskripsi": "Latihan Sumatif Akhir Semester (SAS) kelas 6 SDIT Al Muqorrobin (AMQ), Depok, disusun dari kisi-kisi sekolah dan buku pegangan. Tiap mata pelajaran dipisah per semester.",
+  "urutan": 2,
+  "aktif": true,
+  "subjects": [
+    {
+      "key": "basa_sunda_smt1",
+      "label": "Basa Sunda · Semester 1",
+      "short": "Sunda 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "riwayat_hirup", "label": "Pelajaran 1 · Neangan élmu tina riwayat hirup", "target": 25 },
+        { "key": "aksara_sunda", "label": "Pelajaran 2 · Nulis aksara Sunda", "target": 25 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
+    },
+    {
+      "key": "pai_smt1",
+      "label": "PAI · Semester 1",
+      "short": "PAI 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "haji_umrah", "label": "Manasik haji & umrah", "target": 20 },
+        { "key": "asmaul_husna", "label": "Asmaul Husna", "target": 18 },
+        { "key": "adab_makan_minum", "label": "Adab makan & minum", "target": 12 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
+    }
+  ],
+  "questionTypes": ["pg", "pgk_multi", "pgk_kategori"],
+  "typeMix": { "pg": 0.7, "pgk_multi": 0.2, "pgk_kategori": 0.1 },
+  "difficultyMix": { "mudah": 0.3, "sedang": 0.5, "sulit": 0.2 },
+  "scoring": { "partialCredit": true, "wrongPenalty": 0 },
+  "ranking": { "minItems": 20 }
+}

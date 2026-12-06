@@ -56,11 +56,21 @@ function renderInline(text: string): string {
   return parts.join('');
 }
 
-/** Long text whose paragraphs are separated by blank lines. */
+/** A paragraph that opens with Arabic script (an ayat or a du'a). */
+const ARABIC_START = /^[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/;
+
+/**
+ * Long text whose paragraphs are separated by blank lines. A paragraph that
+ * opens with Arabic runs right to left; every other one stays as it was.
+ */
 export function renderRichText(text: string): string {
   return text
     .split(/\n{2,}/)
-    .map((paragraph) => `<p>${renderInline(paragraph.trim())}</p>`)
+    .map((paragraph) => {
+      const trimmed = paragraph.trim();
+      const open = ARABIC_START.test(trimmed) ? '<p dir="rtl">' : '<p>';
+      return `${open}${renderInline(trimmed)}</p>`;
+    })
     .join('');
 }
 

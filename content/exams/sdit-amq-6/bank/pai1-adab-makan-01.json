@@ -1,0 +1,754 @@
+{
+  "batch": "pai1-adab-makan-01",
+  "note": "PAI semester 1, Bab 5: adab makan dan minum (halal-haram, adab sebelum/ketika/setelah makan, adab minum, doa)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-007",
+      "subject": "pai_smt1",
+      "title": "Piknik Raka",
+      "textType": "cerita",
+      "body": "Raka piknik bersama keluarganya di taman kota. Selesai bermain bola, ia sangat lapar. Tangannya masih kotor, tetapi ia langsung mengambil kue dengan tangan kiri dan memakannya sambil berdiri.\n\nKakaknya menegur, \"Raka, cuci tangan dulu, lalu duduk.\"\n\n\"Tidak apa-apa, Kak. Tidak ada yang melihat,\" jawab Raka.\n\nKakaknya tersenyum. \"Allah selalu melihat, Raka. Adab makan itu ibadah, bukan hanya supaya terlihat sopan di depan orang.\"",
+      "source": "Cerita latihan, disusun mengikuti pesan buku PAI kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-pai-0055",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Prinsip dasar makanan dalam Islam adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "semua makanan halal, kecuali yang diharamkan"
+        },
+        {
+          "id": "b",
+          "text": "semua makanan haram, kecuali yang dihalalkan"
+        },
+        {
+          "id": "c",
+          "text": "semua makanan makruh"
+        },
+        {
+          "id": "d",
+          "text": "semua makanan boleh asal enak"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pada dasarnya semua makanan halal; yang dikecualikan hanya yang tegas diharamkan Allah dan Rasul-Nya. Yang haram sedikit, yang halal sangat banyak."
+    },
+    {
+      "id": "amq6-pai-0056",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Yang berhak menentukan suatu makanan halal atau haram adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Allah Swt."
+        },
+        {
+          "id": "b",
+          "text": "pemerintah"
+        },
+        {
+          "id": "c",
+          "text": "orang tua"
+        },
+        {
+          "id": "d",
+          "text": "penjual makanan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Halal adalah apa yang dihalalkan Allah dalam Kitab-Nya, dan haram adalah apa yang diharamkan-Nya (HR. Tirmidzi)."
+    },
+    {
+      "id": "amq6-pai-0057",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk makanan atau minuman yang diharamkan? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bangkai"
+        },
+        {
+          "id": "b",
+          "text": "darah yang mengalir"
+        },
+        {
+          "id": "c",
+          "text": "daging babi"
+        },
+        {
+          "id": "d",
+          "text": "daging ayam yang disembelih dengan menyebut nama Allah"
+        },
+        {
+          "id": "e",
+          "text": "sayur dan buah-buahan"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Yang diharamkan: bangkai, darah yang mengalir, daging babi, sembelihan bukan atas nama Allah, dan khamar."
+    },
+    {
+      "id": "amq6-pai-0058",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap makanan atau minuman berikut halal atau haram.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "daging kambing yang disembelih dengan menyebut nama Allah"
+        },
+        {
+          "id": "s2",
+          "text": "hewan yang disembelih untuk dipersembahkan kepada berhala"
+        },
+        {
+          "id": "s3",
+          "text": "minuman yang memabukkan"
+        },
+        {
+          "id": "s4",
+          "text": "nasi, sayur, dan buah-buahan"
+        },
+        {
+          "id": "s5",
+          "text": "darah yang mengalir dari tubuh hewan"
+        }
+      ],
+      "categories": [
+        {
+          "id": "halal",
+          "label": "Halal"
+        },
+        {
+          "id": "haram",
+          "label": "Haram"
+        }
+      ],
+      "answer": {
+        "s1": "halal",
+        "s2": "haram",
+        "s3": "haram",
+        "s4": "halal",
+        "s5": "haram"
+      },
+      "explanation": "Sembelihan bukan atas nama Allah, khamar, dan darah yang mengalir diharamkan. Sisanya halal."
+    },
+    {
+      "id": "amq6-pai-0059",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bangkai yang diharamkan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hewan yang mati tanpa disembelih secara syar'i"
+        },
+        {
+          "id": "b",
+          "text": "hewan yang disembelih dengan menyebut nama Allah"
+        },
+        {
+          "id": "c",
+          "text": "daging yang sudah dimasak"
+        },
+        {
+          "id": "d",
+          "text": "hewan yang dipelihara di rumah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bangkai adalah hewan yang mati tanpa disembelih secara syar'i."
+    },
+    {
+      "id": "amq6-pai-0060",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Khamar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "semua minuman yang memabukkan"
+        },
+        {
+          "id": "b",
+          "text": "minuman yang manis"
+        },
+        {
+          "id": "c",
+          "text": "minuman yang dingin"
+        },
+        {
+          "id": "d",
+          "text": "minuman dari buah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Khamar adalah semua jenis minuman yang memabukkan, dan hukumnya haram."
+    },
+    {
+      "id": "amq6-pai-0061",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rina menemukan makanan yang belum jelas halal atau haramnya (syubhat). Sikap yang paling tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak memakannya sampai jelas kehalalannya"
+        },
+        {
+          "id": "b",
+          "text": "memakannya karena terlihat lezat"
+        },
+        {
+          "id": "c",
+          "text": "memakannya sedikit saja"
+        },
+        {
+          "id": "d",
+          "text": "membagikannya kepada teman"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perkara syubhat (meragukan) sebaiknya dihindari, demi menjaga agama dan kehormatan."
+    },
+    {
+      "id": "amq6-pai-0062",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Makanan *halalan thayyiban* artinya makanan yang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "halal dan baik serta bermanfaat bagi tubuh"
+        },
+        {
+          "id": "b",
+          "text": "mahal dan bergengsi"
+        },
+        {
+          "id": "c",
+          "text": "empat sehat lima sempurna"
+        },
+        {
+          "id": "d",
+          "text": "banyak dan mengenyangkan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Halalan thayyiban: halal menurut syariat dan baik (thayyib) bagi tubuh. Lawannya khabits, yaitu buruk dan merusak."
+    },
+    {
+      "id": "amq6-pai-0063",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan doa berikut.\n\nاَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ\n\nDoa tersebut dibaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sebelum makan"
+        },
+        {
+          "id": "b",
+          "text": "sesudah makan"
+        },
+        {
+          "id": "c",
+          "text": "sebelum tidur"
+        },
+        {
+          "id": "d",
+          "text": "ketika bepergian"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ini doa sebelum makan: \"Ya Allah, berkahilah rezeki yang Engkau berikan kepada kami dan lindungilah kami dari siksa neraka.\""
+    },
+    {
+      "id": "amq6-pai-0064",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Doa yang dibaca setelah makan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ"
+        },
+        {
+          "id": "b",
+          "text": "اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ"
+        },
+        {
+          "id": "c",
+          "text": "بِسْمِ اللّٰهِ أَوَّلَهُ وَآخِرَهُ"
+        },
+        {
+          "id": "d",
+          "text": "لَبَّيْكَ اللّٰهُمَّ حَجًّا"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Alhamdulillahil-ladzi ath'amana wa saqana wa ja'alana minal-muslimin\": segala puji bagi Allah yang telah memberi kami makan dan minum serta menjadikan kami orang muslim."
+    },
+    {
+      "id": "amq6-pai-0065",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Fikri lupa membaca basmalah ketika mulai makan. Saat teringat di tengah makan, sebaiknya ia membaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "بِسْمِ اللّٰهِ أَوَّلَهُ وَآخِرَهُ"
+        },
+        {
+          "id": "b",
+          "text": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ"
+        },
+        {
+          "id": "c",
+          "text": "لَبَّيْكَ اللّٰهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ"
+        },
+        {
+          "id": "d",
+          "text": "اَللّٰهُ الصَّمَدُ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Bismillahi awwalahu wa akhirahu\" (dengan nama Allah di awal dan akhirnya) dibaca ketika lupa basmalah di awal."
+    },
+    {
+      "id": "amq6-pai-0066",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Rasulullah saw. melarang makan dan minum dengan tangan kiri karena hal itu merupakan kebiasaan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setan"
+        },
+        {
+          "id": "b",
+          "text": "malaikat"
+        },
+        {
+          "id": "c",
+          "text": "nabi"
+        },
+        {
+          "id": "d",
+          "text": "ulama"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Makan dan minum dengan tangan kiri adalah kebiasaan setan (HR. Muslim). Kita makan dengan tangan kanan."
+    },
+    {
+      "id": "amq6-pai-0067",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Menurut hadis, keberkahan makanan turun di bagian tengah. Karena itu, adab makan yang dianjurkan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mengambil makanan dari pinggir piring"
+        },
+        {
+          "id": "b",
+          "text": "mengambil makanan dari tengah piring"
+        },
+        {
+          "id": "c",
+          "text": "mengaduk seluruh makanan sebelum dimakan"
+        },
+        {
+          "id": "d",
+          "text": "menghabiskan bagian tengah lebih dahulu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Keberkahan turun di tengah makanan, maka makanlah dari pinggir-pinggirnya (HR. Tirmidzi)."
+    },
+    {
+      "id": "amq6-pai-0068",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rasulullah saw. mengajarkan agar isi perut dibagi tiga, yaitu untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "makanan, minuman, dan napas"
+        },
+        {
+          "id": "b",
+          "text": "makanan saja"
+        },
+        {
+          "id": "c",
+          "text": "minuman, makanan, dan obat"
+        },
+        {
+          "id": "d",
+          "text": "makanan pokok, lauk, dan buah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sepertiga untuk makanan, sepertiga untuk minuman, dan sepertiga untuk bernapas (HR. Tirmidzi). Makan secukupnya, tidak berlebihan."
+    },
+    {
+      "id": "amq6-pai-0069",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap perbuatan berikut sesuai adab makan dan minum atau tidak.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "makan sambil berdiri"
+        },
+        {
+          "id": "s2",
+          "text": "meniup minuman yang masih panas"
+        },
+        {
+          "id": "s3",
+          "text": "minum dengan tiga tegukan"
+        },
+        {
+          "id": "s4",
+          "text": "mengambil makanan dari pinggir piring"
+        },
+        {
+          "id": "s5",
+          "text": "menyisakan banyak makanan di piring"
+        },
+        {
+          "id": "s6",
+          "text": "mencuci tangan setelah makan"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sesuai",
+          "label": "Sesuai adab"
+        },
+        {
+          "id": "tidak",
+          "label": "Tidak sesuai adab"
+        }
+      ],
+      "answer": {
+        "s1": "tidak",
+        "s2": "tidak",
+        "s3": "sesuai",
+        "s4": "sesuai",
+        "s5": "tidak",
+        "s6": "sesuai"
+      },
+      "explanation": "Makan dan minum sambil duduk, jangan meniup minuman panas, jangan menyisakan makanan (mubazir). Minum tiga tegukan, makan dari pinggir, dan mencuci tangan sesudah makan sesuai sunah."
+    },
+    {
+      "id": "amq6-pai-0070",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk adab minum? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "minum sambil duduk"
+        },
+        {
+          "id": "b",
+          "text": "membaca basmalah sebelum minum"
+        },
+        {
+          "id": "c",
+          "text": "tidak bernapas di dalam gelas"
+        },
+        {
+          "id": "d",
+          "text": "meniup minuman yang panas agar cepat dingin"
+        },
+        {
+          "id": "e",
+          "text": "minum sekaligus dalam satu tegukan"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Adab minum: duduk, basmalah, tiga tegukan, tidak meniup minuman, dan tidak bernapas di dalam gelas."
+    },
+    {
+      "id": "amq6-pai-0071",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ketika makan bersama, Aldi melihat temannya makan sambil berdiri dan lupa berdoa. Sikap Aldi yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mengingatkan temannya dengan sopan"
+        },
+        {
+          "id": "b",
+          "text": "menertawakan temannya"
+        },
+        {
+          "id": "c",
+          "text": "memarahi temannya di depan orang banyak"
+        },
+        {
+          "id": "d",
+          "text": "membiarkannya saja"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kita saling mengingatkan dalam kebaikan dengan cara yang sopan."
+    },
+    {
+      "id": "amq6-pai-0072",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ketika disuguhi makanan yang tidak beliau sukai, yang dilakukan Rasulullah saw. adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak memakannya tanpa mencela makanan itu"
+        },
+        {
+          "id": "b",
+          "text": "mencela makanan itu di depan sahabat"
+        },
+        {
+          "id": "c",
+          "text": "melarang semua sahabat memakannya"
+        },
+        {
+          "id": "d",
+          "text": "membuang makanan itu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rasulullah saw. tidak pernah mencela makanan. Jika suka beliau memakannya, jika tidak suka beliau meninggalkannya tanpa berkata buruk."
+    },
+    {
+      "id": "amq6-pai-0073",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Hikmah makan bersama keluarga atau teman adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Allah menurunkan keberkahan"
+        },
+        {
+          "id": "b",
+          "text": "makanan menjadi lebih cepat habis"
+        },
+        {
+          "id": "c",
+          "text": "bisa makan lebih banyak dari biasanya"
+        },
+        {
+          "id": "d",
+          "text": "tidak perlu berdoa sebelum makan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Makan bersama mendatangkan keberkahan (HR. Bukhari)."
+    },
+    {
+      "id": "amq6-pai-0074",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Setelah makan, kita dianjurkan tidak langsung tidur karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tubuh perlu jeda agar makanan tercerna dengan baik"
+        },
+        {
+          "id": "b",
+          "text": "harus segera mencuci piring"
+        },
+        {
+          "id": "c",
+          "text": "harus langsung berolahraga berat"
+        },
+        {
+          "id": "d",
+          "text": "agar cepat lapar lagi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Memberi jeda setelah makan membantu makanan tercerna dengan baik."
+    },
+    {
+      "id": "amq6-pai-0075",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dalam hadis riwayat Muslim, Rasulullah saw. menyebut orang yang makanan, minuman, dan pakaiannya haram, lalu bertanya, \"Bagaimana mungkin doanya dikabulkan?\" Pelajaran dari hadis ini adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "makanan yang halal menjadi syarat agar doa diterima"
+        },
+        {
+          "id": "b",
+          "text": "doa tidak ada hubungannya dengan makanan"
+        },
+        {
+          "id": "c",
+          "text": "makanan halal hanya penting bagi kesehatan"
+        },
+        {
+          "id": "d",
+          "text": "orang boleh makan apa saja asal rajin berdoa"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Makan dengan adab dan dari yang halal adalah ibadah; makanan halal menjadi syarat agar doa diterima."
+    },
+    {
+      "id": "amq6-pai-0076",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-007",
+      "stem": "Adab makan apa saja yang dilanggar Raka? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak mencuci tangan sebelum makan"
+        },
+        {
+          "id": "b",
+          "text": "makan dengan tangan kiri"
+        },
+        {
+          "id": "c",
+          "text": "makan sambil berdiri"
+        },
+        {
+          "id": "d",
+          "text": "makan bersama keluarga"
+        },
+        {
+          "id": "e",
+          "text": "mengambil makanan dari pinggir piring"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Raka makan dengan tangan kotor, memakai tangan kiri, dan berdiri. Makan bersama keluarga justru dianjurkan."
+    },
+    {
+      "id": "amq6-pai-0077",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-007",
+      "stem": "Raka beralasan, \"Tidak ada yang melihat.\" Mengapa alasan itu tidak benar?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Allah selalu melihat, dan adab makan adalah ibadah, bukan sekadar sopan di depan orang."
+        },
+        {
+          "id": "b",
+          "text": "Karena kakaknya sebenarnya melihat."
+        },
+        {
+          "id": "c",
+          "text": "Karena adab makan hanya berlaku di sekolah."
+        },
+        {
+          "id": "d",
+          "text": "Karena makan di taman tidak boleh."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Adab makan dikerjakan karena Allah Maha Melihat; nilainya ibadah, bukan untuk dilihat orang."
+    }
+  ]
+}

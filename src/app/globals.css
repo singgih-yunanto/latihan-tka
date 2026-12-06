@@ -81,8 +81,45 @@ body {
   color: var(--text);
 }
 
+/*
+ * Aksara Sunda for the Basa Sunda items. iOS, iPadOS and Windows ship no font
+ * for the script, so it is bundled (SIL OFL, see public/fonts). The
+ * unicode-range keeps every other character on the system font, and the file
+ * is only fetched by pages that actually contain the script.
+ */
+@font-face {
+  font-family: 'Noto Sans Sundanese';
+  src: url('/fonts/NotoSansSundanese-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+1B80-1BBF, U+1CC0-1CCF;
+}
+@font-face {
+  font-family: 'Noto Sans Sundanese';
+  src: url('/fonts/NotoSansSundanese-Bold.ttf') format('truetype');
+  font-weight: 600 700;
+  font-display: swap;
+  unicode-range: U+1B80-1BBF, U+1CC0-1CCF;
+}
+
+/*
+ * Arabic (ayat, du'a, Asmaul Husna in the PAI items). Every platform has an
+ * Arabic font, but at body size the harakat are too small for a child to
+ * read, so Arabic letters alone are drawn from a system font scaled up. If
+ * none of these local fonts exists, the browser falls back to the next family
+ * at normal size.
+ */
+@font-face {
+  font-family: 'Arabic Text';
+  src: local('Sakkal Majalla'), local('Traditional Arabic'), local('Geeza Pro'),
+    local('Noto Naskh Arabic'), local('Segoe UI'), local('Arial');
+  size-adjust: 140%;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 body {
-  font-family: ui-sans-serif, system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-family: 'Arabic Text', 'Noto Sans Sundanese', ui-sans-serif, system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -90,6 +127,11 @@ body {
 .prose-soal p {
   margin: 0 0 0.75rem;
   line-height: 1.7;
+}
+/* A paragraph that opens with Arabic (renderRichText sets dir="rtl") runs
+   right to left and needs room for the enlarged harakat. */
+.prose-soal p[dir='rtl'] {
+  line-height: 2.2;
 }
 .prose-soal p:last-child {
   margin-bottom: 0;
