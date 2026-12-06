@@ -267,6 +267,68 @@ all. Copy `/etc/ssl/tka/tka.crt` to the device, then:
 7. `sudo systemctl start tka-backup`, then verify the result:
    `sqlite3 /var/backups/tka/tka-*.db "PRAGMA integrity_check;"` should print `ok`
 
+## Updating the app
+
+Use this when the code has changed (a new feature, a fix, a database
+migration). For question-bank changes alone, the lighter
+[Adding questions to a running server](#adding-questions-to-a-running-server)
+is enough.
+
+**1. On your machine**: commit and push to the repository the server pulls from.
+
+**2. On the server**, preferably outside exam hours:
+
+```bash
+cd /opt/tka
+sudo -u tka --preserve-env=PATH ./deploy/deploy.sh
+sudo systemctl restart tka
+```
+
+`deploy.sh` does, in order, stopping at the first failure:
+
+1. `git pull --ff-only`, `npm ci`
+2. type check, `npm test`, `bank:validate`: a broken commit never reaches students
+3. `npm run build`, copied into a new `releases/<timestamp>` directory
+4. backs up the database, runs `db:migrate`, then `bank:sync`
+5. points `current` at the new release and keeps the newest five
+
+Until the restart, the old release keeps serving: migrations are additive, so
+it runs safely on the new schema for those few minutes. If any step fails,
+nothing is switched; fix it and run the script again.
+
+**3. Check it**:
+
+```bash
+sudo systemctl status tka
+sudo journalctl -u tka -n 50
+```
+
+Then open the app, sign in, and save an answer in an assignment (the "tersimpan"
+check from [Post-install checks](#post-install-checks), step 4).
+
+**Rolling back.** Point `current` at the previous release and restart:
+
+```bash
+ls -1 /opt/tka/releases
+sudo ln -sfn /opt/tka/releases/<previous> /opt/tka/current && sudo systemctl restart tka
+```
+
+The database is not rolled back, and does not need to be: migrations only add
+tables and columns, which older code ignores. To undo the data as well, restore
+the backup `deploy.sh` took just before migrating (see Routine maintenance).
+
+**After upgrading Node.js on the server**, native modules built for the old
+version stop loading (`NODE_MODULE_VERSION` mismatch). Rebuild, then deploy so
+the release is rebuilt too:
+
+```bash
+cd /opt/tka && sudo -u tka npm rebuild better-sqlite3
+sudo -u tka --preserve-env=PATH ./deploy/deploy.sh && sudo systemctl restart tka
+```
+
+Check that `/usr/bin/node -v` (what the service runs) and `sudo -u tka node -v`
+(what deploy uses) print the same version.
+
 ## Adding questions to a running server
 
 New questions need no rebuild and, as a rule, no restart. The bank files are
@@ -323,7 +385,7 @@ undian** on `/admin/bank`.
 
 | Task | Command |
 |---|---|
-| Update the app | `sudo -u tka --preserve-env=PATH /opt/tka/deploy/deploy.sh && sudo systemctl restart tka` |
+| Update the app | `sudo -u tka --preserve-env=PATH /opt/tka/deploy/deploy.sh && sudo systemctl restart tka` (see [Updating the app](#updating-the-app)) |
 | Add questions only | `sudo -u tka bash /opt/tka/deploy/add-questions.sh` (see above; no restart unless it says so) |
 | Manual backup | `sudo systemctl start tka-backup` |
 | Check the backup schedule | `systemctl list-timers tka-backup.timer` |
@@ -346,6 +408,7 @@ undian** on `/admin/bank`.
 | Too many sign-in attempts (HTTP 429) for a whole class | The Nginx `tka_login` limit is per address; raise `rate`/`burst` in `nginx-tka.conf` |
 | Question figures missing | New image files need a restart; run `add-questions.sh` then `sudo systemctl restart tka`, or re-run `deploy.sh` |
 | `add-questions.sh` stops at "problem(s) in the question bank" | Nothing was written. Fix the file it names, or run `npm run bank:validate` locally for the full list |
+| `was compiled against a different Node.js version` (`NODE_MODULE_VERSION`) | Node.js was upgraded; see "After upgrading Node.js" under [Updating the app](#updating-the-app) |
 | `TKA_DB_PATH belum diisi` in the log | The environment file is missing or not readable by the `tka` user |
 | `SQLITE_CANTOPEN` in the log | `TKA_DB_PATH` points outside `/var/lib/tka`, which `ProtectSystem=strict` forbids writing to |
 | Service restarts in a loop | Check `sudo journalctl -u tka -n 100`; usually `/etc/tka/tka.env` cannot be read by the `tka` user |
