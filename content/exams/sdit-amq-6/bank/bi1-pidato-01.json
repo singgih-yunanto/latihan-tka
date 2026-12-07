@@ -1,0 +1,299 @@
+{
+  "batch": "bi1-pidato-01",
+  "note": "Bahasa Indonesia semester 1: pidato (Modul Bab 5)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0065",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pidato adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pengungkapan pikiran dalam bentuk kata-kata yang ditujukan kepada orang banyak"
+        },
+        {
+          "id": "b",
+          "text": "kegiatan tanya jawab antara dua orang"
+        },
+        {
+          "id": "c",
+          "text": "tulisan tentang pengalaman pribadi sehari-hari"
+        },
+        {
+          "id": "d",
+          "text": "cerita rekaan yang berisi khayalan pengarang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Menurut KBBI, pidato adalah pengungkapan pikiran dalam bentuk kata-kata yang ditujukan kepada orang banyak."
+    },
+    {
+      "id": "amq6-bi-0066",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Metode berpidato yang dilakukan secara langsung tanpa persiapan disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "impromptu"
+        },
+        {
+          "id": "b",
+          "text": "memoriter"
+        },
+        {
+          "id": "c",
+          "text": "naskah"
+        },
+        {
+          "id": "d",
+          "text": "ekstemporan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Impromptu dilakukan tanpa persiapan dan biasanya digunakan oleh orang yang sudah ahli berpidato."
+    },
+    {
+      "id": "amq6-bi-0067",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap cara berpidato dengan nama metodenya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Pembicara langsung berpidato tanpa persiapan lebih dulu."
+        },
+        {
+          "id": "s2",
+          "text": "Pembicara menghafalkan seluruh naskah sebelum tampil."
+        },
+        {
+          "id": "s3",
+          "text": "Pembicara membacakan teks pidato di acara resmi."
+        },
+        {
+          "id": "s4",
+          "text": "Pembicara hanya mencatat pokok-pokok penting sebagai pegangan."
+        }
+      ],
+      "categories": [
+        {
+          "id": "impromptu",
+          "label": "Impromptu"
+        },
+        {
+          "id": "memoriter",
+          "label": "Memoriter"
+        },
+        {
+          "id": "naskah",
+          "label": "Naskah"
+        },
+        {
+          "id": "ekstemporan",
+          "label": "Ekstemporan"
+        }
+      ],
+      "answer": {
+        "s1": "impromptu",
+        "s2": "memoriter",
+        "s3": "naskah",
+        "s4": "ekstemporan"
+      },
+      "explanation": "Impromptu tanpa persiapan; memoriter dengan menghafal; naskah dengan membacakan teks; ekstemporan dengan catatan garis besar."
+    },
+    {
+      "id": "amq6-bi-0068",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Struktur teks pidato terdiri atas ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pembukaan, isi, dan penutup"
+        },
+        {
+          "id": "b",
+          "text": "orientasi, komplikasi, dan resolusi"
+        },
+        {
+          "id": "c",
+          "text": "judul, gambar, dan keterangan"
+        },
+        {
+          "id": "d",
+          "text": "pertanyaan, jawaban, dan kesimpulan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Teks pidato terdiri atas tiga bagian: pembukaan, isi, dan penutup."
+    },
+    {
+      "id": "amq6-bi-0069",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang biasanya terdapat pada bagian penutup pidato? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kesimpulan isi pidato"
+        },
+        {
+          "id": "b",
+          "text": "harapan pembicara"
+        },
+        {
+          "id": "c",
+          "text": "permintaan maaf dan salam penutup"
+        },
+        {
+          "id": "d",
+          "text": "ucapan penghormatan kepada para hadirin"
+        },
+        {
+          "id": "e",
+          "text": "ucapan syukur di awal pidato"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Penutup berisi kesimpulan, harapan, permintaan maaf, dan salam penutup. Ucapan penghormatan dan ucapan syukur ada di bagian pembukaan."
+    },
+    {
+      "id": "amq6-bi-0070",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pidato yang disampaikan presiden di depan DPR/MPR termasuk pidato ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kenegaraan"
+        },
+        {
+          "id": "b",
+          "text": "pengukuhan"
+        },
+        {
+          "id": "c",
+          "text": "radio"
+        },
+        {
+          "id": "d",
+          "text": "televisi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pidato kenegaraan disampaikan oleh kepala negara, misalnya pidato presiden di depan DPR/MPR."
+    },
+    {
+      "id": "amq6-bi-0071",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pidato yang bertujuan mengajak atau memengaruhi pendengar agar mau melakukan sesuatu disebut pidato ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "persuasif"
+        },
+        {
+          "id": "b",
+          "text": "informatif"
+        },
+        {
+          "id": "c",
+          "text": "rekreatif"
+        },
+        {
+          "id": "d",
+          "text": "argumentatif"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Persuasif = memengaruhi orang lain agar mengikuti kemauan pembicara. Informatif memberi informasi, rekreatif menghibur, argumentatif meyakinkan dengan alasan."
+    },
+    {
+      "id": "amq6-bi-0072",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Yang terhormat Bapak Kepala Sekolah, Bapak dan Ibu guru yang saya hormati, serta teman-teman yang saya sayangi.\" Kalimat tersebut merupakan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ucapan penghormatan pada bagian pembukaan"
+        },
+        {
+          "id": "b",
+          "text": "kesimpulan pada bagian penutup"
+        },
+        {
+          "id": "c",
+          "text": "isi pidato"
+        },
+        {
+          "id": "d",
+          "text": "harapan pembicara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ucapan penghormatan menyebut hadirin dari jabatan tertinggi sampai yang di bawahnya, dan terletak di bagian pembukaan."
+    },
+    {
+      "id": "amq6-bi-0073",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dimas akan berpidato pada upacara resmi dan tidak ingin melakukan kesalahan sedikit pun. Metode yang paling sesuai untuknya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "naskah"
+        },
+        {
+          "id": "b",
+          "text": "impromptu"
+        },
+        {
+          "id": "c",
+          "text": "ekstemporan"
+        },
+        {
+          "id": "d",
+          "text": "tanpa persiapan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Metode naskah (membacakan teks) biasa dipakai di acara formal untuk meminimalkan kesalahan."
+    }
+  ]
+}

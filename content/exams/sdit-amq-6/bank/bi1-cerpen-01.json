@@ -1,0 +1,372 @@
+{
+  "batch": "bi1-cerpen-01",
+  "note": "Bahasa Indonesia semester 1: unsur intrinsik cerpen (Modul Bab 1)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-009",
+      "subject": "bahasa_indonesia_smt1",
+      "title": "Layang-Layang di Pohon Mangga",
+      "textType": "cerpen",
+      "body": "Sore itu langit di atas lapangan desa berwarna jingga. Aku dan Bimo sedang menerbangkan layang-layang yang kami buat sendiri. Tiba-tiba benang layang-layang Bimo putus. Layang-layang itu melayang jauh, lalu tersangkut di pohon mangga milik Pak Darto.\n\n\"Biar kupanjat saja,\" kata Bimo.\n\n\"Jangan, itu pohon orang. Kita minta izin dulu,\" jawabku.\n\nBimo cemberut, tetapi akhirnya ia mau ikut ke rumah Pak Darto. Ternyata Pak Darto ramah sekali. Ia mengambilkan layang-layang itu dengan galah panjang, lalu memberi kami masing-masing sebuah mangga.\n\nDalam perjalanan pulang, Bimo tersenyum malu. \"Untung kita minta izin dulu, ya,\" katanya.",
+      "source": "Disusun untuk latihan, mengikuti materi Modul Bahasa Indonesia Kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-bi-0010",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Sudut pandang yang digunakan dalam cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "orang pertama, ditandai kata \"aku\""
+        },
+        {
+          "id": "b",
+          "text": "orang kedua, ditandai kata \"kamu\""
+        },
+        {
+          "id": "c",
+          "text": "orang ketiga, ditandai kata \"dia\""
+        },
+        {
+          "id": "d",
+          "text": "orang ketiga serba tahu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pencerita memakai kata \"aku\" dan ikut terlibat dalam cerita, jadi sudut pandangnya orang pertama."
+    },
+    {
+      "id": "amq6-bi-0011",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Latar waktu dalam cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sore hari"
+        },
+        {
+          "id": "b",
+          "text": "pagi hari"
+        },
+        {
+          "id": "c",
+          "text": "tengah malam"
+        },
+        {
+          "id": "d",
+          "text": "siang hari saat hujan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat pertama menyebut \"Sore itu langit … berwarna jingga\"."
+    },
+    {
+      "id": "amq6-bi-0012",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Konflik dalam cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Layang-layang Bimo tersangkut di pohon orang dan Bimo ingin memanjatnya tanpa izin."
+        },
+        {
+          "id": "b",
+          "text": "Pak Darto marah karena mangganya dicuri."
+        },
+        {
+          "id": "c",
+          "text": "Aku dan Bimo berebut layang-layang."
+        },
+        {
+          "id": "d",
+          "text": "Bimo tidak bisa membuat layang-layang sendiri."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Masalah muncul saat layang-layang tersangkut di pohon milik Pak Darto dan Bimo ingin langsung memanjatnya."
+    },
+    {
+      "id": "amq6-bi-0013",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Amanat yang dapat diambil dari cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mintalah izin sebelum mengambil sesuatu di tempat milik orang lain."
+        },
+        {
+          "id": "b",
+          "text": "Jangan bermain layang-layang di lapangan."
+        },
+        {
+          "id": "c",
+          "text": "Pohon mangga harus ditebang agar tidak berbahaya."
+        },
+        {
+          "id": "d",
+          "text": "Layang-layang sebaiknya dibeli, bukan dibuat sendiri."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Amanat adalah pesan moral pengarang. Cerita berakhir baik karena tokoh-tokohnya meminta izin lebih dulu."
+    },
+    {
+      "id": "amq6-bi-0014",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Watak Pak Darto dalam cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ramah dan murah hati"
+        },
+        {
+          "id": "b",
+          "text": "pemarah dan pelit"
+        },
+        {
+          "id": "c",
+          "text": "penakut dan pemalu"
+        },
+        {
+          "id": "d",
+          "text": "sombong dan malas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pak Darto mengambilkan layang-layang dan memberi mangga, jadi wataknya ramah dan murah hati."
+    },
+    {
+      "id": "amq6-bi-0015",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-009",
+      "stem": "Alur yang digunakan dalam cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "alur maju"
+        },
+        {
+          "id": "b",
+          "text": "alur mundur"
+        },
+        {
+          "id": "c",
+          "text": "alur campuran"
+        },
+        {
+          "id": "d",
+          "text": "alur kilas balik"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Peristiwa diceritakan berurutan dari awal (bermain layang-layang) sampai akhir (pulang), jadi alurnya maju."
+    },
+    {
+      "id": "amq6-bi-0016",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk unsur intrinsik cerpen? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tema"
+        },
+        {
+          "id": "b",
+          "text": "latar"
+        },
+        {
+          "id": "c",
+          "text": "sudut pandang"
+        },
+        {
+          "id": "d",
+          "text": "nama penerbit"
+        },
+        {
+          "id": "e",
+          "text": "jumlah halaman"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Unsur intrinsik adalah unsur pembangun cerita dari dalam: tema, tokoh, latar, alur, sudut pandang, dan amanat. Penerbit dan jumlah halaman bukan unsur cerita."
+    },
+    {
+      "id": "amq6-bi-0017",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap pengertian dengan unsur cerpen yang tepat.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "pokok pikiran utama yang menjadi dasar cerita"
+        },
+        {
+          "id": "s2",
+          "text": "tempat, waktu, dan suasana terjadinya cerita"
+        },
+        {
+          "id": "s3",
+          "text": "rangkaian peristiwa dari awal sampai akhir cerita"
+        },
+        {
+          "id": "s4",
+          "text": "pesan moral yang ingin disampaikan pengarang"
+        }
+      ],
+      "categories": [
+        {
+          "id": "tema",
+          "label": "Tema"
+        },
+        {
+          "id": "latar",
+          "label": "Latar"
+        },
+        {
+          "id": "alur",
+          "label": "Alur"
+        },
+        {
+          "id": "amanat",
+          "label": "Amanat"
+        }
+      ],
+      "answer": {
+        "s1": "tema",
+        "s2": "latar",
+        "s3": "alur",
+        "s4": "amanat"
+      },
+      "explanation": "Tema = pokok pikiran; latar = tempat, waktu, suasana; alur = rangkaian peristiwa; amanat = pesan moral."
+    },
+    {
+      "id": "amq6-bi-0018",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sudut pandang orang ketiga ditandai dengan penggunaan kata ganti ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dia atau mereka"
+        },
+        {
+          "id": "b",
+          "text": "aku atau saya"
+        },
+        {
+          "id": "c",
+          "text": "kamu atau kau"
+        },
+        {
+          "id": "d",
+          "text": "kami atau kita"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Orang ketiga: dia, mereka, atau nama tokoh. Orang pertama: aku, saya, kami. Orang kedua: kau, kamu."
+    },
+    {
+      "id": "amq6-bi-0019",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tokoh yang menjadi lawan atau musuh tokoh utama disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "antagonis"
+        },
+        {
+          "id": "b",
+          "text": "protagonis"
+        },
+        {
+          "id": "c",
+          "text": "tokoh tambahan"
+        },
+        {
+          "id": "d",
+          "text": "narator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Protagonis adalah tokoh utama yang baik; antagonis adalah lawan atau musuh protagonis."
+    },
+    {
+      "id": "amq6-bi-0020",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sebuah cerita dimulai dengan tokoh yang sudah dewasa, lalu ia mengenang masa kecilnya di desa. Alur cerita seperti ini disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "alur mundur (kilas balik)"
+        },
+        {
+          "id": "b",
+          "text": "alur maju"
+        },
+        {
+          "id": "c",
+          "text": "alur lurus"
+        },
+        {
+          "id": "d",
+          "text": "alur penutup"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Alur mundur atau kilas balik (flashback) bergerak dari masa kini kembali ke masa lalu."
+    }
+  ]
+}

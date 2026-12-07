@@ -1,0 +1,305 @@
+{
+  "batch": "pai1-isian-01",
+  "note": "PAI semester 1: isian (nama Allah, surah, istilah, bilangan)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-pai-0078",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Nama Allah yang berarti Maha Kekal adalah ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Al-Baqi"
+        ],
+        "translit": true,
+        "reject": [
+          "Al-Bari"
+        ]
+      },
+      "explanation": "Al-Baqi (اَلْبَاقِي) artinya Maha Kekal."
+    },
+    {
+      "id": "amq6-pai-0079",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Nama Allah yang berarti tempat bergantung semua makhluk adalah ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Ash-Shamad",
+          "As-Samad"
+        ],
+        "translit": true
+      },
+      "explanation": "Ash-Shamad (اَلصَّمَدُ) artinya tempat bergantung segala sesuatu."
+    },
+    {
+      "id": "amq6-pai-0080",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Nama Allah yang berarti Yang Maha Mendahulukan adalah ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Al-Muqaddim"
+        ],
+        "translit": true,
+        "reject": [
+          "Al-Muqtadir",
+          "Al-Mu'akhkhir"
+        ]
+      },
+      "explanation": "Al-Muqaddim artinya Yang Maha Mendahulukan; lawannya Al-Mu'akhkhir, Yang Maha Mengakhirkan."
+    },
+    {
+      "id": "amq6-pai-0081",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tuliskan cara membaca nama Allah berikut dengan huruf Latin.\n\nاَلْقَادِرُ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Al-Qadir"
+        ],
+        "translit": true,
+        "reject": [
+          "Al-Qahhar",
+          "Al-Muqtadir"
+        ]
+      },
+      "explanation": "اَلْقَادِرُ dibaca Al-Qadir, artinya Maha Kuasa."
+    },
+    {
+      "id": "amq6-pai-0082",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Ayat berikut terdapat dalam surah ....\n\nاَللّٰهُ الصَّمَدُ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Al-Ikhlas"
+        ],
+        "translit": true,
+        "reject": [
+          "Al-Falaq",
+          "An-Nas"
+        ]
+      },
+      "explanation": "Allahus-shamad adalah QS. Al-Ikhlas ayat 2."
+    },
+    {
+      "id": "amq6-pai-0083",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Jumlah Asmaul Husna adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "99"
+      },
+      "explanation": "Asmaul Husna berjumlah 99 nama."
+    },
+    {
+      "id": "amq6-pai-0084",
+      "subject": "pai_smt1",
+      "domain": "asmaul_husna",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "kali",
+      "stem": "Dalam wirid setelah salat, bacaan Subhanallah dibaca sebanyak ... kali.",
+      "answer": {
+        "mode": "number",
+        "value": "33"
+      },
+      "explanation": "Tasbih, tahmid, dan takbir masing-masing dibaca 33 kali."
+    },
+    {
+      "id": "amq6-pai-0085",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Ibadah haji termasuk rukun Islam yang ke- ....",
+      "answer": {
+        "mode": "number",
+        "value": "5"
+      },
+      "explanation": "Haji adalah rukun Islam kelima."
+    },
+    {
+      "id": "amq6-pai-0086",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Wukuf di Arafah dilaksanakan pada tanggal ... Zulhijjah.",
+      "answer": {
+        "mode": "number",
+        "value": "9"
+      },
+      "explanation": "Wukuf dilaksanakan pada 9 Zulhijjah (hari Arafah)."
+    },
+    {
+      "id": "amq6-pai-0087",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "kali",
+      "stem": "Sa'i dilakukan antara bukit Shafa dan Marwah sebanyak ... kali.",
+      "answer": {
+        "mode": "number",
+        "value": "7"
+      },
+      "explanation": "Sa'i dilakukan tujuh kali."
+    },
+    {
+      "id": "amq6-pai-0088",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Sa'i dimulai dari bukit ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Shafa",
+          "Safa"
+        ],
+        "translit": true,
+        "reject": [
+          "Marwah"
+        ]
+      },
+      "explanation": "Sa'i dimulai dari bukit Shafa dan berakhir di bukit Marwah."
+    },
+    {
+      "id": "amq6-pai-0089",
+      "subject": "pai_smt1",
+      "domain": "haji_umrah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Mencukur atau memotong rambut sebagai tanda selesainya ihram disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "tahallul"
+        ],
+        "translit": true
+      },
+      "explanation": "Tahallul adalah mencukur atau memotong rambut."
+    },
+    {
+      "id": "amq6-pai-0090",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Makan dan minum dengan tangan kiri adalah kebiasaan ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "setan",
+          "syaitan",
+          "syetan",
+          "saitan",
+          "setan-setan"
+        ]
+      },
+      "explanation": "Makan dengan tangan kiri adalah kebiasaan setan (HR. Muslim)."
+    },
+    {
+      "id": "amq6-pai-0091",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Sebutkan tiga bagian isi perut menurut hadis Rasulullah saw.",
+      "answer": {
+        "mode": "set",
+        "items": [
+          [
+            "makanan",
+            "makan"
+          ],
+          [
+            "minuman",
+            "minum",
+            "air"
+          ],
+          [
+            "napas",
+            "nafas",
+            "udara",
+            "bernapas"
+          ]
+        ]
+      },
+      "explanation": "Sepertiga untuk makanan, sepertiga untuk minuman, dan sepertiga untuk napas (HR. Tirmidzi)."
+    },
+    {
+      "id": "amq6-pai-0092",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Doa saat lupa membaca basmalah di awal makan adalah \"Bismillahi awwalahu wa ....\".",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "akhirahu",
+          "akhiruhu"
+        ],
+        "translit": true
+      },
+      "explanation": "Bacaannya: Bismillahi awwalahu wa akhirahu."
+    },
+    {
+      "id": "amq6-pai-0093",
+      "subject": "pai_smt1",
+      "domain": "adab_makan_minum",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Semua minuman yang memabukkan disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "khamar",
+          "khamr",
+          "khamer"
+        ],
+        "translit": true
+      },
+      "explanation": "Minuman yang memabukkan disebut khamar, hukumnya haram."
+    }
+  ]
+}

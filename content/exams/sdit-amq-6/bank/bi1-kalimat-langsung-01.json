@@ -1,0 +1,291 @@
+{
+  "batch": "bi1-kalimat-langsung-01",
+  "note": "Bahasa Indonesia semester 1: kalimat langsung dan tidak langsung (Modul Bab 3)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0047",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Ciri kalimat langsung adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ucapan pembicara diapit tanda petik dua (\"…\")"
+        },
+        {
+          "id": "b",
+          "text": "menggunakan kata hubung \"bahwa\""
+        },
+        {
+          "id": "c",
+          "text": "tidak menggunakan tanda petik"
+        },
+        {
+          "id": "d",
+          "text": "kata ganti orang selalu diubah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat langsung menirukan ucapan pembicara dan menggunakan tanda petik dua. Kata hubung \"bahwa\" adalah ciri kalimat tidak langsung."
+    },
+    {
+      "id": "amq6-bi-0048",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Kalimat berikut yang merupakan kalimat langsung adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "\"Ayo kita belajar bersama,\" ajak Sinta."
+        },
+        {
+          "id": "b",
+          "text": "Sinta mengajak kami belajar bersama."
+        },
+        {
+          "id": "c",
+          "text": "Sinta berkata bahwa ia ingin belajar bersama."
+        },
+        {
+          "id": "d",
+          "text": "Sinta meminta kami agar belajar bersama."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Hanya kalimat pertama yang menirukan ucapan Sinta dengan tanda petik."
+    },
+    {
+      "id": "amq6-bi-0049",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rina berkata, \"Aku sudah menyelesaikan tugas itu.\" Kalimat tidak langsung yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rina berkata bahwa ia sudah menyelesaikan tugas itu."
+        },
+        {
+          "id": "b",
+          "text": "Rina berkata bahwa aku sudah menyelesaikan tugas itu."
+        },
+        {
+          "id": "c",
+          "text": "Rina berkata, \"Ia sudah menyelesaikan tugas itu.\""
+        },
+        {
+          "id": "d",
+          "text": "Rina berkata agar aku menyelesaikan tugas itu."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dalam kalimat tidak langsung, tanda petik dihilangkan, digunakan kata \"bahwa\", dan kata ganti \"aku\" diubah menjadi \"ia\"."
+    },
+    {
+      "id": "amq6-bi-0050",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Apakah kamu sudah makan?\" tanya Ibu kepada Andi. Kalimat tidak langsung yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ibu bertanya kepada Andi apakah ia sudah makan."
+        },
+        {
+          "id": "b",
+          "text": "Ibu bertanya kepada Andi bahwa kamu sudah makan."
+        },
+        {
+          "id": "c",
+          "text": "Ibu berkata kepada Andi agar sudah makan."
+        },
+        {
+          "id": "d",
+          "text": "Ibu bertanya, \"Andi sudah makan?\""
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat tanya diubah dengan kata \"apakah\", dan kata ganti \"kamu\" menjadi \"ia\"."
+    },
+    {
+      "id": "amq6-bi-0051",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Bu Guru berkata kepada para siswa, \"Kumpulkan tugas kalian besok pagi!\" Kalimat tidak langsung yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bu Guru menyuruh para siswa agar mengumpulkan tugas mereka besok pagi."
+        },
+        {
+          "id": "b",
+          "text": "Bu Guru berkata bahwa kumpulkan tugas kalian besok pagi."
+        },
+        {
+          "id": "c",
+          "text": "Bu Guru bertanya apakah tugas kalian sudah dikumpulkan."
+        },
+        {
+          "id": "d",
+          "text": "Bu Guru menyuruh para siswa, \"Kumpulkan tugas mereka!\""
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat perintah diubah dengan kata \"agar\" atau \"untuk\", dan \"kalian\" menjadi \"mereka\"."
+    },
+    {
+      "id": "amq6-bi-0052",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Ayah mengatakan bahwa ia akan pulang terlambat malam ini. Jika diubah menjadi kalimat langsung, kalimat yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ayah berkata, \"Aku akan pulang terlambat malam ini.\""
+        },
+        {
+          "id": "b",
+          "text": "Ayah berkata, \"Ia akan pulang terlambat malam ini.\""
+        },
+        {
+          "id": "c",
+          "text": "Ayah berkata bahwa, \"Aku akan pulang terlambat.\""
+        },
+        {
+          "id": "d",
+          "text": "\"Ayah akan pulang terlambat,\" kata ia malam ini."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dalam kalimat langsung, ucapan Ayah diapit tanda petik dan kata ganti \"ia\" kembali menjadi \"aku\"."
+    },
+    {
+      "id": "amq6-bi-0053",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan ciri kalimat tidak langsung? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak menggunakan tanda petik"
+        },
+        {
+          "id": "b",
+          "text": "menggunakan kata hubung seperti \"bahwa\", \"agar\", atau \"untuk\""
+        },
+        {
+          "id": "c",
+          "text": "kata ganti orang disesuaikan, misalnya \"aku\" menjadi \"ia\""
+        },
+        {
+          "id": "d",
+          "text": "ucapan pembicara diapit tanda petik dua"
+        },
+        {
+          "id": "e",
+          "text": "huruf pertama petikan ditulis dengan huruf kapital"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tanda petik dan huruf kapital di awal petikan adalah ciri kalimat langsung."
+    },
+    {
+      "id": "amq6-bi-0054",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap kalimat berikut merupakan kalimat langsung atau tidak langsung.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Kakak berkata bahwa ia akan pergi ke perpustakaan."
+        },
+        {
+          "id": "s2",
+          "text": "\"Jangan lupa membawa payung,\" pesan Ibu."
+        },
+        {
+          "id": "s3",
+          "text": "Pak Lurah meminta warga agar menjaga kebersihan."
+        },
+        {
+          "id": "s4",
+          "text": "Dodi bertanya, \"Kapan kita berangkat?\""
+        }
+      ],
+      "categories": [
+        {
+          "id": "langsung",
+          "label": "Kalimat langsung"
+        },
+        {
+          "id": "tidak",
+          "label": "Kalimat tidak langsung"
+        }
+      ],
+      "answer": {
+        "s1": "tidak",
+        "s2": "langsung",
+        "s3": "tidak",
+        "s4": "langsung"
+      },
+      "explanation": "Kalimat dengan tanda petik adalah kalimat langsung; kalimat dengan \"bahwa\" atau \"agar\" tanpa tanda petik adalah kalimat tidak langsung."
+    },
+    {
+      "id": "amq6-bi-0055",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Dalam kalimat langsung, petikan ucapan dipisahkan dari kalimat pengiringnya dengan tanda ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "koma (,)"
+        },
+        {
+          "id": "b",
+          "text": "titik dua (:)"
+        },
+        {
+          "id": "c",
+          "text": "tanda hubung (-)"
+        },
+        {
+          "id": "d",
+          "text": "titik koma (;)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Contoh: Lani berkata, \"Kunang-kunang di hutan ini cantik sekali.\" Sebelum tanda petik dipakai tanda koma."
+    }
+  ]
+}

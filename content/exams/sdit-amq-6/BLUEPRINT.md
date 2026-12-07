@@ -6,7 +6,7 @@ folder; if the two disagree, `exam.json` wins and this document must be updated.
 How exams in general are defined is in `docs/EXAMS.md`.
 
 > Questions are written in the language of the subject (Basa Sunda in Sundanese,
-> PAI in Indonesian). Only this guidance is in English.
+> PAI and Bahasa Indonesia in Indonesian). Only this guidance is in English.
 
 ## 1. Subjects are split by semester
 
@@ -18,6 +18,8 @@ practising for; the ranking board covers the whole year.
 |---|---|---|
 | `basa_sunda_smt1` | Basa Sunda · Semester 1 | `riwayat_hirup` Pelajaran 1 (25), `aksara_sunda` Pelajaran 2 (25) |
 | `pai_smt1` | PAI · Semester 1 | `haji_umrah` (20), `asmaul_husna` (18), `adab_makan_minum` (12) |
+| `bahasa_arab_smt1` | Bahasa Arab · Semester 1 | `bilangan` Pelajaran 1 (20), `bulan_masehi` Pelajaran 2 (15), `jam` Pelajaran 3 (15) |
+| `bahasa_indonesia_smt1` | Bahasa Indonesia · Semester 1 | `surat` (6), `cerpen` (7), `wawancara` (6), `fakta_opini` (6), `sinonim_antonim` (7, with ungkapan and peribahasa), `kalimat_langsung` (6), `majas` (6), `pidato` (6) |
 
 A real SAS paper is about **25 items in 60 minutes** per subject (144 s per
 item); the bank aims at **50 items per subject per semester**, two full papers
@@ -33,12 +35,26 @@ in your own wording; never copy an exercise.
 |---|---|---|
 | Basa Sunda | *Sasaka Basa pikeun SD/MI Kelas VI Fase C* (Tim Bima Persada) | Pelajaran 1 *Neangan élmu tina riwayat hirup*, Pelajaran 2 *Nulis aksara Sunda* |
 | PAI | *Pendidikan Agama Islam Kelas 6 SD* (Dr. Abas Mansur Tamam; JSIT Indonesia / NF Peduli) | Manasik haji & umrah; Asmaul Husna (Ash-Shamad, Al-Qadir, Al-Muqtadir, Al-Muqaddim, Al-Mu'akhkhir, Al-Baqi); adab makan & minum |
+| Bahasa Indonesia | *Modul Bahasa Indonesia Kelas 6* (the school's own module) | Bab 1 Indonesia Negeriku (cerpen, surat resmi & surel), Bab 2 Menjelajah Cakrawala (wawancara), Bab 3 Jelajah Nusantara (kalimat langsung & tak langsung, fakta & opini, majas), Bab 4 Jaga Bumi (sinonim & antonim), Bab 5 Generasi Emas (ungkapan, peribahasa, pidato) |
+
+| Bahasa Arab | *Belajar Bahasa Arab Terpadu 6* | Pelajaran 1 bilangan 11–100.000 (21–99 read satuan + puluhan; 100–999 ratusan + satuan + puluhan; angka arab ٠–٩), Pelajaran 2 nama bulan Masehi (يناير … ديسمبر, قبل/بعد, ordinal dates), Pelajaran 3 jam (تَمَامًا, وَالرُّبُعُ, وَالنِّصْفُ, إِلَّا الرُّبُعَ) |
+
+Where the module's own answer key is doubtful, leave the point out rather than
+copy it. For example, its key calls "bagai kapas dibanting angin" personifikasi,
+though "bagai" makes it a perumpamaan.
 
 ## 3. Writing rules
 
-- **Ids:** `amq6-sun-0001…` for Basa Sunda, `amq6-pai-0001…` for PAI; stimuli
-  `amq6-stim-001…`. Ids are unique across every exam in the app.
-- **Batch files:** `sunda1-<strand>-NN.json`, `pai1-<strand>-NN.json`.
+- **Ids:** `amq6-sun-0001…` for Basa Sunda, `amq6-pai-0001…` for PAI,
+  `amq6-bi-0001…` for Bahasa Indonesia, `amq6-arb-0001…` for Bahasa Arab;
+  stimuli `amq6-stim-001…`. Ids are unique across every exam in the app.
+- **Batch files:** `sunda1-<strand>-NN.json`, `pai1-<strand>-NN.json`,
+  `bi1-<strand>-NN.json`, `arab1-<strand>-NN.json`.
+- **Bahasa Arab** items are asked in Indonesian, with the Arabic (fully
+  vowelled for numbers and times) in a paragraph of its own. Month names are
+  written without harakat, as the loanwords vary.
+- **Bahasa Indonesia** letters, stories and travel notes used as stimuli are
+  written new, with invented schools and people.
 - **Basa Sunda** items are written in Sundanese, with é/eu spelled as in the
   book. Riwayat hirup questions hang off a passage (stimulus).
 - **Aksara Sunda** goes in as plain Unicode text (U+1B80–1BBF). The app bundles
@@ -51,11 +67,39 @@ in your own wording; never copy an exercise.
   letters. Arabic in the middle of a Latin sentence stays inline.
 - Story-based items (a short situation, as in the book's *Latihan Cerita dan
   Situasi*) use invented names and new wording, never the book's story.
-- Mix about 70% `pg`, 20% `pgk_multi`, 10% `pgk_kategori`; difficulty about
-  30% mudah, 50% sedang, 20% sulit.
+- Mix about 60% `pg`, 15% `pgk_multi`, 10% `pgk_kategori`, 15% `isian`;
+  difficulty about 30% mudah, 50% sedang, 20% sulit.
 - Options are shuffled: no "semua benar" or "A dan C".
 
-## 4. Adding a batch
+## 4. Short typed answers (isian)
+
+The school's own tests are full of isian. This exam uses the `isian` type
+(format in `docs/EXAMS.md`), one batch per subject: `<subject>1-isian-NN.json`.
+**Nothing is ever typed in Arabic or aksara:** the script is shown, and the child
+types digits, a clock time (`clock12`) or a Latin word. List every spelling you
+accept, and put near misses that must stay wrong in `reject`. Use it only where
+the answers form a closed set:
+
+- **Bahasa Indonesia:**
+  - nama majas;
+  - one-word meanings of ungkapan (buah tangan → oleh-oleh, meja hijau → pengadilan);
+  - closed antonim pairs (ramai → sepi, panas → dingin);
+  - names of story elements (tokoh, latar);
+  - names of the parts of a surat or pidato;
+  - metode pidato (a `set` answer with `need`, from the book's closed list of four).
+- **PAI:** names of Allah and surah names, with `translit: true`
+  (Al-Ikhlas = Al-iklas); counts such as 33 kali or 9 Zulhijjah.
+- **Basa Sunda:** reading aksara → Latin.
+- **Bahasa Arab:** Arabic number, month or time → digits.
+
+These stay `pg`/`pgk`:
+- open sinonim (the teacher accepts many words);
+- phrase meanings;
+- open lists such as "macam-macam pidato" by medium or occasion;
+- rewriting kalimat langsung ↔ tak langsung;
+- anything that must be typed in Arabic script or aksara.
+
+## 5. Adding a batch
 
 ```bash
 npm run bank:validate

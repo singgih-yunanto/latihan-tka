@@ -1,0 +1,245 @@
+{
+  "batch": "bi1-fakta-opini-01",
+  "note": "Bahasa Indonesia semester 1: fakta dan opini (Modul Bab 3)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-010",
+      "subject": "bahasa_indonesia_smt1",
+      "title": "Liburan ke Kebun Raya Bogor",
+      "textType": "catatan perjalanan",
+      "body": "(1) Hari Minggu lalu, aku dan keluargaku berkunjung ke Kebun Raya Bogor. (2) Kebun raya ini didirikan pada tahun 1817. (3) Udaranya sangat sejuk dan menyenangkan. (4) Kami berjalan menyusuri jalan setapak yang dinaungi pohon-pohon besar, lalu melihat kolam yang ditumbuhi teratai raksasa. (5) Menurutku, teratai itu tanaman paling indah di seluruh kebun raya. (6) Siangnya kami makan bekal di bawah pohon yang rindang. (7) Ayah berkata, \"Kebun Raya Bogor adalah tempat terbaik untuk berlibur bersama keluarga.\"",
+      "source": "Disusun untuk latihan, mengikuti materi Modul Bahasa Indonesia Kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-bi-0030",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-010",
+      "stem": "Tentukan apakah setiap kalimat dari teks tersebut merupakan fakta atau opini.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Kebun raya ini didirikan pada tahun 1817."
+        },
+        {
+          "id": "s2",
+          "text": "Udaranya sangat sejuk dan menyenangkan."
+        },
+        {
+          "id": "s3",
+          "text": "Menurutku, teratai itu tanaman paling indah di seluruh kebun raya."
+        },
+        {
+          "id": "s4",
+          "text": "Siangnya kami makan bekal di bawah pohon yang rindang."
+        }
+      ],
+      "categories": [
+        {
+          "id": "fakta",
+          "label": "Fakta"
+        },
+        {
+          "id": "opini",
+          "label": "Opini"
+        }
+      ],
+      "answer": {
+        "s1": "fakta",
+        "s2": "opini",
+        "s3": "opini",
+        "s4": "fakta"
+      },
+      "explanation": "Fakta dapat dibuktikan kebenarannya (tahun berdiri, kegiatan yang benar-benar terjadi). Opini adalah pendapat atau perasaan pribadi (sangat sejuk, paling indah)."
+    },
+    {
+      "id": "amq6-bi-0031",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-010",
+      "stem": "Ucapan Ayah pada kalimat (7) termasuk opini karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berisi penilaian pribadi yang bisa berbeda bagi setiap orang"
+        },
+        {
+          "id": "b",
+          "text": "menyebutkan nama tempat yang nyata"
+        },
+        {
+          "id": "c",
+          "text": "ditulis di dalam tanda petik"
+        },
+        {
+          "id": "d",
+          "text": "diucapkan oleh orang dewasa"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Tempat terbaik\" adalah penilaian pribadi; orang lain bisa berpendapat berbeda."
+    },
+    {
+      "id": "amq6-bi-0032",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perbedaan fakta dan opini yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fakta sudah terbukti kebenarannya, sedangkan opini adalah pendapat pribadi yang kebenarannya belum terbukti."
+        },
+        {
+          "id": "b",
+          "text": "Fakta selalu berupa angka, sedangkan opini selalu berupa kalimat tanya."
+        },
+        {
+          "id": "c",
+          "text": "Fakta hanya ada di koran, sedangkan opini hanya ada di cerpen."
+        },
+        {
+          "id": "d",
+          "text": "Fakta adalah pendapat banyak orang, sedangkan opini adalah pendapat satu orang."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Fakta sudah terbukti dan terverifikasi; opini adalah pendapat pribadi yang kebenarannya belum terbukti."
+    },
+    {
+      "id": "amq6-bi-0033",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Kalimat berikut yang merupakan opini adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Nasi goreng adalah makanan paling enak di dunia."
+        },
+        {
+          "id": "b",
+          "text": "Indonesia merdeka pada tanggal 17 Agustus 1945."
+        },
+        {
+          "id": "c",
+          "text": "Satu minggu terdiri atas tujuh hari."
+        },
+        {
+          "id": "d",
+          "text": "Air membeku menjadi es jika didinginkan."
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Paling enak\" adalah selera pribadi, jadi kalimat itu opini. Tiga kalimat lain dapat dibuktikan."
+    },
+    {
+      "id": "amq6-bi-0034",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan kalimat opini? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Film itu sangat seru untuk ditonton."
+        },
+        {
+          "id": "b",
+          "text": "Sebaiknya kita berangkat lebih pagi besok."
+        },
+        {
+          "id": "c",
+          "text": "Pelajaran menggambar adalah pelajaran yang paling menyenangkan."
+        },
+        {
+          "id": "d",
+          "text": "Matahari terbit dari arah timur."
+        },
+        {
+          "id": "e",
+          "text": "Bendera Indonesia berwarna merah dan putih."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Kalimat dengan penilaian atau saran (sangat seru, sebaiknya, paling menyenangkan) adalah opini. Arah matahari terbit dan warna bendera adalah fakta."
+    },
+    {
+      "id": "amq6-bi-0035",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kata atau frasa berikut yang biasanya menandai kalimat opini adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menurut saya"
+        },
+        {
+          "id": "b",
+          "text": "pada tahun"
+        },
+        {
+          "id": "c",
+          "text": "terletak di"
+        },
+        {
+          "id": "d",
+          "text": "sebanyak"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ungkapan seperti \"menurut saya\", \"sebaiknya\", \"sangat\", dan \"paling\" sering menandai pendapat pribadi."
+    },
+    {
+      "id": "amq6-bi-0036",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-010",
+      "stem": "Kalimat (3) dapat diubah menjadi fakta dengan cara ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyebutkan suhu udara yang terukur, misalnya \"Suhu udara pagi itu 22 derajat Celsius.\""
+        },
+        {
+          "id": "b",
+          "text": "menambahkan kata \"sangat sekali\""
+        },
+        {
+          "id": "c",
+          "text": "mengubahnya menjadi kalimat tanya"
+        },
+        {
+          "id": "d",
+          "text": "menambahkan nama ayah di awal kalimat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat \"sangat sejuk dan menyenangkan\" adalah perasaan pribadi. Hasil pengukuran suhu dapat dibuktikan, jadi menjadi fakta."
+    }
+  ]
+}

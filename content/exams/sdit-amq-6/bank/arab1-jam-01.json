@@ -1,0 +1,514 @@
+{
+  "batch": "arab1-jam-01",
+  "note": "Bahasa Arab semester 1, Pelajaran 3: jam (tamaman, war-rubu', wan-nisf, illa ar-rubu'), kegiatan harian",
+  "stimuli": [
+    {
+      "id": "amq6-stim-011",
+      "subject": "bahasa_arab_smt1",
+      "title": "Kegiatan Khalid",
+      "textType": "percakapan",
+      "body": "أَحْمَدُ: فِي أَيِّ سَاعَةٍ تَقُومُ مِنَ النَّوْمِ يَا خَالِدُ؟\n\nخَالِدٌ: أَقُومُ مِنَ النَّوْمِ فِي السَّاعَةِ الرَّابِعَةِ وَالنِّصْفِ صَبَاحًا.\n\nأَحْمَدُ: وَفِي أَيِّ سَاعَةٍ تَذْهَبُ إِلَى الْمَدْرَسَةِ؟\n\nخَالِدٌ: أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّادِسَةِ وَالرُّبُعِ.\n\nأَحْمَدُ: وَمَتَى تَرْجِعُ مِنَ الْمَدْرَسَةِ؟\n\nخَالِدٌ: أَرْجِعُ مِنَ الْمَدْرَسَةِ فِي السَّاعَةِ الثَّالِثَةِ إِلَّا الرُّبُعَ نَهَارًا.",
+      "source": "Percakapan latihan, disusun mengikuti materi Belajar Bahasa Arab Terpadu 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-arb-0038",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti kata berikut adalah ....\n\nسَاعَةٌ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jam"
+        },
+        {
+          "id": "b",
+          "text": "menit"
+        },
+        {
+          "id": "c",
+          "text": "hari"
+        },
+        {
+          "id": "d",
+          "text": "bulan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "سَاعَةٌ = jam. دَقِيقَةٌ = menit."
+    },
+    {
+      "id": "amq6-arb-0039",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ الرَّابِعَةُ تَمَامًا",
+      "choices": [
+        {
+          "id": "a",
+          "text": "04.00"
+        },
+        {
+          "id": "b",
+          "text": "04.30"
+        },
+        {
+          "id": "c",
+          "text": "03.45"
+        },
+        {
+          "id": "d",
+          "text": "05.00"
+        }
+      ],
+      "answer": "a",
+      "explanation": "الرَّابِعَةُ = keempat, تَمَامًا = tepat. Jadi pukul 04.00."
+    },
+    {
+      "id": "amq6-arb-0040",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10.30"
+        },
+        {
+          "id": "b",
+          "text": "10.15"
+        },
+        {
+          "id": "c",
+          "text": "09.30"
+        },
+        {
+          "id": "d",
+          "text": "10.45"
+        }
+      ],
+      "answer": "a",
+      "explanation": "وَالنِّصْفُ = lewat setengah (30 menit). Pukul 10.30."
+    },
+    {
+      "id": "amq6-arb-0041",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ الثَّالِثَةُ وَالرُّبُعُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "03.15"
+        },
+        {
+          "id": "b",
+          "text": "03.30"
+        },
+        {
+          "id": "c",
+          "text": "02.45"
+        },
+        {
+          "id": "d",
+          "text": "03.45"
+        }
+      ],
+      "answer": "a",
+      "explanation": "وَالرُّبُعُ = lewat seperempat (15 menit). Pukul 03.15."
+    },
+    {
+      "id": "amq6-arb-0042",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ السَّابِعَةُ إِلَّا الرُّبُعَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "06.45"
+        },
+        {
+          "id": "b",
+          "text": "07.15"
+        },
+        {
+          "id": "c",
+          "text": "07.45"
+        },
+        {
+          "id": "d",
+          "text": "06.15"
+        }
+      ],
+      "answer": "a",
+      "explanation": "إِلَّا الرُّبُعَ = kurang seperempat. Pukul tujuh kurang seperempat = 06.45."
+    },
+    {
+      "id": "amq6-arb-0043",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ الثَّانِيَةَ عَشْرَةَ وَالنِّصْفُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12.30"
+        },
+        {
+          "id": "b",
+          "text": "02.30"
+        },
+        {
+          "id": "c",
+          "text": "12.15"
+        },
+        {
+          "id": "d",
+          "text": "11.30"
+        }
+      ],
+      "answer": "a",
+      "explanation": "الثَّانِيَةَ عَشْرَةَ = kedua belas, وَالنِّصْفُ = lewat setengah. Pukul 12.30."
+    },
+    {
+      "id": "amq6-arb-0044",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jam berapakah yang dimaksud?\n\nاَلسَّاعَةُ الثَّامِنَةُ وَالرُّبُعُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "08.15"
+        },
+        {
+          "id": "b",
+          "text": "08.45"
+        },
+        {
+          "id": "c",
+          "text": "07.45"
+        },
+        {
+          "id": "d",
+          "text": "08.30"
+        }
+      ],
+      "answer": "a",
+      "explanation": "الثَّامِنَةُ = kedelapan, وَالرُّبُعُ = lewat seperempat. Pukul 08.15."
+    },
+    {
+      "id": "amq6-arb-0045",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dalam penyebutan jam, kata berikut menunjukkan pukul ....\n\nاَلْعَاشِرَةُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "answer": "a",
+      "explanation": "الْعَاشِرَةُ = kesepuluh, jadi pukul 10. الثَّامِنَةُ = 8, الثَّانِيَةَ عَشْرَةَ = 12, الثَّانِيَةُ = 2."
+    },
+    {
+      "id": "amq6-arb-0046",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bahasa Arab dari pukul 09.00 tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "اَلسَّاعَةُ التَّاسِعَةُ تَمَامًا"
+        },
+        {
+          "id": "b",
+          "text": "اَلسَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ"
+        },
+        {
+          "id": "c",
+          "text": "اَلسَّاعَةُ التَّاسِعَةُ وَالنِّصْفُ"
+        },
+        {
+          "id": "d",
+          "text": "اَلسَّاعَةُ التَّاسِعَةُ إِلَّا الرُّبُعَ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pukul 09.00 tepat = اَلسَّاعَةُ التَّاسِعَةُ تَمَامًا."
+    },
+    {
+      "id": "amq6-arb-0047",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan arti setiap kata keterangan waktu berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "تَمَامًا"
+        },
+        {
+          "id": "s2",
+          "text": "وَالرُّبُعُ"
+        },
+        {
+          "id": "s3",
+          "text": "وَالنِّصْفُ"
+        },
+        {
+          "id": "s4",
+          "text": "إِلَّا الرُّبُعَ"
+        }
+      ],
+      "categories": [
+        {
+          "id": "tepat",
+          "label": "Tepat (00 menit)"
+        },
+        {
+          "id": "lewat15",
+          "label": "Lewat 15 menit"
+        },
+        {
+          "id": "lewat30",
+          "label": "Lewat 30 menit"
+        },
+        {
+          "id": "kurang15",
+          "label": "Kurang 15 menit"
+        }
+      ],
+      "answer": {
+        "s1": "tepat",
+        "s2": "lewat15",
+        "s3": "lewat30",
+        "s4": "kurang15"
+      },
+      "explanation": "تَمَامًا = tepat, وَالرُّبُعُ = lewat seperempat, وَالنِّصْفُ = lewat setengah, إِلَّا الرُّبُعَ = kurang seperempat."
+    },
+    {
+      "id": "amq6-arb-0048",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti pertanyaan berikut adalah ....\n\nفِي أَيِّ سَاعَةٍ؟",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pukul berapa?"
+        },
+        {
+          "id": "b",
+          "text": "Hari apa?"
+        },
+        {
+          "id": "c",
+          "text": "Berapa jam?"
+        },
+        {
+          "id": "d",
+          "text": "Di mana?"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فِي أَيِّ سَاعَةٍ = pada jam berapa / pukul berapa."
+    },
+    {
+      "id": "amq6-arb-0049",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-011",
+      "stem": "Menurut percakapan tersebut, Khalid bangun tidur pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "04.30"
+        },
+        {
+          "id": "b",
+          "text": "04.15"
+        },
+        {
+          "id": "c",
+          "text": "05.30"
+        },
+        {
+          "id": "d",
+          "text": "06.15"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فِي السَّاعَةِ الرَّابِعَةِ وَالنِّصْفِ = pukul empat lewat setengah = 04.30."
+    },
+    {
+      "id": "amq6-arb-0050",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-011",
+      "stem": "Menurut percakapan tersebut, Khalid berangkat ke sekolah pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "06.15"
+        },
+        {
+          "id": "b",
+          "text": "06.45"
+        },
+        {
+          "id": "c",
+          "text": "06.30"
+        },
+        {
+          "id": "d",
+          "text": "07.15"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فِي السَّاعَةِ السَّادِسَةِ وَالرُّبُعِ = pukul enam lewat seperempat = 06.15."
+    },
+    {
+      "id": "amq6-arb-0051",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-011",
+      "stem": "Menurut percakapan tersebut, Khalid pulang dari sekolah pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14.45"
+        },
+        {
+          "id": "b",
+          "text": "15.15"
+        },
+        {
+          "id": "c",
+          "text": "15.45"
+        },
+        {
+          "id": "d",
+          "text": "14.15"
+        }
+      ],
+      "answer": "a",
+      "explanation": "اَلثَّالِثَةُ إِلَّا الرُّبُعَ = pukul tiga kurang seperempat (02.45), dan نَهَارًا = siang hari, jadi 14.45."
+    },
+    {
+      "id": "amq6-arb-0052",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Ahmad berangkat ke sekolah pada\n\nاَلسَّاعَةُ السَّادِسَةُ وَالنِّصْفُ\n\nPerjalanannya 30 menit. Ahmad tiba di sekolah pada ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "اَلسَّاعَةُ السَّابِعَةُ تَمَامًا"
+        },
+        {
+          "id": "b",
+          "text": "اَلسَّاعَةُ السَّابِعَةُ إِلَّا الرُّبُعَ"
+        },
+        {
+          "id": "c",
+          "text": "اَلسَّاعَةُ السَّادِسَةُ تَمَامًا"
+        },
+        {
+          "id": "d",
+          "text": "اَلسَّاعَةُ الثَّامِنَةُ وَالرُّبُعُ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "06.30 + 30 menit = 07.00 = اَلسَّاعَةُ السَّابِعَةُ تَمَامًا."
+    },
+    {
+      "id": "amq6-arb-0053",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah pasangan kata dan artinya yang benar? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "صَبَاحًا = pagi hari"
+        },
+        {
+          "id": "b",
+          "text": "لَيْلًا = malam hari"
+        },
+        {
+          "id": "c",
+          "text": "نَهَارًا = siang hari"
+        },
+        {
+          "id": "d",
+          "text": "مَسَاءً = tengah malam"
+        },
+        {
+          "id": "e",
+          "text": "دَقِيقَةٌ = jam"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "مَسَاءً = sore/petang, دَقِيقَةٌ = menit."
+    }
+  ]
+}

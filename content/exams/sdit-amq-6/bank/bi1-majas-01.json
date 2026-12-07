@@ -1,0 +1,291 @@
+{
+  "batch": "bi1-majas-01",
+  "note": "Bahasa Indonesia semester 1: majas (Modul Bab 3)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0056",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Majas adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "gaya bahasa yang digunakan agar kalimat lebih hidup dan menarik"
+        },
+        {
+          "id": "b",
+          "text": "tanda baca yang memisahkan dua kalimat"
+        },
+        {
+          "id": "c",
+          "text": "kalimat yang menirukan ucapan orang lain"
+        },
+        {
+          "id": "d",
+          "text": "kata yang memiliki arti berlawanan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Majas adalah bentuk gaya bahasa yang digunakan dalam kalimat agar semakin hidup dan menarik."
+    },
+    {
+      "id": "amq6-bi-0057",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "\"Daun-daun kelapa melambai tertiup angin.\" Majas dalam kalimat tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "personifikasi"
+        },
+        {
+          "id": "b",
+          "text": "hiperbola"
+        },
+        {
+          "id": "c",
+          "text": "metafora"
+        },
+        {
+          "id": "d",
+          "text": "alegori"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Daun digambarkan \"melambai\" seperti manusia. Memberi sifat makhluk hidup pada benda mati disebut personifikasi."
+    },
+    {
+      "id": "amq6-bi-0058",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Suaranya menggelegar sampai terdengar ke seluruh kota.\" Majas dalam kalimat tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hiperbola"
+        },
+        {
+          "id": "b",
+          "text": "personifikasi"
+        },
+        {
+          "id": "c",
+          "text": "asosiasi"
+        },
+        {
+          "id": "d",
+          "text": "metafora"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kalimat itu melebih-lebihkan kenyataan, jadi termasuk hiperbola."
+    },
+    {
+      "id": "amq6-bi-0059",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Wajah adik bersinar seperti bulan purnama.\" Majas dalam kalimat tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "asosiasi (perumpamaan)"
+        },
+        {
+          "id": "b",
+          "text": "hiperbola"
+        },
+        {
+          "id": "c",
+          "text": "personifikasi"
+        },
+        {
+          "id": "d",
+          "text": "alegori"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dua hal berbeda dibandingkan dengan kata \"seperti\". Itu ciri majas asosiasi atau perumpamaan."
+    },
+    {
+      "id": "amq6-bi-0060",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Sejak ayahnya sakit, kakak menjadi tulang punggung keluarga.\" Majas dalam kalimat tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "metafora"
+        },
+        {
+          "id": "b",
+          "text": "personifikasi"
+        },
+        {
+          "id": "c",
+          "text": "hiperbola"
+        },
+        {
+          "id": "d",
+          "text": "asosiasi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kakak langsung disebut \"tulang punggung\" (penopang) tanpa kata pembanding. Itu majas metafora."
+    },
+    {
+      "id": "amq6-bi-0061",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis majas pada setiap kalimat berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Angin malam menari-nari di halaman rumah."
+        },
+        {
+          "id": "s2",
+          "text": "Hatiku hancur berkeping-keping mendengar kabar itu."
+        },
+        {
+          "id": "s3",
+          "text": "Matanya indah bagaikan bintang kejora."
+        },
+        {
+          "id": "s4",
+          "text": "Bayi mungil itu adalah buah hati Pak Hasan."
+        }
+      ],
+      "categories": [
+        {
+          "id": "personifikasi",
+          "label": "Personifikasi"
+        },
+        {
+          "id": "hiperbola",
+          "label": "Hiperbola"
+        },
+        {
+          "id": "asosiasi",
+          "label": "Asosiasi (perumpamaan)"
+        },
+        {
+          "id": "metafora",
+          "label": "Metafora"
+        }
+      ],
+      "answer": {
+        "s1": "personifikasi",
+        "s2": "hiperbola",
+        "s3": "asosiasi",
+        "s4": "metafora"
+      },
+      "explanation": "Angin menari = personifikasi; hati berkeping-keping = hiperbola; \"bagaikan\" = asosiasi; buah hati (anak) = metafora."
+    },
+    {
+      "id": "amq6-bi-0062",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Kata pembanding yang biasa digunakan dalam majas asosiasi (perumpamaan) adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bagaikan, bak, seperti"
+        },
+        {
+          "id": "b",
+          "text": "bahwa, agar, untuk"
+        },
+        {
+          "id": "c",
+          "text": "dan, atau, tetapi"
+        },
+        {
+          "id": "d",
+          "text": "sangat, paling, sekali"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Majas asosiasi membandingkan dua hal yang berbeda dengan kata bagaikan, bak, atau seperti."
+    },
+    {
+      "id": "amq6-bi-0063",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tujuan penggunaan majas dalam sebuah karya sastra adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memperindah dan memperjelas makna"
+        },
+        {
+          "id": "b",
+          "text": "membuat kalimat menjadi lebih panjang"
+        },
+        {
+          "id": "c",
+          "text": "membuat pembaca bingung"
+        },
+        {
+          "id": "d",
+          "text": "mengurangi jumlah kata dalam kalimat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Majas memperindah bahasa dan membuat maknanya lebih terasa."
+    },
+    {
+      "id": "amq6-bi-0064",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kalimat berikut yang menggunakan majas personifikasi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mentari tersenyum menyambut pagi."
+        },
+        {
+          "id": "b",
+          "text": "Tubuhnya kurus seperti lidi."
+        },
+        {
+          "id": "c",
+          "text": "Tangisnya membanjiri seluruh kamar."
+        },
+        {
+          "id": "d",
+          "text": "Ia adalah bintang di kelasnya."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Mentari \"tersenyum\" adalah sifat manusia yang diberikan pada benda, jadi personifikasi. Yang lain: asosiasi, hiperbola, metafora."
+    }
+  ]
+}

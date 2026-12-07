@@ -1,0 +1,398 @@
+{
+  "batch": "bi1-isian-01",
+  "note": "Bahasa Indonesia semester 1: isian (nama majas, ungkapan, antonim, istilah)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0074",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "\"Daun nyiur melambai-lambai memanggil kami pulang.\"\n\nTuliskan jenis majas dalam kalimat tersebut.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "personifikasi",
+          "penginsanan"
+        ],
+        "optionalWords": [
+          "majas"
+        ]
+      },
+      "explanation": "Daun diberi sifat manusia (melambai, memanggil), jadi personifikasi."
+    },
+    {
+      "id": "amq6-bi-0075",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "\"Tangisnya membanjiri seluruh rumah.\"\n\nTuliskan jenis majas dalam kalimat tersebut.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "hiperbola"
+        ],
+        "optionalWords": [
+          "majas"
+        ]
+      },
+      "explanation": "Kalimat itu melebih-lebihkan kenyataan, jadi hiperbola."
+    },
+    {
+      "id": "amq6-bi-0076",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "\"Senyumnya manis bagaikan madu.\"\n\nTuliskan jenis majas dalam kalimat tersebut.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "asosiasi",
+          "perumpamaan",
+          "simile",
+          "asosiasi perumpamaan"
+        ],
+        "optionalWords": [
+          "majas"
+        ]
+      },
+      "explanation": "Dua hal dibandingkan dengan kata \"bagaikan\": majas asosiasi atau perumpamaan."
+    },
+    {
+      "id": "amq6-bi-0077",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "majas",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "\"Kakak menjadi tulang punggung keluarga.\"\n\nTuliskan jenis majas dalam kalimat tersebut.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "metafora"
+        ],
+        "optionalWords": [
+          "majas"
+        ]
+      },
+      "explanation": "Kakak langsung disebut \"tulang punggung\" tanpa kata pembanding: metafora."
+    },
+    {
+      "id": "amq6-bi-0078",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tuliskan arti ungkapan **buah hati**.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "anak",
+          "anak kesayangan",
+          "anak tercinta"
+        ]
+      },
+      "explanation": "Buah hati berarti anak (yang disayangi)."
+    },
+    {
+      "id": "amq6-bi-0079",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tuliskan arti ungkapan **meja hijau**.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "pengadilan",
+          "persidangan",
+          "sidang pengadilan"
+        ]
+      },
+      "explanation": "Meja hijau berarti pengadilan."
+    },
+    {
+      "id": "amq6-bi-0080",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tuliskan arti ungkapan **besar kepala**.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "sombong",
+          "angkuh",
+          "congkak",
+          "tinggi hati"
+        ]
+      },
+      "explanation": "Besar kepala berarti sombong atau angkuh."
+    },
+    {
+      "id": "amq6-bi-0081",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tuliskan arti ungkapan **buah tangan**.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "oleh-oleh",
+          "oleh oleh",
+          "cendera mata",
+          "cenderamata",
+          "buah tangan oleh-oleh"
+        ]
+      },
+      "explanation": "Buah tangan berarti oleh-oleh."
+    },
+    {
+      "id": "amq6-bi-0082",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Pasar pagi itu sangat **ramai**.\n\nTuliskan antonim kata yang dicetak tebal.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "sepi",
+          "lengang",
+          "sunyi"
+        ]
+      },
+      "explanation": "Lawan kata ramai adalah sepi."
+    },
+    {
+      "id": "amq6-bi-0083",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Kegiatan belajar dilakukan secara **daring**.\n\nTuliskan antonim kata yang dicetak tebal.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "luring"
+        ]
+      },
+      "explanation": "Daring (dalam jaringan) berlawanan dengan luring (luar jaringan)."
+    },
+    {
+      "id": "amq6-bi-0084",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Pesan moral yang ingin disampaikan pengarang melalui cerita disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "amanat",
+          "pesan moral"
+        ]
+      },
+      "explanation": "Pesan moral pengarang disebut amanat."
+    },
+    {
+      "id": "amq6-bi-0085",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Unsur cerita yang berisi tempat, waktu, dan suasana terjadinya cerita disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "latar",
+          "setting",
+          "latar cerita",
+          "seting"
+        ]
+      },
+      "explanation": "Tempat, waktu, dan suasana cerita disebut latar atau setting."
+    },
+    {
+      "id": "amq6-bi-0086",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "cerpen",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Cerita yang menggunakan kata ganti \"aku\" memakai sudut pandang orang ke- ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "pertama",
+          "kesatu",
+          "satu",
+          "1"
+        ],
+        "optionalWords": [
+          "orang",
+          "sudut pandang"
+        ]
+      },
+      "explanation": "Kata ganti aku, saya, atau kami menandai sudut pandang orang pertama."
+    },
+    {
+      "id": "amq6-bi-0087",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Metode berpidato secara langsung tanpa persiapan disebut metode ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "impromptu",
+          "impromtu",
+          "serta merta",
+          "serta-merta"
+        ],
+        "optionalWords": [
+          "metode"
+        ]
+      },
+      "explanation": "Metode impromptu dilakukan tanpa persiapan."
+    },
+    {
+      "id": "amq6-bi-0088",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Sebutkan tiga metode berpidato.",
+      "answer": {
+        "mode": "set",
+        "need": 3,
+        "optionalWords": [
+          "metode"
+        ],
+        "items": [
+          [
+            "impromptu",
+            "impromtu",
+            "serta merta"
+          ],
+          [
+            "memoriter",
+            "hafalan",
+            "menghafal"
+          ],
+          [
+            "naskah",
+            "membaca naskah"
+          ],
+          [
+            "ekstemporan",
+            "ekstempore"
+          ]
+        ]
+      },
+      "explanation": "Ada empat metode: impromptu, memoriter, naskah, dan ekstemporan. Tiga di antaranya sudah cukup."
+    },
+    {
+      "id": "amq6-bi-0089",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "pidato",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Struktur teks pidato terdiri atas pembukaan, isi, dan ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "penutup",
+          "penutupan"
+        ]
+      },
+      "explanation": "Teks pidato terdiri atas pembukaan, isi, dan penutup."
+    },
+    {
+      "id": "amq6-bi-0090",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Bagian surat resmi yang berisi pokok surat secara singkat disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "perihal",
+          "hal"
+        ]
+      },
+      "explanation": "Pokok surat secara singkat ditulis pada bagian perihal."
+    },
+    {
+      "id": "amq6-bi-0091",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Orang yang diwawancarai dan memberikan informasi disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "narasumber",
+          "nara sumber",
+          "informan"
+        ]
+      },
+      "explanation": "Orang yang diwawancarai disebut narasumber atau informan."
+    },
+    {
+      "id": "amq6-bi-0092",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "fakta_opini",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Pernyataan berupa pendapat pribadi yang kebenarannya belum terbukti disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "opini"
+        ]
+      },
+      "explanation": "Pendapat pribadi yang belum terbukti disebut opini; yang sudah terbukti disebut fakta."
+    },
+    {
+      "id": "amq6-bi-0093",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "kalimat_langsung",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Rina berkata, \"Aku sudah selesai.\"\n\nRina berkata .... ia sudah selesai.\n\nTuliskan kata hubung yang tepat untuk mengisi titik-titik.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "bahwa"
+        ]
+      },
+      "explanation": "Kalimat tidak langsung untuk menyampaikan berita memakai kata hubung \"bahwa\"."
+    }
+  ]
+}

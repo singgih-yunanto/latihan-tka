@@ -1,0 +1,330 @@
+{
+  "batch": "bi1-sinonim-antonim-01",
+  "note": "Bahasa Indonesia semester 1: sinonim, antonim, ungkapan, peribahasa (Modul Bab 4-5)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0037",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sinonim adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kata yang memiliki arti sama atau mirip dengan kata lain"
+        },
+        {
+          "id": "b",
+          "text": "kata yang memiliki arti berlawanan"
+        },
+        {
+          "id": "c",
+          "text": "kata yang memiliki bunyi sama tetapi arti berbeda"
+        },
+        {
+          "id": "d",
+          "text": "gabungan kata yang memiliki makna kiasan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sinonim atau padanan kata adalah kata yang artinya sama atau mirip. Kata yang artinya berlawanan disebut antonim."
+    },
+    {
+      "id": "amq6-bi-0038",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Suasana pasar pagi itu sangat **ramai**. Antonim kata yang dicetak tebal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sepi"
+        },
+        {
+          "id": "b",
+          "text": "padat"
+        },
+        {
+          "id": "c",
+          "text": "riuh"
+        },
+        {
+          "id": "d",
+          "text": "sesak"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Lawan kata ramai adalah sepi. Padat, riuh, dan sesak justru bermakna mirip dengan ramai."
+    },
+    {
+      "id": "amq6-bi-0039",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Seorang pedagang tua terlihat **tekun** menata dagangannya. Sinonim kata yang dicetak tebal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rajin"
+        },
+        {
+          "id": "b",
+          "text": "malas"
+        },
+        {
+          "id": "c",
+          "text": "cepat"
+        },
+        {
+          "id": "d",
+          "text": "lambat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tekun berarti rajin dan sungguh-sungguh."
+    },
+    {
+      "id": "amq6-bi-0040",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Badai menerjang desa sehingga banyak rumah **roboh**. Antonim kata yang dicetak tebal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berdiri"
+        },
+        {
+          "id": "b",
+          "text": "tumbang"
+        },
+        {
+          "id": "c",
+          "text": "runtuh"
+        },
+        {
+          "id": "d",
+          "text": "ambruk"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Roboh berarti jatuh atau runtuh. Lawan katanya adalah berdiri; tumbang, runtuh, dan ambruk adalah sinonimnya."
+    },
+    {
+      "id": "amq6-bi-0041",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap pasangan kata berikut merupakan sinonim atau antonim.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "cerah – terang"
+        },
+        {
+          "id": "s2",
+          "text": "panas – dingin"
+        },
+        {
+          "id": "s3",
+          "text": "daring – luring"
+        },
+        {
+          "id": "s4",
+          "text": "menyokong – mendukung"
+        },
+        {
+          "id": "s5",
+          "text": "pandai – pintar"
+        },
+        {
+          "id": "s6",
+          "text": "pemborosan – penghematan"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sinonim",
+          "label": "Sinonim"
+        },
+        {
+          "id": "antonim",
+          "label": "Antonim"
+        }
+      ],
+      "answer": {
+        "s1": "sinonim",
+        "s2": "antonim",
+        "s3": "antonim",
+        "s4": "sinonim",
+        "s5": "sinonim",
+        "s6": "antonim"
+      },
+      "explanation": "Pasangan yang artinya sama adalah sinonim; pasangan yang artinya berlawanan adalah antonim."
+    },
+    {
+      "id": "amq6-bi-0042",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sepulang dari Yogyakarta, Paman membawa **buah tangan** untuk kami. Arti ungkapan yang dicetak tebal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "oleh-oleh"
+        },
+        {
+          "id": "b",
+          "text": "buah-buahan"
+        },
+        {
+          "id": "c",
+          "text": "tangan yang terluka"
+        },
+        {
+          "id": "d",
+          "text": "hasil kerja tangan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Buah tangan adalah ungkapan yang berarti oleh-oleh."
+    },
+    {
+      "id": "amq6-bi-0043",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sejak sering menjadi juara, Doni mulai **besar kepala** dan meremehkan temannya. Arti ungkapan yang dicetak tebal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sombong"
+        },
+        {
+          "id": "b",
+          "text": "pintar"
+        },
+        {
+          "id": "c",
+          "text": "pemarah"
+        },
+        {
+          "id": "d",
+          "text": "pemalu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Besar kepala berarti sombong atau angkuh."
+    },
+    {
+      "id": "amq6-bi-0044",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah pasangan ungkapan dan artinya yang benar? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "meja hijau = pengadilan"
+        },
+        {
+          "id": "b",
+          "text": "ringan tangan = suka menolong"
+        },
+        {
+          "id": "c",
+          "text": "bintang kelas = murid terpandai di kelas"
+        },
+        {
+          "id": "d",
+          "text": "panjang tangan = suka memberi"
+        },
+        {
+          "id": "e",
+          "text": "tangan dingin = mudah marah"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Panjang tangan berarti suka mencuri, dan tangan dingin berarti selalu berhasil dalam mengerjakan atau merawat sesuatu."
+    },
+    {
+      "id": "amq6-bi-0045",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Peribahasa \"seperti air di atas daun talas\" ditujukan kepada orang yang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak mempunyai pendirian"
+        },
+        {
+          "id": "b",
+          "text": "sangat rajin bekerja"
+        },
+        {
+          "id": "c",
+          "text": "suka menolong sesama"
+        },
+        {
+          "id": "d",
+          "text": "pandai menyimpan rahasia"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Air di atas daun talas mudah bergulir ke sana kemari, seperti orang yang mudah berubah pendirian."
+    },
+    {
+      "id": "amq6-bi-0046",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "sinonim_antonim",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Raka sudah terlambat masuk sekolah, lalu sepatunya jebol di jalan. Peribahasa yang tepat untuk keadaan Raka adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sudah jatuh tertimpa tangga"
+        },
+        {
+          "id": "b",
+          "text": "bagai air di daun talas"
+        },
+        {
+          "id": "c",
+          "text": "ada udang di balik batu"
+        },
+        {
+          "id": "d",
+          "text": "berat sama dipikul, ringan sama dijinjing"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Sudah jatuh tertimpa tangga\" berarti mendapat musibah secara beruntun."
+    }
+  ]
+}

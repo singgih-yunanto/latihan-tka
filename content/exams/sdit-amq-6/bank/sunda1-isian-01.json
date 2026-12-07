@@ -1,0 +1,181 @@
+{
+  "batch": "sunda1-isian-01",
+  "note": "Basa Sunda semester 1: isian (maca aksara Sunda ka aksara Latén)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-sun-0064",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮘᮥᮊᮥ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "buku"
+        ]
+      },
+      "explanation": "ᮘᮥᮊᮥ dibaca \"buku\"."
+    },
+    {
+      "id": "amq6-sun-0065",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮘᮕ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "bapa"
+        ]
+      },
+      "explanation": "ᮘᮕ dibaca \"bapa\"."
+    },
+    {
+      "id": "amq6-sun-0066",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮞᮊᮧᮜ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "sakola"
+        ]
+      },
+      "explanation": "ᮞᮊᮧᮜ dibaca \"sakola\"."
+    },
+    {
+      "id": "amq6-sun-0067",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮄᮙᮂ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "imah"
+        ]
+      },
+      "explanation": "ᮄᮙᮂ dibaca \"imah\"."
+    },
+    {
+      "id": "amq6-sun-0068",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮎᮄ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "cai"
+        ]
+      },
+      "explanation": "ᮎᮄ dibaca \"cai\"."
+    },
+    {
+      "id": "amq6-sun-0069",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮜᮅᮊ᮪",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "lauk"
+        ]
+      },
+      "explanation": "ᮜᮅᮊ᮪ dibaca \"lauk\"."
+    },
+    {
+      "id": "amq6-sun-0070",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮓᮠᮁ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "dahar"
+        ]
+      },
+      "explanation": "ᮓᮠᮁ dibaca \"dahar\"."
+    },
+    {
+      "id": "amq6-sun-0071",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮍᮛᮔ᮪",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "ngaran"
+        ]
+      },
+      "explanation": "ᮍᮛᮔ᮪ dibaca \"ngaran\"."
+    },
+    {
+      "id": "amq6-sun-0072",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮘᮔ᮪ᮓᮥᮀ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "bandung"
+        ]
+      },
+      "explanation": "ᮘᮔ᮪ᮓᮥᮀ dibaca \"bandung\"."
+    },
+    {
+      "id": "amq6-sun-0073",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Kumaha macana aksara Sunda ieu? Tulis ku aksara Latén.\n\nᮞᮥᮔ᮪ᮓ",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "sunda"
+        ]
+      },
+      "explanation": "ᮞᮥᮔ᮪ᮓ dibaca \"sunda\"."
+    },
+    {
+      "id": "amq6-sun-0074",
+      "subject": "basa_sunda_smt1",
+      "domain": "aksara_sunda",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Tulis ku angka biasa (angka Latén).\n\n|᮲᮰᮲᮵|",
+      "answer": {
+        "mode": "number",
+        "value": "2025"
+      },
+      "explanation": "Angka Sunda ditulis di antara dua garis: |᮲᮰᮲᮵| = 2025."
+    }
+  ]
+}

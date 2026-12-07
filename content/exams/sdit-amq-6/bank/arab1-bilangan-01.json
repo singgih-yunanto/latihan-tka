@@ -1,0 +1,644 @@
+{
+  "batch": "arab1-bilangan-01",
+  "note": "Bahasa Arab semester 1, Pelajaran 1: bilangan 11 sampai 100.000, cara membaca, angka arab, soal harga",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-arb-0001",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nخَمْسَةَ عَشَرَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "50"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "answer": "a",
+      "explanation": "خَمْسَةَ عَشَرَ (khamsata 'asyara) = 15."
+    },
+    {
+      "id": "amq6-arb-0002",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nخَمْسَةٌ وَعِشْرُونَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "52"
+        },
+        {
+          "id": "c",
+          "text": "205"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "answer": "a",
+      "explanation": "خَمْسَةٌ وَعِشْرُونَ (khamsatun wa 'isyrūna) = lima dan dua puluh = 25."
+    },
+    {
+      "id": "amq6-arb-0003",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nسَبْعَةٌ وَأَرْبَعُونَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "407"
+        },
+        {
+          "id": "d",
+          "text": "704"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bilangan 21–99 dibaca satuan dulu, lalu puluhan: سَبْعَةٌ وَأَرْبَعُونَ = tujuh dan empat puluh = 47."
+    },
+    {
+      "id": "amq6-arb-0004",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bahasa Arab dari bilangan 74 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أَرْبَعَةٌ وَسَبْعُونَ"
+        },
+        {
+          "id": "b",
+          "text": "سَبْعَةٌ وَأَرْبَعُونَ"
+        },
+        {
+          "id": "c",
+          "text": "سَبْعَةَ عَشَرَ"
+        },
+        {
+          "id": "d",
+          "text": "أَرْبَعَةَ عَشَرَ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "74 = empat (أَرْبَعَةٌ) dan tujuh puluh (سَبْعُونَ)."
+    },
+    {
+      "id": "amq6-arb-0005",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nتِسْعَةٌ وَتِسْعُونَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "99"
+        },
+        {
+          "id": "b",
+          "text": "90"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "909"
+        }
+      ],
+      "answer": "a",
+      "explanation": "تِسْعَةٌ وَتِسْعُونَ = sembilan dan sembilan puluh = 99."
+    },
+    {
+      "id": "amq6-arb-0006",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bahasa Arab dari bilangan 500 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "خَمْسُ مِائَةٍ"
+        },
+        {
+          "id": "b",
+          "text": "خَمْسُونَ"
+        },
+        {
+          "id": "c",
+          "text": "خَمْسَةَ عَشَرَ"
+        },
+        {
+          "id": "d",
+          "text": "خَمْسَةُ آلَافٍ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "500 = خَمْسُ مِائَةٍ. خَمْسُونَ = 50, خَمْسَةَ عَشَرَ = 15, خَمْسَةُ آلَافٍ = 5.000."
+    },
+    {
+      "id": "amq6-arb-0007",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bahasa Arab dari bilangan 31 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "وَاحِدٌ وَثَلَاثُونَ"
+        },
+        {
+          "id": "b",
+          "text": "ثَلَاثَةَ عَشَرَ"
+        },
+        {
+          "id": "c",
+          "text": "ثَلَاثَةٌ وَعِشْرُونَ"
+        },
+        {
+          "id": "d",
+          "text": "ثَلَاثُونَ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "31 = satu (وَاحِدٌ) dan tiga puluh (ثَلَاثُونَ). ثَلَاثَةَ عَشَرَ = 13, ثَلَاثَةٌ وَعِشْرُونَ = 23."
+    },
+    {
+      "id": "amq6-arb-0008",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Cara membaca bilangan 21 sampai 99 dalam bahasa Arab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "satuan dulu, lalu puluhan, dihubungkan dengan وَ"
+        },
+        {
+          "id": "b",
+          "text": "puluhan dulu, lalu satuan, tanpa kata penghubung"
+        },
+        {
+          "id": "c",
+          "text": "ratusan dulu, lalu puluhan"
+        },
+        {
+          "id": "d",
+          "text": "hanya menyebut puluhannya saja"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Contoh: 25 = خَمْسَةٌ وَعِشْرُونَ (lima dan dua puluh). Satuan disebut lebih dulu."
+    },
+    {
+      "id": "amq6-arb-0009",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Urutan membaca bilangan 100 sampai 999 dalam bahasa Arab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ratusan → satuan → puluhan"
+        },
+        {
+          "id": "b",
+          "text": "satuan → puluhan → ratusan"
+        },
+        {
+          "id": "c",
+          "text": "puluhan → satuan → ratusan"
+        },
+        {
+          "id": "d",
+          "text": "ratusan → puluhan → satuan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Contoh: 345 = ثَلَاثُ مِائَةٍ وَخَمْسَةٌ وَأَرْبَعُونَ (tiga ratus, lima, dan empat puluh)."
+    },
+    {
+      "id": "amq6-arb-0010",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nثَلَاثُ مِائَةٍ وَخَمْسَةٌ وَأَرْبَعُونَ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "345"
+        },
+        {
+          "id": "b",
+          "text": "354"
+        },
+        {
+          "id": "c",
+          "text": "534"
+        },
+        {
+          "id": "d",
+          "text": "435"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Ratusan (ثَلَاثُ مِائَةٍ = 300), satuan (خَمْسَةٌ = 5), puluhan (أَرْبَعُونَ = 40): 345."
+    },
+    {
+      "id": "amq6-arb-0011",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti kata berikut adalah ....\n\nمِائَةٌ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "seratus"
+        },
+        {
+          "id": "b",
+          "text": "seribu"
+        },
+        {
+          "id": "c",
+          "text": "sepuluh"
+        },
+        {
+          "id": "d",
+          "text": "sepuluh ribu"
+        }
+      ],
+      "answer": "a",
+      "explanation": "مِائَةٌ = 100, أَلْفٌ = 1.000, عَشَرَةٌ = 10."
+    },
+    {
+      "id": "amq6-arb-0012",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nثَلَاثَةُ آلَافٍ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3.000"
+        },
+        {
+          "id": "b",
+          "text": "300"
+        },
+        {
+          "id": "c",
+          "text": "30.000"
+        },
+        {
+          "id": "d",
+          "text": "13.000"
+        }
+      ],
+      "answer": "a",
+      "explanation": "ثَلَاثَةُ آلَافٍ = tiga ribu. آلَافٌ adalah bentuk jamak dari أَلْفٌ."
+    },
+    {
+      "id": "amq6-arb-0013",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bahasa Arab dari bilangan 2.000 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أَلْفَانِ"
+        },
+        {
+          "id": "b",
+          "text": "مِائَتَانِ"
+        },
+        {
+          "id": "c",
+          "text": "عِشْرُونَ"
+        },
+        {
+          "id": "d",
+          "text": "اِثْنَا عَشَرَ أَلْفًا"
+        }
+      ],
+      "answer": "a",
+      "explanation": "أَلْفَانِ = dua ribu, مِائَتَانِ = dua ratus, عِشْرُونَ = dua puluh."
+    },
+    {
+      "id": "amq6-arb-0014",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nخَمْسَةَ عَشَرَ أَلْفًا",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15.000"
+        },
+        {
+          "id": "b",
+          "text": "1.500"
+        },
+        {
+          "id": "c",
+          "text": "5.000"
+        },
+        {
+          "id": "d",
+          "text": "50.000"
+        }
+      ],
+      "answer": "a",
+      "explanation": "خَمْسَةَ عَشَرَ = 15 dan أَلْفًا = ribu, jadi 15.000."
+    },
+    {
+      "id": "amq6-arb-0015",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Lambang bilangan dari kata berikut adalah ....\n\nمِائَةُ أَلْفٍ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "100.000"
+        },
+        {
+          "id": "b",
+          "text": "10.000"
+        },
+        {
+          "id": "c",
+          "text": "1.000"
+        },
+        {
+          "id": "d",
+          "text": "1.000.000"
+        }
+      ],
+      "answer": "a",
+      "explanation": "مِائَةُ أَلْفٍ = seratus ribu."
+    },
+    {
+      "id": "amq6-arb-0016",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Angka arab ٤٧ sama dengan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "68"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Angka arab: ٤ = 4 dan ٧ = 7, jadi ٤٧ = 47."
+    },
+    {
+      "id": "amq6-arb-0017",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bilangan 63 ditulis dengan angka arab ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "٦٣"
+        },
+        {
+          "id": "b",
+          "text": "٣٦"
+        },
+        {
+          "id": "c",
+          "text": "٦٢"
+        },
+        {
+          "id": "d",
+          "text": "٤٣"
+        }
+      ],
+      "answer": "a",
+      "explanation": "٦ = 6 dan ٣ = 3. Angka arab ditulis dari kiri ke kanan seperti angka biasa."
+    },
+    {
+      "id": "amq6-arb-0018",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap bilangan berikut kurang dari 100 atau 100 atau lebih.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "تِسْعَةٌ وَتِسْعُونَ"
+        },
+        {
+          "id": "s2",
+          "text": "مِائَتَانِ"
+        },
+        {
+          "id": "s3",
+          "text": "تِسْعَةَ عَشَرَ"
+        },
+        {
+          "id": "s4",
+          "text": "أَلْفٌ"
+        },
+        {
+          "id": "s5",
+          "text": "ثَلَاثَةٌ وَسِتُّونَ"
+        }
+      ],
+      "categories": [
+        {
+          "id": "kecil",
+          "label": "Kurang dari 100"
+        },
+        {
+          "id": "besar",
+          "label": "100 atau lebih"
+        }
+      ],
+      "answer": {
+        "s1": "kecil",
+        "s2": "besar",
+        "s3": "kecil",
+        "s4": "besar",
+        "s5": "kecil"
+      },
+      "explanation": "تِسْعَةٌ وَتِسْعُونَ = 99, مِائَتَانِ = 200, تِسْعَةَ عَشَرَ = 19, أَلْفٌ = 1.000, ثَلَاثَةٌ وَسِتُّونَ = 63."
+    },
+    {
+      "id": "amq6-arb-0019",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah pasangan bilangan dan artinya yang benar? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "وَاحِدٌ وَثَلَاثُونَ = 31"
+        },
+        {
+          "id": "b",
+          "text": "خَمْسُ مِائَةٍ = 500"
+        },
+        {
+          "id": "c",
+          "text": "عَشَرَةُ آلَافٍ = 10.000"
+        },
+        {
+          "id": "d",
+          "text": "خَمْسُونَ أَلْفًا = 5.000"
+        },
+        {
+          "id": "e",
+          "text": "تِسْعَةٌ وَتِسْعُونَ = 90"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "خَمْسُونَ أَلْفًا = 50.000 dan تِسْعَةٌ وَتِسْعُونَ = 99."
+    },
+    {
+      "id": "amq6-arb-0020",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Ali membeli sebuah baju. Harganya:\n\nخَمْسُونَ أَلْفًا رُوبِيَّةٍ\n\nAli membayar dengan uang 100.000 rupiah. Berapa uang kembaliannya?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50.000 rupiah"
+        },
+        {
+          "id": "b",
+          "text": "15.000 rupiah"
+        },
+        {
+          "id": "c",
+          "text": "5.000 rupiah"
+        },
+        {
+          "id": "d",
+          "text": "150.000 rupiah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "خَمْسُونَ أَلْفًا = 50.000. Kembalian: 100.000 − 50.000 = 50.000 rupiah."
+    },
+    {
+      "id": "amq6-arb-0021",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Harga sebuah pensil 2.000 rupiah dan sebuah buku 3.000 rupiah. Jumlah harga keduanya dalam bahasa Arab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "خَمْسَةُ آلَافٍ رُوبِيَّةٍ"
+        },
+        {
+          "id": "b",
+          "text": "خَمْسُ مِائَةِ رُوبِيَّةٍ"
+        },
+        {
+          "id": "c",
+          "text": "خَمْسُونَ أَلْفَ رُوبِيَّةٍ"
+        },
+        {
+          "id": "d",
+          "text": "خَمْسَةَ عَشَرَ أَلْفَ رُوبِيَّةٍ"
+        }
+      ],
+      "answer": "a",
+      "explanation": "2.000 + 3.000 = 5.000 = خَمْسَةُ آلَافٍ."
+    }
+  ]
+}

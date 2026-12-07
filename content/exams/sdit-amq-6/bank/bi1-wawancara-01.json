@@ -1,0 +1,290 @@
+{
+  "batch": "bi1-wawancara-01",
+  "note": "Bahasa Indonesia semester 1: wawancara (Modul Bab 2)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-bi-0021",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Wawancara adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kegiatan tanya jawab antara pewawancara dan narasumber untuk mendapatkan data, keterangan, atau pendapat"
+        },
+        {
+          "id": "b",
+          "text": "kegiatan menyampaikan pidato di depan orang banyak"
+        },
+        {
+          "id": "c",
+          "text": "kegiatan menulis laporan hasil pengamatan"
+        },
+        {
+          "id": "d",
+          "text": "kegiatan berdebat untuk mencari pemenang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wawancara adalah tanya jawab antara pewawancara dan narasumber untuk mendapatkan data, keterangan, dan pendapat tentang suatu hal."
+    },
+    {
+      "id": "amq6-bi-0022",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Orang yang diwawancarai dan memberikan informasi disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "narasumber"
+        },
+        {
+          "id": "b",
+          "text": "pewawancara"
+        },
+        {
+          "id": "c",
+          "text": "moderator"
+        },
+        {
+          "id": "d",
+          "text": "penonton"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Narasumber atau informan adalah orang yang diwawancarai. Orang yang bertanya disebut pewawancara."
+    },
+    {
+      "id": "amq6-bi-0023",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk unsur wawancara? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pewawancara"
+        },
+        {
+          "id": "b",
+          "text": "narasumber"
+        },
+        {
+          "id": "c",
+          "text": "tema atau topik"
+        },
+        {
+          "id": "d",
+          "text": "juri"
+        },
+        {
+          "id": "e",
+          "text": "penonton"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Unsur wawancara: pewawancara, narasumber, tema, serta waktu dan tempat."
+    },
+    {
+      "id": "amq6-bi-0024",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis wawancara yang sesuai dengan setiap keadaan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Pewawancara membacakan daftar pertanyaan yang sudah disiapkan kepada setiap narasumber."
+        },
+        {
+          "id": "s2",
+          "text": "Pewawancara bertanya secara spontan mengikuti alur obrolan dengan narasumber."
+        },
+        {
+          "id": "s3",
+          "text": "Seorang pewawancara bertanya kepada lima narasumber sekaligus dalam satu sesi diskusi."
+        }
+      ],
+      "categories": [
+        {
+          "id": "terstruktur",
+          "label": "Terstruktur"
+        },
+        {
+          "id": "tidak",
+          "label": "Tidak terstruktur"
+        },
+        {
+          "id": "kelompok",
+          "label": "Kelompok"
+        }
+      ],
+      "answer": {
+        "s1": "terstruktur",
+        "s2": "tidak",
+        "s3": "kelompok"
+      },
+      "explanation": "Terstruktur mengikuti daftar pertanyaan tetap; tidak terstruktur spontan tanpa daftar tetap; wawancara kelompok melibatkan lebih dari satu narasumber."
+    },
+    {
+      "id": "amq6-bi-0025",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Urutan persiapan wawancara yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menentukan topik → memilih narasumber → meminta kesediaan narasumber → menyusun daftar pertanyaan"
+        },
+        {
+          "id": "b",
+          "text": "menyusun laporan → menentukan topik → memilih narasumber → bertanya"
+        },
+        {
+          "id": "c",
+          "text": "memilih narasumber → menulis laporan → menentukan topik → meminta izin"
+        },
+        {
+          "id": "d",
+          "text": "bertanya langsung → menentukan topik → menyusun pertanyaan → memilih narasumber"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tentukan dulu topik, lalu pilih narasumber yang sesuai, minta kesediaannya, kemudian susun daftar pertanyaan."
+    },
+    {
+      "id": "amq6-bi-0026",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kamu akan mewawancarai penjual bakso tentang usahanya. Pertanyaan yang paling tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "\"Bagaimana awal mula Bapak memulai usaha bakso ini?\""
+        },
+        {
+          "id": "b",
+          "text": "\"Bapak suka makan bakso, ya?\""
+        },
+        {
+          "id": "c",
+          "text": "\"Berapa banyak uang tabungan Bapak?\""
+        },
+        {
+          "id": "d",
+          "text": "\"Mengapa bakso Bapak tidak seenak bakso di sebelah?\""
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pertanyaan terbuka yang sopan dan sesuai topik mendorong narasumber bercerita lebih banyak. Pertanyaan tentang tabungan terlalu pribadi, dan membandingkan dengan pedagang lain tidak sopan."
+    },
+    {
+      "id": "amq6-bi-0027",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sikap pewawancara yang baik saat narasumber sedang menjawab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mendengarkan dengan aktif dan memberi tanggapan yang sesuai"
+        },
+        {
+          "id": "b",
+          "text": "memotong pembicaraan agar cepat selesai"
+        },
+        {
+          "id": "c",
+          "text": "sibuk bermain gawai"
+        },
+        {
+          "id": "d",
+          "text": "langsung membantah jawaban narasumber"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pewawancara yang baik fokus mendengarkan dan memahami jawaban narasumber."
+    },
+    {
+      "id": "amq6-bi-0028",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Jawaban narasumber kurang jelas bagi pewawancara. Tindakan yang paling tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyampaikan konfirmasi, misalnya \"Apakah yang Bapak maksud seperti ini …?\""
+        },
+        {
+          "id": "b",
+          "text": "menulis sendiri jawaban yang dianggap benar"
+        },
+        {
+          "id": "c",
+          "text": "melewatkan jawaban itu tanpa bertanya lagi"
+        },
+        {
+          "id": "d",
+          "text": "meminta narasumber mengganti jawabannya"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jika jawaban kurang jelas, sampaikan konfirmasi dengan sopan agar informasi yang dicatat tepat."
+    },
+    {
+      "id": "amq6-bi-0029",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "wawancara",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "\"Assalamualaikum, Bu Dewi. Perkenalkan, nama saya Laila dari kelas 6.\" Kalimat tersebut terdapat pada bagian wawancara, yaitu ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pembukaan"
+        },
+        {
+          "id": "b",
+          "text": "isi"
+        },
+        {
+          "id": "c",
+          "text": "penutup"
+        },
+        {
+          "id": "d",
+          "text": "laporan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Salam dan perkenalan diri disampaikan di bagian pembukaan wawancara."
+    }
+  ]
+}

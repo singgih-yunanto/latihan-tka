@@ -43,10 +43,55 @@
         { "key": "menerapkan", "label": "Menerapkan" },
         { "key": "menalar", "label": "Menalar" }
       ]
+    },
+    {
+      "key": "bahasa_indonesia_smt1",
+      "label": "Bahasa Indonesia · Semester 1",
+      "short": "B. Indo 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "surat", "label": "Surat resmi & tidak resmi", "target": 6 },
+        { "key": "cerpen", "label": "Unsur intrinsik cerpen", "target": 7 },
+        { "key": "wawancara", "label": "Wawancara", "target": 6 },
+        { "key": "fakta_opini", "label": "Fakta & opini", "target": 6 },
+        { "key": "sinonim_antonim", "label": "Sinonim, antonim & ungkapan", "target": 7 },
+        { "key": "kalimat_langsung", "label": "Kalimat langsung & tak langsung", "target": 6 },
+        { "key": "majas", "label": "Majas", "target": 6 },
+        { "key": "pidato", "label": "Pidato", "target": 6 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
+    },
+    {
+      "key": "bahasa_arab_smt1",
+      "label": "Bahasa Arab · Semester 1",
+      "short": "B. Arab 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "bilangan", "label": "Bab 1 · Bilangan 11–100.000", "target": 20 },
+        { "key": "bulan_masehi", "label": "Bab 2 · Bulan Masehi", "target": 15 },
+        { "key": "jam", "label": "Bab 3 · Jam", "target": 15 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
     }
   ],
-  "questionTypes": ["pg", "pgk_multi", "pgk_kategori"],
-  "typeMix": { "pg": 0.7, "pgk_multi": 0.2, "pgk_kategori": 0.1 },
+  "questionTypes": ["pg", "pgk_multi", "pgk_kategori", "isian"],
+  "typeMix": { "pg": 0.6, "pgk_multi": 0.15, "pgk_kategori": 0.1, "isian": 0.15 },
   "difficultyMix": { "mudah": 0.3, "sedang": 0.5, "sulit": 0.2 },
   "scoring": { "partialCredit": true, "wrongPenalty": 0 },
   "ranking": { "minItems": 20 }

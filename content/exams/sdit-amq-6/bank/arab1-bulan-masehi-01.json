@@ -1,0 +1,516 @@
+{
+  "batch": "arab1-bulan-masehi-01",
+  "note": "Bahasa Arab semester 1, Pelajaran 2: nama bulan Masehi, urutan, sebelum/sesudah, tanggal lahir",
+  "stimuli": [
+    {
+      "id": "amq6-stim-012",
+      "subject": "bahasa_arab_smt1",
+      "title": "Hari Lahir",
+      "textType": "percakapan",
+      "body": "فَاطِمَةُ: فِي أَيِّ شَهْرٍ وُلِدْتِ يَا مَرْيَمُ؟\n\nمَرْيَمُ: وُلِدْتُ فِي شَهْرِ مارس.\n\nفَاطِمَةُ: فِي أَيِّ تَارِيخٍ؟\n\nمَرْيَمُ: فِي الْيَوْمِ الْعَاشِرِ مِنْ مارس. وَأَنْتِ؟\n\nفَاطِمَةُ: أَنَا وُلِدْتُ فِي شَهْرِ أكتوبر، بَعْدَ شَهْرِ سبتمبر.",
+      "source": "Percakapan latihan, disusun mengikuti materi Belajar Bahasa Arab Terpadu 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-arb-0022",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti kata berikut adalah ....\n\nشَهْرٌ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bulan"
+        },
+        {
+          "id": "b",
+          "text": "tahun"
+        },
+        {
+          "id": "c",
+          "text": "hari"
+        },
+        {
+          "id": "d",
+          "text": "jam"
+        }
+      ],
+      "answer": "a",
+      "explanation": "شَهْرٌ = bulan, سَنَةٌ = tahun, يَوْمٌ = hari, سَاعَةٌ = jam."
+    },
+    {
+      "id": "amq6-arb-0023",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bulan berikut dalam bahasa Indonesia adalah ....\n\nيناير",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Januari"
+        },
+        {
+          "id": "b",
+          "text": "Juni"
+        },
+        {
+          "id": "c",
+          "text": "Juli"
+        },
+        {
+          "id": "d",
+          "text": "Februari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "يناير = Januari, bulan pertama kalender Masehi."
+    },
+    {
+      "id": "amq6-arb-0024",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bahasa Arab dari bulan Agustus adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أغسطس"
+        },
+        {
+          "id": "b",
+          "text": "أبريل"
+        },
+        {
+          "id": "c",
+          "text": "أكتوبر"
+        },
+        {
+          "id": "d",
+          "text": "يوليو"
+        }
+      ],
+      "answer": "a",
+      "explanation": "أغسطس = Agustus, أبريل = April, أكتوبر = Oktober, يوليو = Juli."
+    },
+    {
+      "id": "amq6-arb-0025",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Arti kalimat berikut adalah ....\n\nالشَّهْرُ الثَّالِثُ مِنَ السَّنَةِ الْمِيلَادِيَّةِ هُوَ مارس",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bulan ketiga dari tahun Masehi adalah Maret."
+        },
+        {
+          "id": "b",
+          "text": "Bulan ketiga dari tahun Hijriah adalah Maret."
+        },
+        {
+          "id": "c",
+          "text": "Tanggal tiga bulan Maret adalah hari libur."
+        },
+        {
+          "id": "d",
+          "text": "Maret adalah bulan terakhir tahun Masehi."
+        }
+      ],
+      "answer": "a",
+      "explanation": "الشَّهْرُ الثَّالِثُ = bulan ketiga, السَّنَةُ الْمِيلَادِيَّةُ = tahun Masehi."
+    },
+    {
+      "id": "amq6-arb-0026",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Lengkapilah kalimat berikut.\n\nالشَّهْرُ بَعْدَ يوليو هُوَ ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أغسطس"
+        },
+        {
+          "id": "b",
+          "text": "يونيو"
+        },
+        {
+          "id": "c",
+          "text": "سبتمبر"
+        },
+        {
+          "id": "d",
+          "text": "يناير"
+        }
+      ],
+      "answer": "a",
+      "explanation": "بَعْدَ = sesudah. Bulan sesudah Juli adalah Agustus (أغسطس)."
+    },
+    {
+      "id": "amq6-arb-0027",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Lengkapilah kalimat berikut.\n\nالشَّهْرُ قَبْلَ يناير هُوَ ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ديسمبر"
+        },
+        {
+          "id": "b",
+          "text": "فبراير"
+        },
+        {
+          "id": "c",
+          "text": "نوفمبر"
+        },
+        {
+          "id": "d",
+          "text": "مارس"
+        }
+      ],
+      "answer": "a",
+      "explanation": "قَبْلَ = sebelum. Sebelum Januari adalah Desember (ديسمبر), bulan terakhir tahun sebelumnya."
+    },
+    {
+      "id": "amq6-arb-0028",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hari Kemerdekaan Indonesia jatuh pada tanggal 17 bulan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أغسطس"
+        },
+        {
+          "id": "b",
+          "text": "يونيو"
+        },
+        {
+          "id": "c",
+          "text": "أكتوبر"
+        },
+        {
+          "id": "d",
+          "text": "أبريل"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Indonesia merdeka pada 17 Agustus (أغسطس)."
+    },
+    {
+      "id": "amq6-arb-0029",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jumlah hari pada bulan berikut adalah ....\n\nفبراير",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28 atau 29 hari"
+        },
+        {
+          "id": "b",
+          "text": "30 hari"
+        },
+        {
+          "id": "c",
+          "text": "31 hari"
+        },
+        {
+          "id": "d",
+          "text": "27 hari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فبراير (Februari) berjumlah 28 hari, atau 29 hari pada tahun kabisat."
+    },
+    {
+      "id": "amq6-arb-0030",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap bulan berikut datang sebelum atau sesudah Juni (يونيو).",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "يناير"
+        },
+        {
+          "id": "s2",
+          "text": "أكتوبر"
+        },
+        {
+          "id": "s3",
+          "text": "مارس"
+        },
+        {
+          "id": "s4",
+          "text": "ديسمبر"
+        },
+        {
+          "id": "s5",
+          "text": "مايو"
+        },
+        {
+          "id": "s6",
+          "text": "أغسطس"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sebelum",
+          "label": "Sebelum Juni"
+        },
+        {
+          "id": "sesudah",
+          "label": "Sesudah Juni"
+        }
+      ],
+      "answer": {
+        "s1": "sebelum",
+        "s2": "sesudah",
+        "s3": "sebelum",
+        "s4": "sesudah",
+        "s5": "sebelum",
+        "s6": "sesudah"
+      },
+      "explanation": "Januari, Maret, Mei datang sebelum Juni; Oktober, Desember, Agustus sesudahnya."
+    },
+    {
+      "id": "amq6-arb-0031",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah pasangan nama bulan yang benar? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "أبريل = April"
+        },
+        {
+          "id": "b",
+          "text": "نوفمبر = November"
+        },
+        {
+          "id": "c",
+          "text": "يوليو = Juli"
+        },
+        {
+          "id": "d",
+          "text": "يونيو = Januari"
+        },
+        {
+          "id": "e",
+          "text": "سبتمبر = Oktober"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "يونيو = Juni dan سبتمبر = September."
+    },
+    {
+      "id": "amq6-arb-0032",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bulan ke-11 dalam kalender Masehi dalam bahasa Arab adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "نوفمبر"
+        },
+        {
+          "id": "b",
+          "text": "أكتوبر"
+        },
+        {
+          "id": "c",
+          "text": "ديسمبر"
+        },
+        {
+          "id": "d",
+          "text": "سبتمبر"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bulan ke-11 adalah November (نوفمبر). أكتوبر = ke-10, ديسمبر = ke-12, سبتمبر = ke-9."
+    },
+    {
+      "id": "amq6-arb-0033",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti kata berikut adalah ....\n\nسَنَةٌ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tahun"
+        },
+        {
+          "id": "b",
+          "text": "bulan"
+        },
+        {
+          "id": "c",
+          "text": "minggu"
+        },
+        {
+          "id": "d",
+          "text": "tanggal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "سَنَةٌ = tahun, شَهْرٌ = bulan, تَارِيخٌ = tanggal."
+    },
+    {
+      "id": "amq6-arb-0034",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arti kata berikut adalah ....\n\nوُلِدْتُ",
+      "choices": [
+        {
+          "id": "a",
+          "text": "saya lahir"
+        },
+        {
+          "id": "b",
+          "text": "saya belajar"
+        },
+        {
+          "id": "c",
+          "text": "saya pergi"
+        },
+        {
+          "id": "d",
+          "text": "saya pulang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "وُلِدْتُ = saya dilahirkan / saya lahir."
+    },
+    {
+      "id": "amq6-arb-0035",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-012",
+      "stem": "Menurut percakapan tersebut, Maryam lahir pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 Maret"
+        },
+        {
+          "id": "b",
+          "text": "3 Oktober"
+        },
+        {
+          "id": "c",
+          "text": "10 Oktober"
+        },
+        {
+          "id": "d",
+          "text": "3 Maret"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فِي الْيَوْمِ الْعَاشِرِ مِنْ مارس = pada hari kesepuluh (tanggal 10) bulan Maret."
+    },
+    {
+      "id": "amq6-arb-0036",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-012",
+      "stem": "Menurut percakapan tersebut, Fatimah lahir pada bulan ke- ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Fatimah lahir pada bulan Oktober (أكتوبر), sesudah September. Oktober adalah bulan ke-10."
+    },
+    {
+      "id": "amq6-arb-0037",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-012",
+      "stem": "Arti pertanyaan berikut adalah ....\n\nفِي أَيِّ شَهْرٍ وُلِدْتِ؟",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pada bulan apa kamu lahir?"
+        },
+        {
+          "id": "b",
+          "text": "Pada tahun berapa kamu lahir?"
+        },
+        {
+          "id": "c",
+          "text": "Di mana kamu lahir?"
+        },
+        {
+          "id": "d",
+          "text": "Pada hari apa kamu lahir?"
+        }
+      ],
+      "answer": "a",
+      "explanation": "فِي أَيِّ شَهْرٍ = pada bulan apa."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "batch": "bi1-surat-01",
+  "note": "Bahasa Indonesia semester 1: surat resmi, surat pribadi, surel (Modul Bab 1)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-008",
+      "subject": "bahasa_indonesia_smt1",
+      "title": "Surat Undangan Pertemuan Orang Tua",
+      "textType": "surat resmi",
+      "body": "**SD NEGERI CEMPAKA 2**\nJalan Melati No. 10, Depok\n\nNomor : 045/SD-C2/IX/2025\nLampiran : -\nPerihal : Undangan Pertemuan Orang Tua\n\nDepok, 15 September 2025\n\nKepada Yth.\nBapak/Ibu Orang Tua Siswa Kelas 6\ndi tempat\n\nDengan hormat,\n\nSehubungan dengan persiapan Sumatif Akhir Semester, kami mengundang Bapak/Ibu untuk hadir pada:\nhari, tanggal : Sabtu, 20 September 2025\nwaktu : pukul 08.00–10.00\ntempat : Aula SD Negeri Cempaka 2\n\nAtas perhatian dan kehadiran Bapak/Ibu, kami ucapkan terima kasih.\n\nHormat kami,\nKepala Sekolah\n\nIbu Ratna Sari, S.Pd.",
+      "source": "Disusun untuk latihan, mengikuti materi Modul Bahasa Indonesia Kelas 6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-bi-0001",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-008",
+      "stem": "Surat di atas termasuk surat resmi karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dikeluarkan oleh sebuah instansi dan membahas urusan kedinasan"
+        },
+        {
+          "id": "b",
+          "text": "ditulis dengan tangan oleh kepala sekolah"
+        },
+        {
+          "id": "c",
+          "text": "ditujukan kepada teman dekat"
+        },
+        {
+          "id": "d",
+          "text": "menggunakan bahasa yang santai dan akrab"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Surat resmi (dinas) dikeluarkan oleh instansi atau lembaga dan berisi perihal kedinasan. Surat ini dikeluarkan sekolah untuk urusan sekolah."
+    },
+    {
+      "id": "amq6-bi-0002",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-008",
+      "stem": "Bagian surat yang menunjukkan pokok atau maksud surat secara singkat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "perihal"
+        },
+        {
+          "id": "b",
+          "text": "nomor"
+        },
+        {
+          "id": "c",
+          "text": "lampiran"
+        },
+        {
+          "id": "d",
+          "text": "tanggal surat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perihal berisi pokok surat secara singkat, di sini \"Undangan Pertemuan Orang Tua\"."
+    },
+    {
+      "id": "amq6-bi-0003",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-008",
+      "stem": "Salam pembuka yang digunakan dalam surat tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dengan hormat,"
+        },
+        {
+          "id": "b",
+          "text": "Hormat kami,"
+        },
+        {
+          "id": "c",
+          "text": "Kepada Yth."
+        },
+        {
+          "id": "d",
+          "text": "Atas perhatian dan kehadiran Bapak/Ibu, kami ucapkan terima kasih."
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Dengan hormat,\" adalah salam pembuka. \"Hormat kami,\" adalah salam penutup."
+    },
+    {
+      "id": "amq6-bi-0004",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan ciri bahasa surat resmi? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menggunakan bahasa baku"
+        },
+        {
+          "id": "b",
+          "text": "singkat dan jelas"
+        },
+        {
+          "id": "c",
+          "text": "tidak bertele-tele"
+        },
+        {
+          "id": "d",
+          "text": "boleh memakai bahasa gaul"
+        },
+        {
+          "id": "e",
+          "text": "menggunakan sapaan \"hai\" atau \"halo\""
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Bahasa surat resmi adalah bahasa baku yang singkat, lugas, dan tidak bertele-tele. Sapaan \"hai\" atau \"halo\" hanya cocok untuk surat pribadi kepada teman sebaya."
+    },
+    {
+      "id": "amq6-bi-0005",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap surat berikut termasuk surat resmi atau surat pribadi.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "surat undangan rapat dari kepala sekolah kepada para guru"
+        },
+        {
+          "id": "s2",
+          "text": "surat untuk sahabat yang tinggal di kota lain"
+        },
+        {
+          "id": "s3",
+          "text": "surat perjanjian jual beli tanah"
+        },
+        {
+          "id": "s4",
+          "text": "surat ucapan selamat ulang tahun untuk sepupu"
+        },
+        {
+          "id": "s5",
+          "text": "nota dinas dari kantor kecamatan"
+        }
+      ],
+      "categories": [
+        {
+          "id": "resmi",
+          "label": "Surat resmi"
+        },
+        {
+          "id": "pribadi",
+          "label": "Surat pribadi"
+        }
+      ],
+      "answer": {
+        "s1": "resmi",
+        "s2": "pribadi",
+        "s3": "resmi",
+        "s4": "pribadi",
+        "s5": "resmi"
+      },
+      "explanation": "Surat resmi dikeluarkan instansi untuk urusan kedinasan (undangan rapat, surat perjanjian, nota dinas). Surat pribadi ditulis perseorangan kepada teman atau keluarga."
+    },
+    {
+      "id": "amq6-bi-0006",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bagian berikut biasanya ada pada surat resmi, tetapi tidak perlu ada pada surat pribadi, yaitu ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "nomor surat"
+        },
+        {
+          "id": "b",
+          "text": "salam pembuka"
+        },
+        {
+          "id": "c",
+          "text": "isi surat"
+        },
+        {
+          "id": "d",
+          "text": "salam penutup"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Unsur surat pribadi: tempat dan tanggal, tujuan surat, salam pembuka, isi, salam penutup, dan identitas pengirim. Nomor surat hanya ada pada surat resmi."
+    },
+    {
+      "id": "amq6-bi-0007",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Mengapa kita tidak perlu menuliskan tanggal ketika mengirim surel (surat elektronik)?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tanggal surel sudah tercatat secara otomatis oleh sistem."
+        },
+        {
+          "id": "b",
+          "text": "Surel tidak boleh memakai tanggal."
+        },
+        {
+          "id": "c",
+          "text": "Penerima surel tidak perlu tahu kapan surel dikirim."
+        },
+        {
+          "id": "d",
+          "text": "Tanggal cukup ditulis di bagian subjek."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pada surel, tanggal sudah dituliskan secara otomatis oleh sistem, dan tujuan surat berupa alamat surel penerima."
+    },
+    {
+      "id": "amq6-bi-0008",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Nadia akan mengirim surel kepada wali kelasnya untuk menanyakan tugas. Salam pembuka yang paling tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Assalamualaikum, Ibu Guru."
+        },
+        {
+          "id": "b",
+          "text": "Hai, Bu! Apa kabar nih?"
+        },
+        {
+          "id": "c",
+          "text": "Halo, Bu Guru yang asyik!"
+        },
+        {
+          "id": "d",
+          "text": "Bu, aku mau nanya."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kepada orang yang lebih tua atau kepada guru, gunakan salam yang sopan dan formal, misalnya \"Assalamualaikum\" atau \"Dengan hormat\"."
+    },
+    {
+      "id": "amq6-bi-0009",
+      "subject": "bahasa_indonesia_smt1",
+      "domain": "surat",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Kalimat berikut yang TIDAK tepat digunakan dalam surat resmi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pokoknya Bapak/Ibu wajib datang, jangan telat, ya!"
+        },
+        {
+          "id": "b",
+          "text": "Kami mengundang Bapak/Ibu untuk hadir pada acara tersebut."
+        },
+        {
+          "id": "c",
+          "text": "Atas perhatian Bapak/Ibu, kami ucapkan terima kasih."
+        },
+        {
+          "id": "d",
+          "text": "Acara akan dilaksanakan di aula sekolah."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Surat resmi memakai bahasa baku dan sopan. Kalimat \"Pokoknya … jangan telat, ya!\" tidak baku dan terlalu santai."
+    }
+  ]
+}

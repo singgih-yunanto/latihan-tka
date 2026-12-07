@@ -1,0 +1,272 @@
+{
+  "batch": "arab1-isian-01",
+  "note": "Bahasa Arab semester 1: isian (Arabic shown, number or time typed)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-arb-0054",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nخَمْسَةٌ وَعِشْرُونَ",
+      "answer": {
+        "mode": "number",
+        "value": "25"
+      },
+      "explanation": "Lima (خَمْسَةٌ) dan dua puluh (عِشْرُونَ) = 25."
+    },
+    {
+      "id": "amq6-arb-0055",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nسَبْعَةٌ وَأَرْبَعُونَ",
+      "answer": {
+        "mode": "number",
+        "value": "47"
+      },
+      "explanation": "Tujuh dan empat puluh = 47. Satuan disebut lebih dulu."
+    },
+    {
+      "id": "amq6-arb-0056",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nثَمَانِيَةٌ وَسِتُّونَ",
+      "answer": {
+        "mode": "number",
+        "value": "68"
+      },
+      "explanation": "Delapan (ثَمَانِيَةٌ) dan enam puluh (سِتُّونَ) = 68."
+    },
+    {
+      "id": "amq6-arb-0057",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nثَلَاثُ مِائَةٍ وَخَمْسَةٌ وَأَرْبَعُونَ",
+      "answer": {
+        "mode": "number",
+        "value": "345"
+      },
+      "explanation": "Ratusan, satuan, lalu puluhan: 300 + 5 + 40 = 345."
+    },
+    {
+      "id": "amq6-arb-0058",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nخَمْسَةَ عَشَرَ أَلْفًا",
+      "answer": {
+        "mode": "number",
+        "value": "15000"
+      },
+      "explanation": "خَمْسَةَ عَشَرَ = 15, أَلْفًا = ribu: 15.000."
+    },
+    {
+      "id": "amq6-arb-0059",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tulislah lambang bilangannya dengan angka biasa.\n\nمِائَةُ أَلْفٍ",
+      "answer": {
+        "mode": "number",
+        "value": "100000"
+      },
+      "explanation": "مِائَةُ أَلْفٍ = seratus ribu = 100.000."
+    },
+    {
+      "id": "amq6-arb-0060",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tulislah angka arab ٢٠٢٥ dengan angka biasa.",
+      "answer": {
+        "mode": "number",
+        "value": "2025"
+      },
+      "explanation": "٢ = 2, ٠ = 0, ٥ = 5: ٢٠٢٥ = 2025."
+    },
+    {
+      "id": "amq6-arb-0061",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bilangan",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "rupiah",
+      "stem": "Harga sebuah baju:\n\nسِتُّونَ أَلْفَ رُوبِيَّةٍ\n\nDina membayar dengan uang 100.000 rupiah. Berapa rupiah uang kembaliannya?",
+      "answer": {
+        "mode": "number",
+        "value": "40000"
+      },
+      "explanation": "سِتُّونَ أَلْفًا = 60.000. Kembalian: 100.000 − 60.000 = 40.000 rupiah."
+    },
+    {
+      "id": "amq6-arb-0062",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Bulan berikut adalah bulan ke berapa dalam kalender Masehi?\n\nأكتوبر",
+      "answer": {
+        "mode": "number",
+        "value": "10"
+      },
+      "explanation": "أكتوبر = Oktober, bulan ke-10."
+    },
+    {
+      "id": "amq6-arb-0063",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Bulan berikut adalah bulan ke berapa dalam kalender Masehi?\n\nمارس",
+      "answer": {
+        "mode": "number",
+        "value": "3"
+      },
+      "explanation": "مارس = Maret, bulan ke-3."
+    },
+    {
+      "id": "amq6-arb-0064",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tulislah nama bulan berikut dalam bahasa Indonesia.\n\nأغسطس",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Agustus",
+          "Agustis",
+          "August"
+        ]
+      },
+      "explanation": "أغسطس = Agustus."
+    },
+    {
+      "id": "amq6-arb-0065",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Maryam berkata:\n\nوُلِدْتُ فِي الْيَوْمِ الْعَاشِرِ مِنْ مارس\n\nMaryam lahir pada tanggal berapa?",
+      "answer": {
+        "mode": "number",
+        "value": "10"
+      },
+      "explanation": "الْيَوْمُ الْعَاشِرُ = hari kesepuluh, jadi tanggal 10 Maret."
+    },
+    {
+      "id": "amq6-arb-0066",
+      "subject": "bahasa_arab_smt1",
+      "domain": "bulan_masehi",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Lengkapilah dengan nama bulan dalam bahasa Indonesia.\n\nالشَّهْرُ بَعْدَ يوليو هُوَ ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Agustus",
+          "Agustis"
+        ]
+      },
+      "explanation": "بَعْدَ = sesudah. Sesudah Juli adalah Agustus."
+    },
+    {
+      "id": "amq6-arb-0067",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tulislah jamnya dengan angka, misalnya 07.30.\n\nاَلسَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ",
+      "answer": {
+        "mode": "time",
+        "value": "04:30",
+        "clock12": true
+      },
+      "explanation": "Pukul empat lewat setengah = 04.30."
+    },
+    {
+      "id": "amq6-arb-0068",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tulislah jamnya dengan angka, misalnya 07.30.\n\nاَلسَّاعَةُ الثَّامِنَةُ وَالرُّبُعُ",
+      "answer": {
+        "mode": "time",
+        "value": "08:15",
+        "clock12": true
+      },
+      "explanation": "Pukul delapan lewat seperempat = 08.15."
+    },
+    {
+      "id": "amq6-arb-0069",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Tulislah jamnya dengan angka, misalnya 07.30.\n\nاَلسَّاعَةُ السَّابِعَةُ إِلَّا الرُّبُعَ",
+      "answer": {
+        "mode": "time",
+        "value": "06:45",
+        "clock12": true
+      },
+      "explanation": "Pukul tujuh kurang seperempat = 06.45."
+    },
+    {
+      "id": "amq6-arb-0070",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Tulislah jamnya dengan angka, misalnya 07.30.\n\nاَلسَّاعَةُ الثَّالِثَةُ إِلَّا الرُّبُعَ نَهَارًا",
+      "answer": {
+        "mode": "time",
+        "value": "02:45",
+        "clock12": true
+      },
+      "explanation": "Pukul tiga kurang seperempat siang hari = 14.45 (02.45 siang)."
+    },
+    {
+      "id": "amq6-arb-0071",
+      "subject": "bahasa_arab_smt1",
+      "domain": "jam",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Ahmad berangkat ke sekolah pada\n\nاَلسَّاعَةُ السَّادِسَةُ وَالنِّصْفُ\n\nPerjalanannya 30 menit. Pukul berapa Ahmad tiba di sekolah?",
+      "answer": {
+        "mode": "time",
+        "value": "07:00",
+        "clock12": true
+      },
+      "explanation": "06.30 + 30 menit = 07.00."
+    }
+  ]
+}
