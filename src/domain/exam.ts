@@ -20,8 +20,11 @@ import { z } from 'zod';
  * because client components use the types and label helpers.
  */
 
-export const QUESTION_TYPES = ['pg', 'pgk_multi', 'pgk_kategori'] as const;
+export const QUESTION_TYPES = ['pg', 'pgk_multi', 'pgk_kategori', 'isian'] as const;
 export type QuestionType = (typeof QUESTION_TYPES)[number];
+
+/** The formats an exam uses when its definition does not list them; isian is opt-in. */
+export const DEFAULT_QUESTION_TYPES: QuestionType[] = ['pg', 'pgk_multi', 'pgk_kategori'];
 
 export const DIFFICULTIES = ['mudah', 'sedang', 'sulit'] as const;
 export type Difficulty = (typeof DIFFICULTIES)[number];
@@ -33,6 +36,7 @@ export const QUESTION_TYPE_LABEL: Record<QuestionType, string> = {
   pg: 'Pilihan ganda',
   pgk_multi: 'PG kompleks (banyak jawaban)',
   pgk_kategori: 'PG kompleks (kategori)',
+  isian: 'Isian singkat',
 };
 
 export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
@@ -46,6 +50,7 @@ export const DEFAULT_TYPE_MIX: Record<QuestionType, number> = {
   pg: 0.7,
   pgk_multi: 0.2,
   pgk_kategori: 0.1,
+  isian: 0,
 };
 
 /** Difficulty mix used when an exam does not set its own. */
@@ -145,7 +150,7 @@ export const examDefinitionSchema = z
     /** An inactive exam keeps its results but takes no new assignments. */
     aktif: z.boolean().default(true),
     subjects: z.array(subjectSchema).min(1),
-    questionTypes: z.array(z.enum(QUESTION_TYPES)).min(1).default([...QUESTION_TYPES]),
+    questionTypes: z.array(z.enum(QUESTION_TYPES)).min(1).default([...DEFAULT_QUESTION_TYPES]),
     typeMix: mix(QUESTION_TYPES).optional(),
     difficultyMix: mix(DIFFICULTIES).optional(),
     scoring: scoringRulesSchema.default(DEFAULT_SCORING),

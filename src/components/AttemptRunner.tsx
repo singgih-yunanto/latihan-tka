@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Figure, FigureZoomButton } from './Figure';
 import { saveAnswer, setFlagged, submitAttempt } from '@/actions/attempt';
 import { emptyResponse, isAnswered, type Response } from '@/domain/question';
+import { ISIAN_MAX_LENGTH } from '@/domain/isian';
 import { formatDuration } from '@/domain/timing';
 import type { RunnerQuestion } from '@/lib/attempt';
 import { subjectBadge } from '@/lib/ui';
@@ -681,6 +682,42 @@ function QuestionInput({
             ))}
           </tbody>
         </table>
+      </div>
+    );
+  }
+
+  if (question.type === 'isian' && question.isian) {
+    const { unit, input } = question.isian;
+    return (
+      <div>
+        <label htmlFor={`isian-${question.id}`} className="mb-2 block text-sm font-medium text-muted">
+          Ketik jawabanmu.
+        </label>
+        <div className="flex items-center gap-2">
+          <input
+            id={`isian-${question.id}`}
+            type="text"
+            value={response.kind === 'isian' ? response.text : ''}
+            onChange={(event) =>
+              onChange({ kind: 'isian', text: event.target.value.slice(0, ISIAN_MAX_LENGTH) })
+            }
+            maxLength={ISIAN_MAX_LENGTH}
+            inputMode={input === 'text' ? 'text' : 'decimal'}
+            // Autocorrect would "fix" a correct transliteration such as Al-Ikhlas.
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="off"
+            spellCheck={false}
+            dir="auto"
+            className="min-w-0 flex-1 rounded-xl border border-line bg-surface px-3 py-3 text-base focus:border-brand focus:outline-none"
+          />
+          {unit ? <span className="shrink-0 font-semibold">{unit}</span> : null}
+        </div>
+        {input === 'decimal' ? (
+          <p className="mt-2 text-xs text-muted">Gunakan koma untuk desimal, misalnya 2,5.</p>
+        ) : input === 'time' ? (
+          <p className="mt-2 text-xs text-muted">Tulis jam dan menit, misalnya 7.15.</p>
+        ) : null}
       </div>
     );
   }

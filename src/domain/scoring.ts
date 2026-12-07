@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { AnswerKey, Response } from './question';
+import { gradeIsian } from './isian';
 import { DEFAULT_SCORING, type QuestionType, type ScoringRules, type Subject } from './exam';
 
 /**
@@ -10,8 +11,11 @@ import { DEFAULT_SCORING, type QuestionType, type ScoringRules, type Subject } f
  * - pgk_multi     : partial credit, (correct picked - wrong picked) / number of
  *                   keys, clamped at 0 so ticking everything gains nothing
  * - pgk_kategori  : 1/N of a point per statement placed in the right category
+ * - isian         : 1 when the typed answer matches (see isian.ts), never a
+ *                   penalty; a list answer (set mode) scores like pgk_multi
  *
- * With `partialCredit` off, pgk_multi and pgk_kategori are all-or-nothing.
+ * With `partialCredit` off, pgk_multi, pgk_kategori and isian lists are
+ * all-or-nothing.
  * Every item is worth at most 1 point, so the formats carry equal weight.
  */
 
@@ -29,6 +33,8 @@ export function scoreItem(
   answer: AnswerKey,
   response: Response | null,
   rules: ScoringRules = DEFAULT_SCORING,
+  /** isian only: the unit shown beside the box, which the student may also type. */
+  unit?: string,
 ): ItemScore {
   const pointsMax = 1;
   if (!response) return { points: 0, pointsMax, isCorrect: false };
@@ -82,6 +88,16 @@ export function scoreItem(
     }
     const points = hit / entries.length;
     return partial(points, hit === entries.length);
+  }
+
+  if (
+    type === 'isian' &&
+    answer.kind === 'isian' &&
+    response.kind === 'isian' &&
+    typeof response.text === 'string'
+  ) {
+    const result = gradeIsian(answer.spec, response.text, unit);
+    return partial(result.points, result.isCorrect);
   }
 
   // The response shape does not match the question type -- treat as unanswered.

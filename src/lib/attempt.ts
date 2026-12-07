@@ -18,6 +18,7 @@ import {
   type Subject,
 } from '@/domain/exam';
 import type { Figure } from '@/domain/figure';
+import type { IsianInput } from '@/domain/isian';
 import { purifySvg } from './svg-sanitize';
 import { applyOrder } from '@/domain/shuffle';
 import {
@@ -79,6 +80,8 @@ export type RunnerQuestion = {
   choices: RunnerChoice[] | null;
   statements: RunnerChoice[] | null;
   categories: { id: string; label: string }[] | null;
+  /** isian only: the unit beside the answer box and which keypad and hint to offer. */
+  isian: { unit: string | null; input: IsianInput } | null;
 };
 
 export type ReviewExtras = {
@@ -150,6 +153,17 @@ export function buildRunnerQuestion(
       choices: applyOrder(body.choices, optionOrder).map(toRunnerChoice),
       statements: null,
       categories: null,
+      isian: null,
+    };
+  }
+
+  if (body.kind === 'isian') {
+    return {
+      ...base,
+      choices: null,
+      statements: null,
+      categories: null,
+      isian: { unit: body.unit ?? null, input: body.input },
     };
   }
 
@@ -159,6 +173,7 @@ export function buildRunnerQuestion(
     // For pgk_kategori it is the statement order that was shuffled.
     statements: applyOrder(body.statements, optionOrder).map(toRunnerChoice),
     categories: body.categories,
+    isian: null,
   };
 }
 

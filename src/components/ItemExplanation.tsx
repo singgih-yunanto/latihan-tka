@@ -1,7 +1,8 @@
 import { Figure } from '@/components/Figure';
 import { ReportQuestionButton } from '@/components/ReportQuestionButton';
 import type { ReviewExtras, RunnerQuestion } from '@/lib/attempt';
-import type { AnswerKey, Response } from '@/domain/question';
+import { isAnswered, type AnswerKey, type Response } from '@/domain/question';
+import { gradeIsian, isianKeyText } from '@/domain/isian';
 import { subjectBadge } from '@/lib/ui';
 
 /**
@@ -54,7 +55,7 @@ export function ItemExplanation({
         >
           {question.subjectLabel}
         </span>
-        {!response ? (
+        {!response || !isAnswered(response) ? (
           <span className="rounded-md bg-surface2 px-2 py-0.5 text-xs text-muted">Tidak dijawab</span>
         ) : null}
         {points !== undefined && points !== null ? (
@@ -166,6 +167,16 @@ export function ItemExplanation({
         </div>
       ) : null}
 
+      {extra?.answer.kind === 'isian' ? (
+        <IsianReview
+          answer={extra.answer}
+          response={response}
+          unit={question.isian?.unit ?? undefined}
+          points={points}
+          pickedLabel={pickedLabel}
+        />
+      ) : null}
+
       {extra ? (
         <div className="mt-4 rounded-xl bg-brandsoft p-4">
           <p className="mb-2 text-xs font-bold uppercase tracking-wide text-brand">Pembahasan</p>
@@ -185,5 +196,45 @@ export function ItemExplanation({
 
       <ReportQuestionButton attemptId={attemptId} questionId={question.id} />
     </li>
+  );
+}
+
+/** A typed answer next to its key. Green when it earned the full point. */
+function IsianReview({
+  answer,
+  response,
+  unit,
+  points,
+  pickedLabel,
+}: {
+  answer: Extract<AnswerKey, { kind: 'isian' }>;
+  response: Response | undefined;
+  unit?: string;
+  points?: number | null;
+  pickedLabel: string;
+}) {
+  const typed = response?.kind === 'isian' ? response.text.trim() : '';
+  // The stored points decide once graded; before that, grade on the spot.
+  const benar =
+    points !== undefined && points !== null ? points >= 1 : gradeIsian(answer.spec, typed, unit).isCorrect;
+  const tone = typed ? (benar ? 'border-ok bg-oksoft' : 'border-bad bg-badsoft') : 'border-line';
+  // Show the unit after a bare number, as the student saw it beside the box.
+  const withUnit =
+    unit && answer.spec.mode === 'number' && !typed.toLowerCase().endsWith(unit.toLowerCase())
+      ? `${typed} ${unit}`
+      : typed;
+  return (
+    <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
+      <div className={`rounded-xl border p-3 ${tone}`}>
+        <dt className="text-xs font-semibold text-muted">{pickedLabel}</dt>
+        <dd dir="auto" className="mt-1 font-semibold break-words">
+          {typed ? withUnit : '-'}
+        </dd>
+      </div>
+      <div className="rounded-xl border border-ok bg-oksoft p-3">
+        <dt className="text-xs font-semibold text-muted">Kunci</dt>
+        <dd dir="auto" className="mt-1 font-semibold break-words text-ok">{isianKeyText(answer.spec, unit)}</dd>
+      </div>
+    </dl>
   );
 }

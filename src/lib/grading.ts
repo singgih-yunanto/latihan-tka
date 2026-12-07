@@ -88,7 +88,13 @@ export function gradeAndClose(attemptId: number): GradeOutcome | null {
       const item = effectiveItem(row, snapshots[questionId]);
       const response = responseById.get(questionId) ?? null;
       const result = item.answer
-        ? scoreItem(item.type, item.answer, response, rules)
+        ? scoreItem(
+            item.type,
+            item.answer,
+            response,
+            rules,
+            item.body?.kind === 'isian' ? item.body.unit : undefined,
+          )
         : { points: 0, pointsMax: 1, isCorrect: false };
 
       scored.push({

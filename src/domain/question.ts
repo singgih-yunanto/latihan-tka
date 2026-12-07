@@ -1,6 +1,15 @@
 import { z } from 'zod';
 import { figureSchema, type Figure } from './figure';
 import {
+  ISIAN_INPUTS,
+  ISIAN_MAX_LENGTH,
+  isianInputFor,
+  isianSpecIssues,
+  isianSpecSchema,
+  type IsianInput,
+  type IsianSpec,
+} from './isian';
+import {
   DIFFICULTIES,
   QUESTION_TYPES,
   subjectSpec,
@@ -46,19 +55,24 @@ export type Category = z.infer<typeof categorySchema>;
 /** Contents of options_json -- the shape depends on the question type. */
 export type QuestionBody =
   | { kind: 'choices'; choices: Choice[] }
-  | { kind: 'kategori'; statements: Statement[]; categories: Category[] };
+  | { kind: 'kategori'; statements: Statement[]; categories: Category[] }
+  /** A typed answer: the unit shown beside the box, and which keypad and hint to offer. */
+  | { kind: 'isian'; unit?: string; input: IsianInput };
 
 /** Contents of answer_json -- the answer key. */
 export type AnswerKey =
   | { kind: 'single'; correct: string }
   | { kind: 'multi'; correct: string[] }
-  | { kind: 'kategori'; correct: Record<string, string> };
+  | { kind: 'kategori'; correct: Record<string, string> }
+  | { kind: 'isian'; spec: IsianSpec };
 
 /** A student's response. */
 export type Response =
   | { kind: 'single'; choice: string | null }
   | { kind: 'multi'; choices: string[] }
-  | { kind: 'kategori'; picks: Record<string, string> };
+  | { kind: 'kategori'; picks: Record<string, string> }
+  /** The text exactly as typed; normalisation happens only when grading. */
+  | { kind: 'isian'; text: string };
 
 /**
  * Runtime shapes for the three JSON types above.
@@ -77,12 +91,14 @@ export const responseSchema: z.ZodType<Response> = z.discriminatedUnion('kind', 
     kind: z.literal('kategori'),
     picks: z.record(optionId, optionId).refine((r) => Object.keys(r).length <= 26, 'too many picks'),
   }),
+  z.object({ kind: z.literal('isian'), text: z.string().max(ISIAN_MAX_LENGTH) }),
 ]);
 
 export const answerKeySchema: z.ZodType<AnswerKey> = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('single'), correct: z.string() }),
   z.object({ kind: z.literal('multi'), correct: z.array(z.string()) }),
   z.object({ kind: z.literal('kategori'), correct: z.record(z.string(), z.string()) }),
+  z.object({ kind: z.literal('isian'), spec: isianSpecSchema }),
 ]);
 
 const choiceListSchema = z.array(
@@ -96,6 +112,7 @@ export const questionBodySchema = z.discriminatedUnion('kind', [
     statements: choiceListSchema,
     categories: z.array(z.object({ id: z.string(), label: z.string() })),
   }),
+  z.object({ kind: z.literal('isian'), unit: z.string().max(20).optional(), input: z.enum(ISIAN_INPUTS) }),
 ]) as unknown as z.ZodType<QuestionBody>;
 
 /** Parse a JSON column against a schema; null when unreadable or malformed. */
@@ -128,6 +145,8 @@ export function emptyResponse(type: QuestionType): Response {
       return { kind: 'multi', choices: [] };
     case 'pgk_kategori':
       return { kind: 'kategori', picks: {} };
+    case 'isian':
+      return { kind: 'isian', text: '' };
   }
 }
 
@@ -139,6 +158,8 @@ export function isAnswered(response: Response): boolean {
       return response.choices.length > 0;
     case 'kategori':
       return Object.keys(response.picks).length > 0;
+    case 'isian':
+      return response.text.trim().length > 0;
   }
 }
 
@@ -209,13 +230,30 @@ export const bankQuestionSchema = z
     choices: z.array(choiceSchema).optional(),
     statements: z.array(statementSchema).optional(),
     categories: z.array(categorySchema).optional(),
-    answer: z.union([z.string(), z.array(z.string()), z.record(z.string())]),
+    /** isian only: a unit shown beside the answer box, e.g. "mL" or "cm³". */
+    unit: z.string().min(1).max(20).optional(),
+    answer: z.union([z.string(), z.array(z.string()), isianSpecSchema, z.record(z.string())]),
     explanation: z.string().min(5),
     explanationFigure: figureSchema.optional(),
   })
   .superRefine((q, ctx) => {
     const fail = (message: string, path: (string | number)[] = []) =>
       ctx.addIssue({ code: z.ZodIssueCode.custom, message, path });
+
+    if (q.type === 'isian') {
+      if (q.choices || q.statements || q.categories) {
+        fail('an isian item has no choices, statements or categories');
+      }
+      const spec = isianSpecSchema.safeParse(q.answer);
+      if (!spec.success) {
+        fail('an isian answer must be {mode: number|time|text|set, ...}; see docs/EXAMS.md', ['answer']);
+        return;
+      }
+      if (q.unit && spec.data.mode !== 'number') fail('unit is only for a number answer', ['unit']);
+      for (const issue of isianSpecIssues(spec.data, q.unit)) fail(issue, ['answer']);
+      return;
+    }
+    if (q.unit) fail('unit is only for isian items', ['unit']);
 
     if (q.type === 'pgk_kategori') {
       if (!q.statements || q.statements.length < 2) {
@@ -337,6 +375,14 @@ export type BankFile = z.infer<typeof bankFileSchema>;
 
 /** Split a bank item into body plus key for storage in the database. */
 export function splitQuestion(q: BankQuestion): { body: QuestionBody; answer: AnswerKey } {
+  if (q.type === 'isian') {
+    const spec = q.answer as IsianSpec;
+    const input = isianInputFor(spec);
+    return {
+      body: q.unit ? { kind: 'isian', unit: q.unit, input } : { kind: 'isian', input },
+      answer: { kind: 'isian', spec },
+    };
+  }
   if (q.type === 'pgk_kategori') {
     return {
       body: { kind: 'kategori', statements: q.statements!, categories: q.categories! },
@@ -357,6 +403,7 @@ export function splitQuestion(q: BankQuestion): { body: QuestionBody; answer: An
 
 /** The ids whose order gets shuffled for a given item. */
 export function shufflableIds(body: QuestionBody): string[] {
+  if (body.kind === 'isian') return [];
   return body.kind === 'choices'
     ? body.choices.map((c) => c.id)
     : body.statements.map((s) => s.id);

@@ -8,6 +8,7 @@ import { displayScore, parseBreakdown } from '@/domain/scoring';
 import { humanizeDuration } from '@/domain/timing';
 import { STATUS_LABEL, formatDateTime, scoreTone } from '@/lib/ui';
 import { isAnswered, type AnswerKey, type Response } from '@/domain/question';
+import { gradeIsian, isianKeyText } from '@/domain/isian';
 
 /**
  * One student's finished work, item by item.
@@ -21,19 +22,32 @@ function ringkasJawaban(
   response: Response | undefined,
   answer: AnswerKey | undefined,
   labelOf: (id: string) => string,
-): { murid: string; kunci: string } {
-  if (!answer) return { murid: '-', kunci: '-' };
+  unit?: string,
+): { murid: string; kunci: string; cocok: boolean } {
+  if (!answer) return { murid: '-', kunci: '-', cocok: false };
+
+  if (answer.kind === 'isian') {
+    const text = response?.kind === 'isian' ? response.text.trim() : '';
+    return {
+      murid: text || '-',
+      kunci: isianKeyText(answer.spec, unit),
+      cocok: gradeIsian(answer.spec, text, unit).isCorrect,
+    };
+  }
 
   if (answer.kind === 'single') {
     const murid = response?.kind === 'single' && response.choice ? labelOf(response.choice) : '-';
-    return { murid, kunci: labelOf(answer.correct) };
+    const kunci = labelOf(answer.correct);
+    return { murid, kunci, cocok: murid === kunci };
   }
   if (answer.kind === 'multi') {
+    // Sorted by letter: a pick order or key order of D, C, A must read (and
+    // compare) the same as A, C, D.
+    const letters = (ids: string[]) => ids.map(labelOf).sort().join(', ');
     const murid =
-      response?.kind === 'multi' && response.choices.length
-        ? response.choices.map(labelOf).join(', ')
-        : '-';
-    return { murid, kunci: answer.correct.map(labelOf).join(', ') };
+      response?.kind === 'multi' && response.choices.length ? letters(response.choices) : '-';
+    const kunci = letters(answer.correct);
+    return { murid, kunci, cocok: murid === kunci };
   }
   const picks = response?.kind === 'kategori' ? response.picks : {};
   const murid = Object.keys(answer.correct)
@@ -42,7 +56,7 @@ function ringkasJawaban(
   const kunci = Object.entries(answer.correct)
     .map(([sid, cid]) => `${sid}:${cid}`)
     .join(' ');
-  return { murid, kunci };
+  return { murid, kunci, cocok: murid === kunci };
 }
 
 type Props = {
@@ -231,13 +245,14 @@ export async function AttemptReview({ attemptId, basePath, canReset = true, erro
                 const index = list.findIndex((item) => item.id === id);
                 return index >= 0 ? String.fromCharCode(65 + index) : id;
               };
-              const { murid, kunci } = ringkasJawaban(
+              const { murid, kunci, cocok } = ringkasJawaban(
                 view.responses[question.id],
                 extra?.answer,
                 labelOf,
+                question.isian?.unit ?? undefined,
               );
               const poin = view.points[question.id];
-              const tepat = poin !== undefined && poin !== null ? poin >= 1 : murid !== '-' && murid === kunci;
+              const tepat = poin !== undefined && poin !== null ? poin >= 1 : murid !== '-' && cocok;
 
               return (
                 <tr key={question.id} className="border-b border-line align-top last:border-0">
