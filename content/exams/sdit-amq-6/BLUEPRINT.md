@@ -19,6 +19,8 @@ practising for; the ranking board covers the whole year.
 | `basa_sunda_smt1` | Basa Sunda · Semester 1 | `riwayat_hirup` Pelajaran 1 (25), `aksara_sunda` Pelajaran 2 (25) |
 | `pai_smt1` | PAI · Semester 1 | `haji_umrah` (20), `asmaul_husna` (18), `adab_makan_minum` (12) |
 | `bahasa_arab_smt1` | Bahasa Arab · Semester 1 | `bilangan` Pelajaran 1 (20), `bulan_masehi` Pelajaran 2 (15), `jam` Pelajaran 3 (15) |
+| `english_smt1` | English · Semester 1 | `unit1_environment` … `unit5_vacation` (10 each) |
+| `pjok_smt1` | PJOK · Semester 1 | `bola_voli` (17), `bola_basket` (16), `kasti` (17) |
 | `bahasa_indonesia_smt1` | Bahasa Indonesia · Semester 1 | `surat` (6), `cerpen` (7), `wawancara` (6), `fakta_opini` (6), `sinonim_antonim` (7, with ungkapan and peribahasa), `kalimat_langsung` (6), `majas` (6), `pidato` (6) |
 
 A real SAS paper is about **25 items in 60 minutes** per subject (144 s per
@@ -39,6 +41,15 @@ in your own wording; never copy an exercise.
 
 | Bahasa Arab | *Belajar Bahasa Arab Terpadu 6* | Pelajaran 1 bilangan 11–100.000 (21–99 read satuan + puluhan; 100–999 ratusan + satuan + puluhan; angka arab ٠–٩), Pelajaran 2 nama bulan Masehi (يناير … ديسمبر, قبل/بعد, ordinal dates), Pelajaran 3 jam (تَمَامًا, وَالرُّبُعُ, وَالنِّصْفُ, إِلَّا الرُّبُعَ) |
 
+| English | The class coursebook (Units 1–9; its scope-and-sequence pages list each unit's vocabulary, structures and reading) | Unit 1 Our Environment (too much / too many / not enough, could), Unit 2 The Future (will), Unit 3 Great Ideas from the Past (past passive), Unit 4 A School Competition (present perfect: have you ever / never), Unit 5 What a Vacation! (more + adjective, as … as) |
+| PJOK | *Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas VI* | Bab 2 Permainan Net (bola voli), Bab 3 Permainan Lapangan (kasti). Bola basket is not in this book; at the user's request its items follow standard SD material (dribbling, chest/bounce/overhead pass, shooting, lay-up, pivot, traveling, double dribble, scoring). Voli and kasti items add the standard basic rules (players per team, touches per side). |
+
+English items are written in English; the passages (a letter, predictions, an
+interview, a travel blog) are new. `eng1-workbook-01.json` follows the class
+workbook's exercise styles: read and circle, word-box cloze, "read and correct
+the word in bold" (typed), and yes/no judgements on comparatives. Mark the word
+to correct in **bold**: the renderer escapes HTML, so `<u>` would show as text.
+
 Where the module's own answer key is doubtful, leave the point out rather than
 copy it. For example, its key calls "bagai kapas dibanting angin" personifikasi,
 though "bagai" makes it a perumpamaan.
@@ -46,7 +57,8 @@ though "bagai" makes it a perumpamaan.
 ## 3. Writing rules
 
 - **Ids:** `amq6-sun-0001…` for Basa Sunda, `amq6-pai-0001…` for PAI,
-  `amq6-bi-0001…` for Bahasa Indonesia, `amq6-arb-0001…` for Bahasa Arab;
+  `amq6-bi-0001…` for Bahasa Indonesia, `amq6-arb-0001…` for Bahasa Arab,
+  `amq6-eng-0001…` for English, `amq6-pjk-0001…` for PJOK;
   stimuli `amq6-stim-001…`. Ids are unique across every exam in the app.
 - **Batch files:** `sunda1-<strand>-NN.json`, `pai1-<strand>-NN.json`,
   `bi1-<strand>-NN.json`, `arab1-<strand>-NN.json`.

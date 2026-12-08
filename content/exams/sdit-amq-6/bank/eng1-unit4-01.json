@@ -1,0 +1,343 @@
+{
+  "batch": "eng1-unit4-01",
+  "note": "English semester 1, Unit 4 A School Competition: sports events, present perfect for experiences",
+  "stimuli": [
+    {
+      "id": "amq6-stim-016",
+      "subject": "english_smt1",
+      "title": "Interview with a Sports Captain",
+      "textType": "interview",
+      "body": "Reporter: Have you ever taken part in a competition, Dimas?\n\nDimas: Yes, I have. I have taken part in our school sports day three times.\n\nReporter: Have you ever won a prize?\n\nDimas: Yes, I have won two prizes for the long jump. But I have never won the relay. Our team always comes second!\n\nReporter: Have you ever run a marathon?\n\nDimas: No, I have never run a marathon. It is too long for me. Maybe I will try when I am older.",
+      "source": "Written for practice, following the topics of the class coursebook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0034",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-016",
+      "stem": "How many times has Dimas taken part in the school sports day?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "three times"
+        },
+        {
+          "id": "b",
+          "text": "twice"
+        },
+        {
+          "id": "c",
+          "text": "once"
+        },
+        {
+          "id": "d",
+          "text": "never"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"I have taken part in our school sports day three times.\""
+    },
+    {
+      "id": "amq6-eng-0035",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-016",
+      "stem": "Which event has Dimas won a prize for?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "the long jump"
+        },
+        {
+          "id": "b",
+          "text": "the relay"
+        },
+        {
+          "id": "c",
+          "text": "the marathon"
+        },
+        {
+          "id": "d",
+          "text": "the high jump"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"I have won two prizes for the long jump.\""
+    },
+    {
+      "id": "amq6-eng-0036",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-016",
+      "stem": "Read the interview again. Are these sentences true or false?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Dimas has never won the relay."
+        },
+        {
+          "id": "s2",
+          "text": "Dimas has run a marathon."
+        },
+        {
+          "id": "s3",
+          "text": "Dimas has won two prizes."
+        }
+      ],
+      "categories": [
+        {
+          "id": "true",
+          "label": "True"
+        },
+        {
+          "id": "false",
+          "label": "False"
+        }
+      ],
+      "answer": {
+        "s1": "true",
+        "s2": "false",
+        "s3": "true"
+      },
+      "explanation": "Dimas has never won the relay or run a marathon, and he has won two prizes for the long jump."
+    },
+    {
+      "id": "amq6-eng-0037",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "____ you ever played field hockey?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Have"
+        },
+        {
+          "id": "b",
+          "text": "Did"
+        },
+        {
+          "id": "c",
+          "text": "Are"
+        },
+        {
+          "id": "d",
+          "text": "Were"
+        }
+      ],
+      "answer": "a",
+      "explanation": "We ask about past experiences with \"Have you ever + past participle?\""
+    },
+    {
+      "id": "amq6-eng-0038",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Have you ever won a prize? — No, I ____ won a prize.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "have never"
+        },
+        {
+          "id": "b",
+          "text": "never have"
+        },
+        {
+          "id": "c",
+          "text": "did never"
+        },
+        {
+          "id": "d",
+          "text": "has never"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Present perfect negative of experience: \"I have never won a prize.\""
+    },
+    {
+      "id": "amq6-eng-0039",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "She ____ part in a competition twice.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "has taken"
+        },
+        {
+          "id": "b",
+          "text": "have taken"
+        },
+        {
+          "id": "c",
+          "text": "has take"
+        },
+        {
+          "id": "d",
+          "text": "taking"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Third person singular: has + past participle (taken)."
+    },
+    {
+      "id": "amq6-eng-0040",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "In this event, athletes throw a heavy metal ball as far as they can. It is the ____.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "shot put"
+        },
+        {
+          "id": "b",
+          "text": "pole vault"
+        },
+        {
+          "id": "c",
+          "text": "relay"
+        },
+        {
+          "id": "d",
+          "text": "javelin"
+        }
+      ],
+      "answer": "a",
+      "explanation": "In the shot put, athletes throw a heavy ball. In the javelin, they throw a long spear."
+    },
+    {
+      "id": "amq6-eng-0041",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "In a ____, four runners in a team run one after another.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "relay"
+        },
+        {
+          "id": "b",
+          "text": "marathon"
+        },
+        {
+          "id": "c",
+          "text": "high jump"
+        },
+        {
+          "id": "d",
+          "text": "tie"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A relay is a team race where runners take turns."
+    },
+    {
+      "id": "amq6-eng-0042",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Which are sports events from the unit? Choose all the correct answers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "badminton"
+        },
+        {
+          "id": "b",
+          "text": "handball"
+        },
+        {
+          "id": "c",
+          "text": "pole vault"
+        },
+        {
+          "id": "d",
+          "text": "snorkeling"
+        },
+        {
+          "id": "e",
+          "text": "whale watching"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Snorkeling and whale watching are vacation activities, not sports events."
+    },
+    {
+      "id": "amq6-eng-0043",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Two runners finish a race at exactly the same time. They ____ the race.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tie"
+        },
+        {
+          "id": "b",
+          "text": "lose"
+        },
+        {
+          "id": "c",
+          "text": "win a prize in"
+        },
+        {
+          "id": "d",
+          "text": "run the hurdles in"
+        }
+      ],
+      "answer": "a",
+      "explanation": "When two runners finish at the same time, they tie the race."
+    },
+    {
+      "id": "amq6-eng-0044",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Write the past participle of \"win\" (one word): \"I have ____ a medal.\"",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "won"
+        ]
+      },
+      "explanation": "win – won – won."
+    }
+  ]
+}

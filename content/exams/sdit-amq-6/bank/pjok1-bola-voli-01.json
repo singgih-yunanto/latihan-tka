@@ -1,0 +1,490 @@
+{
+  "batch": "pjok1-bola-voli-01",
+  "note": "PJOK semester 1: permainan bola voli (passing, servis, modifikasi)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-pjk-0001",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Gerak dasar passing dalam permainan bola voli dapat dilakukan dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "atas dan bawah"
+        },
+        {
+          "id": "b",
+          "text": "samping kiri saja"
+        },
+        {
+          "id": "c",
+          "text": "belakang badan"
+        },
+        {
+          "id": "d",
+          "text": "atas kepala dengan satu kaki"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Passing dapat dilakukan dari atas atau dari bawah, bergantung pada kondisi permainan di lapangan."
+    },
+    {
+      "id": "amq6-pjk-0002",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Servis atas dalam permainan bola voli akan menghasilkan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tekanan bola yang lebih keras ke lapangan lawan"
+        },
+        {
+          "id": "b",
+          "text": "bola yang pelan dan melambung"
+        },
+        {
+          "id": "c",
+          "text": "bola yang tidak melewati net"
+        },
+        {
+          "id": "d",
+          "text": "bola yang selalu keluar lapangan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Servis atas menghasilkan tekanan bola yang lebih keras ke lapangan lawan, sehingga lebih sulit diterima."
+    },
+    {
+      "id": "amq6-pjk-0003",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Mengapa bola hasil servis bawah lebih mudah diterima lawan?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Karena bola yang dihasilkan pelan dan melambung."
+        },
+        {
+          "id": "b",
+          "text": "Karena bola dipukul sangat keras."
+        },
+        {
+          "id": "c",
+          "text": "Karena bola dipukul dengan kaki."
+        },
+        {
+          "id": "d",
+          "text": "Karena bola tidak melewati net."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Servis bawah menghasilkan pantulan bola yang pelan dan melambung, sehingga lebih mudah diterima."
+    },
+    {
+      "id": "amq6-pjk-0004",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Agar bola servis sulit diterima lawan, sebaiknya pemain melakukan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "servis atas"
+        },
+        {
+          "id": "b",
+          "text": "servis bawah"
+        },
+        {
+          "id": "c",
+          "text": "passing bawah"
+        },
+        {
+          "id": "d",
+          "text": "passing atas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Servis atas menghasilkan tekanan bola yang lebih keras, sehingga lebih sulit diterima lawan."
+    },
+    {
+      "id": "amq6-pjk-0005",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Latihan passing dengan rintangan net bertujuan untuk melatih ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memperkirakan tinggi bola agar dapat melewati net"
+        },
+        {
+          "id": "b",
+          "text": "kecepatan berlari mengelilingi lapangan"
+        },
+        {
+          "id": "c",
+          "text": "kekuatan menendang bola"
+        },
+        {
+          "id": "d",
+          "text": "kemampuan melempar bola ke ring"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola yang di-passing ke lapangan lawan harus melewati net, jadi latihan ini melatih memperkirakan tinggi bola."
+    },
+    {
+      "id": "amq6-pjk-0006",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pada permainan bola voli yang dimodifikasi, bola yang digunakan lebih ringan (misalnya bola plastik). Tujuannya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "agar tangan tidak sakit ketika terkena bola"
+        },
+        {
+          "id": "b",
+          "text": "agar bola tidak bisa dipukul"
+        },
+        {
+          "id": "c",
+          "text": "agar permainan cepat selesai"
+        },
+        {
+          "id": "d",
+          "text": "agar bola mudah keluar lapangan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola yang lebih ringan dipakai agar tangan tidak sakit terkena bola."
+    },
+    {
+      "id": "amq6-pjk-0007",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada permainan bola voli modifikasi, setiap tim terdiri atas tiga orang. Tujuannya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "agar setiap pemain lebih banyak bergerak"
+        },
+        {
+          "id": "b",
+          "text": "agar pemain lebih cepat lelah"
+        },
+        {
+          "id": "c",
+          "text": "agar permainan tidak memerlukan net"
+        },
+        {
+          "id": "d",
+          "text": "agar hanya satu pemain yang memukul bola"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dengan pemain yang lebih sedikit, setiap anak mendapat lebih banyak kesempatan bergerak."
+    },
+    {
+      "id": "amq6-pjk-0008",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang dapat dimodifikasi dalam permainan bola voli? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bola yang lebih ringan"
+        },
+        {
+          "id": "b",
+          "text": "lapangan yang lebih kecil"
+        },
+        {
+          "id": "c",
+          "text": "jumlah pemain setiap tim"
+        },
+        {
+          "id": "d",
+          "text": "bola diganti dengan bola kasti dan pemukul kayu"
+        },
+        {
+          "id": "e",
+          "text": "permainan dilakukan tanpa aturan"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Bola, ukuran lapangan, dan jumlah pemain boleh dimodifikasi, tetapi permainan tetap bola voli dan tetap punya aturan."
+    },
+    {
+      "id": "amq6-pjk-0009",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Latihan servis tanpa rintangan net bermanfaat untuk melatih .... Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kekuatan otot tangan"
+        },
+        {
+          "id": "b",
+          "text": "ketangkasan tubuh"
+        },
+        {
+          "id": "c",
+          "text": "kemandirian dan tanggung jawab"
+        },
+        {
+          "id": "d",
+          "text": "kemampuan berenang"
+        },
+        {
+          "id": "e",
+          "text": "kecepatan membaca"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Menurut buku, latihan servis melatih kekuatan otot tangan, ketangkasan tubuh, kemandirian, dan tanggung jawab."
+    },
+    {
+      "id": "amq6-pjk-0010",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Dalam pertandingan bola voli resmi, satu regu terdiri atas ... pemain di lapangan.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Satu regu bola voli bermain dengan 6 pemain di lapangan."
+    },
+    {
+      "id": "amq6-pjk-0011",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada passing bawah, bola dikenai dengan bagian ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lengan bawah yang dirapatkan dan diluruskan"
+        },
+        {
+          "id": "b",
+          "text": "telapak kaki"
+        },
+        {
+          "id": "c",
+          "text": "jari-jari tangan di atas dahi"
+        },
+        {
+          "id": "d",
+          "text": "kepala"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Passing bawah dilakukan dengan kedua lengan bawah yang dirapatkan dan diluruskan."
+    },
+    {
+      "id": "amq6-pjk-0012",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada passing atas, bola dikenai dengan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jari-jari kedua tangan"
+        },
+        {
+          "id": "b",
+          "text": "lengan bawah"
+        },
+        {
+          "id": "c",
+          "text": "siku"
+        },
+        {
+          "id": "d",
+          "text": "telapak kaki"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Passing atas dilakukan dengan jari-jari kedua tangan di atas dahi."
+    },
+    {
+      "id": "amq6-pjk-0013",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pukulan keras dari atas net yang diarahkan tajam ke lapangan lawan disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "smash"
+        },
+        {
+          "id": "b",
+          "text": "servis bawah"
+        },
+        {
+          "id": "c",
+          "text": "passing bawah"
+        },
+        {
+          "id": "d",
+          "text": "blok"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Smash adalah pukulan keras menukik ke lapangan lawan."
+    },
+    {
+      "id": "amq6-pjk-0014",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan gerak dasar yang paling tepat untuk setiap keadaan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Bola datang rendah, di bawah dada."
+        },
+        {
+          "id": "s2",
+          "text": "Bola datang tinggi, di atas kepala."
+        },
+        {
+          "id": "s3",
+          "text": "Pemain memulai permainan dari belakang garis lapangan."
+        }
+      ],
+      "categories": [
+        {
+          "id": "bawah",
+          "label": "Passing bawah"
+        },
+        {
+          "id": "atas",
+          "label": "Passing atas"
+        },
+        {
+          "id": "servis",
+          "label": "Servis"
+        }
+      ],
+      "answer": {
+        "s1": "bawah",
+        "s2": "atas",
+        "s3": "servis"
+      },
+      "explanation": "Bola rendah diterima dengan passing bawah; bola tinggi dengan passing atas; permainan dimulai dengan servis."
+    },
+    {
+      "id": "amq6-pjk-0015",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Dalam permainan bola voli, bola dipukul melewati ... yang terbentang di tengah lapangan.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "net",
+          "jaring"
+        ]
+      },
+      "explanation": "Bola voli dimainkan melewati net di tengah lapangan."
+    },
+    {
+      "id": "amq6-pjk-0016",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "meter",
+      "stem": "Dalam latihan passing tanpa rintangan net di buku, kedua pemain berdiri berpasangan dengan jarak ... meter.",
+      "answer": {
+        "mode": "number",
+        "value": "3"
+      },
+      "explanation": "Pemain berdiri berpasangan dengan jarak 3 meter."
+    },
+    {
+      "id": "amq6-pjk-0017",
+      "subject": "pjok_smt1",
+      "domain": "bola_voli",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "kali",
+      "stem": "Dalam satu regu, bola boleh disentuh paling banyak ... kali sebelum dikembalikan ke lapangan lawan.",
+      "answer": {
+        "mode": "number",
+        "value": "3"
+      },
+      "explanation": "Satu regu boleh memainkan bola paling banyak tiga kali sebelum menyeberangkannya."
+    }
+  ]
+}

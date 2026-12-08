@@ -1,0 +1,331 @@
+{
+  "batch": "eng1-workbook-01",
+  "note": "English semester 1, Units 1-5 in the class workbook's exercise styles",
+  "stimuli": [
+    {
+      "id": "amq6-stim-018",
+      "subject": "english_smt1",
+      "title": "Our Invention Posters",
+      "textType": "word-box cloze",
+      "body": "Words: **invented · was · by · in**\n\nOur class made posters about inventions. Mira's poster is about the compass. The compass was (1) ____ in ancient China. Bima's poster is about the elevator. The first safe elevator (2) ____ invented (3) ____ Elisha Otis (4) ____ 1852.",
+      "source": "Written for practice, in the style of the class workbook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0056",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Read and circle the correct words.\n\nThere is too much / too many noise in the park.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "too much"
+        },
+        {
+          "id": "b",
+          "text": "too many"
+        },
+        {
+          "id": "c",
+          "text": "a lot many"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Noise\" is uncountable, so: too much noise."
+    },
+    {
+      "id": "amq6-eng-0057",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Read and circle the correct words.\n\nThere is / There are not enough clean air in big cities.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "There is"
+        },
+        {
+          "id": "b",
+          "text": "There are"
+        },
+        {
+          "id": "c",
+          "text": "There be"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Clean air\" is uncountable, so: There is not enough clean air."
+    },
+    {
+      "id": "amq6-eng-0058",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nThere are too **much** traffic jams in town.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "many"
+        ]
+      },
+      "explanation": "\"Traffic jams\" is plural and countable, so: too many."
+    },
+    {
+      "id": "amq6-eng-0059",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nThere **are** too much litter on the beach.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "is"
+        ]
+      },
+      "explanation": "\"Litter\" is uncountable, so: There is too much litter."
+    },
+    {
+      "id": "amq6-eng-0060",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nIn the future, we will **lived** in very tall towers.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "live"
+        ]
+      },
+      "explanation": "After \"will\" we use the base form: will live."
+    },
+    {
+      "id": "amq6-eng-0061",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Read and circle the correct words.\n\nWill we fly drones to school? — No, we won't / No, we don't.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "No, we won't."
+        },
+        {
+          "id": "b",
+          "text": "No, we don't."
+        },
+        {
+          "id": "c",
+          "text": "No, we aren't."
+        }
+      ],
+      "answer": "a",
+      "explanation": "A question with \"will\" is answered with will / won't."
+    },
+    {
+      "id": "amq6-eng-0062",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stimulusId": "amq6-stim-018",
+      "stem": "Read the text. Which word from the box goes in blank (1)?",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "invented"
+        ]
+      },
+      "explanation": "The compass was invented in ancient China."
+    },
+    {
+      "id": "amq6-eng-0063",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stimulusId": "amq6-stim-018",
+      "stem": "Read the text. Which word from the box goes in blank (2)?",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "was"
+        ]
+      },
+      "explanation": "Past passive: The first safe elevator was invented."
+    },
+    {
+      "id": "amq6-eng-0064",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stimulusId": "amq6-stim-018",
+      "stem": "Read the text. Which word from the box goes in blank (3)?",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "by"
+        ]
+      },
+      "explanation": "\"By\" tells who did it: invented by Elisha Otis."
+    },
+    {
+      "id": "amq6-eng-0065",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stimulusId": "amq6-stim-018",
+      "stem": "Read the text. Which word from the box goes in blank (4)?",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "in"
+        ]
+      },
+      "explanation": "We use \"in\" before a year: in 1852."
+    },
+    {
+      "id": "amq6-eng-0066",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nI **haven't** never run the hurdles.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "have"
+        ]
+      },
+      "explanation": "\"Never\" is already negative: I have never run the hurdles."
+    },
+    {
+      "id": "amq6-eng-0067",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nShe has never **loses** the long jump.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "lost"
+        ]
+      },
+      "explanation": "Present perfect uses the past participle: has never lost."
+    },
+    {
+      "id": "amq6-eng-0068",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nThey have **competing** in a race.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "competed"
+        ]
+      },
+      "explanation": "have + past participle: They have competed in a race."
+    },
+    {
+      "id": "amq6-eng-0069",
+      "subject": "english_smt1",
+      "domain": "unit4_competition",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nHe **did** won a prize.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "has"
+        ]
+      },
+      "explanation": "Present perfect: He has won a prize."
+    },
+    {
+      "id": "amq6-eng-0070",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Read the information. Then answer Yes or No for each sentence.\n\nFrom Jakarta to Bali: a jet takes 2 hours; a ferry and bus take 24 hours.\nA resort room costs Rp1.500.000 a night; a campsite costs Rp150.000 a night.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Flying in a jet is faster than taking a ferry."
+        },
+        {
+          "id": "s2",
+          "text": "Staying at a campsite is more expensive than staying at a resort."
+        },
+        {
+          "id": "s3",
+          "text": "Taking a ferry is not as fast as flying in a jet."
+        },
+        {
+          "id": "s4",
+          "text": "Staying at a resort is as cheap as staying at a campsite."
+        }
+      ],
+      "categories": [
+        {
+          "id": "yes",
+          "label": "Yes"
+        },
+        {
+          "id": "no",
+          "label": "No"
+        }
+      ],
+      "answer": {
+        "s1": "yes",
+        "s2": "no",
+        "s3": "yes",
+        "s4": "no"
+      },
+      "explanation": "The jet is faster (2 h vs 24 h); the campsite is cheaper, so it is not more expensive, and the resort is not as cheap."
+    },
+    {
+      "id": "amq6-eng-0071",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Read and correct the word in bold. Write the correct word.\n\nTaking a cab is **comfortable** than taking public transportation.",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "more comfortable"
+        ]
+      },
+      "explanation": "Long adjectives make the comparative with \"more\": more comfortable than."
+    }
+  ]
+}

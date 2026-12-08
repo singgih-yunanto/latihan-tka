@@ -1,0 +1,506 @@
+{
+  "batch": "pjok1-kasti-01",
+  "note": "PJOK semester 1: permainan kasti (alat, tiang hinggap, mematikan lawan, pola gerak, modifikasi)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-pjk-0018",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Permainan kasti termasuk jenis permainan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bola kecil yang dimainkan secara beregu"
+        },
+        {
+          "id": "b",
+          "text": "bola besar yang dimainkan perorangan"
+        },
+        {
+          "id": "c",
+          "text": "net yang dimainkan berpasangan"
+        },
+        {
+          "id": "d",
+          "text": "air yang dimainkan di kolam"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kasti adalah permainan bola kecil yang dimainkan secara beregu."
+    },
+    {
+      "id": "amq6-pjk-0019",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bola yang digunakan dalam permainan kasti biasanya keras dan terbuat dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "karet"
+        },
+        {
+          "id": "b",
+          "text": "kulit sapi berisi udara"
+        },
+        {
+          "id": "c",
+          "text": "plastik tipis"
+        },
+        {
+          "id": "d",
+          "text": "kertas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola kasti biasanya keras dan terbuat dari karet."
+    },
+    {
+      "id": "amq6-pjk-0020",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pemukul dalam permainan kasti terbuat dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kayu"
+        },
+        {
+          "id": "b",
+          "text": "besi"
+        },
+        {
+          "id": "c",
+          "text": "karet"
+        },
+        {
+          "id": "d",
+          "text": "plastik"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pemukul kasti terbuat dari kayu."
+    },
+    {
+      "id": "amq6-pjk-0021",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tempat pelari singgah dengan aman dalam permainan kasti disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tiang hinggap (base)"
+        },
+        {
+          "id": "b",
+          "text": "ruang bebas"
+        },
+        {
+          "id": "c",
+          "text": "garis servis"
+        },
+        {
+          "id": "d",
+          "text": "gawang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pelari berlari menuju tiang hinggap (base)."
+    },
+    {
+      "id": "amq6-pjk-0022",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Setelah berhasil memukul bola, apa yang harus segera dilakukan pemukul?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berlari ke arah tiang hinggap pertama"
+        },
+        {
+          "id": "b",
+          "text": "menangkap bola yang dipukulnya"
+        },
+        {
+          "id": "c",
+          "text": "kembali ke ruang bebas"
+        },
+        {
+          "id": "d",
+          "text": "memukul bola sekali lagi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Setelah bola dipukul, pemukul segera berlari ke tiang hinggap pertama, sementara tim penjaga mengejar bola."
+    },
+    {
+      "id": "amq6-pjk-0023",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Cara tim penjaga mematikan lawan dalam permainan kasti adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "melempar bola hingga mengenai anggota tim pemukul"
+        },
+        {
+          "id": "b",
+          "text": "menendang bola ke arah pemukul"
+        },
+        {
+          "id": "c",
+          "text": "mengambil pemukul milik lawan"
+        },
+        {
+          "id": "d",
+          "text": "berteriak keras ke arah pelari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Penjaga yang memegang bola melemparkannya ke anggota tim pemukul. Jika terkena, terjadi pergantian."
+    },
+    {
+      "id": "amq6-pjk-0024",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pergantian tim pemukul dan tim penjaga terjadi apabila ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "salah satu anggota tim pemukul terkena lemparan bola dari tim penjaga"
+        },
+        {
+          "id": "b",
+          "text": "pemukul berhasil memukul bola"
+        },
+        {
+          "id": "c",
+          "text": "pelari sampai di tiang hinggap"
+        },
+        {
+          "id": "d",
+          "text": "pelempar melambungkan bola"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pergantian terjadi jika anggota tim pemukul terkena lemparan bola dari tim penjaga."
+    },
+    {
+      "id": "amq6-pjk-0025",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tugas pelempar (pelambung) dalam permainan kasti adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memberikan bola sesuai permintaan pemukul"
+        },
+        {
+          "id": "b",
+          "text": "memukul bola sejauh-jauhnya"
+        },
+        {
+          "id": "c",
+          "text": "menjaga tiang hinggap terakhir"
+        },
+        {
+          "id": "d",
+          "text": "mencatat nilai pertandingan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pelempar memberikan bola sesuai permintaan pemukul."
+    },
+    {
+      "id": "amq6-pjk-0026",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sebelum mendapat giliran memukul, anggota tim pemukul menunggu di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ruang bebas sesuai nomor urut"
+        },
+        {
+          "id": "b",
+          "text": "tengah lapangan"
+        },
+        {
+          "id": "c",
+          "text": "tiang hinggap kedua"
+        },
+        {
+          "id": "d",
+          "text": "belakang pelempar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tim pemukul berada di ruang bebas sesuai nomor urutnya."
+    },
+    {
+      "id": "amq6-pjk-0027",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dalam latihan kasti yang dimodifikasi, bola besar atau bola voli mini dapat digunakan. Tujuannya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "agar lebih mudah dimainkan oleh siswa"
+        },
+        {
+          "id": "b",
+          "text": "agar bola tidak bisa ditangkap"
+        },
+        {
+          "id": "c",
+          "text": "agar permainan berubah menjadi bola voli"
+        },
+        {
+          "id": "d",
+          "text": "agar pemukul tidak diperlukan lagi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola yang lebih besar dipakai agar lebih mudah ditangkap dan dimainkan."
+    },
+    {
+      "id": "amq6-pjk-0028",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Menurut buku, sarana dan prasarana permainan kasti yang dapat dimodifikasi adalah .... Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lapangan"
+        },
+        {
+          "id": "b",
+          "text": "jumlah pemain"
+        },
+        {
+          "id": "c",
+          "text": "lama pertandingan"
+        },
+        {
+          "id": "d",
+          "text": "permainan dimainkan tanpa bola"
+        },
+        {
+          "id": "e",
+          "text": "tidak ada pemenangnya"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Yang dapat dimodifikasi: lapangan, jumlah pemain, lama pertandingan, bola, pemukul, dan aturan permainan."
+    },
+    {
+      "id": "amq6-pjk-0029",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis pola gerak dasar pada setiap gerakan dalam permainan kasti berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "berlari menuju tiang hinggap"
+        },
+        {
+          "id": "s2",
+          "text": "melempar bola ke arah teman"
+        },
+        {
+          "id": "s3",
+          "text": "memutar badan saat mengayunkan pemukul"
+        },
+        {
+          "id": "s4",
+          "text": "menangkap bola pukulan"
+        },
+        {
+          "id": "s5",
+          "text": "melompat menghindari lemparan"
+        }
+      ],
+      "categories": [
+        {
+          "id": "lokomotor",
+          "label": "Lokomotor"
+        },
+        {
+          "id": "nonlokomotor",
+          "label": "Nonlokomotor"
+        },
+        {
+          "id": "manipulatif",
+          "label": "Manipulatif"
+        }
+      ],
+      "answer": {
+        "s1": "lokomotor",
+        "s2": "manipulatif",
+        "s3": "nonlokomotor",
+        "s4": "manipulatif",
+        "s5": "lokomotor"
+      },
+      "explanation": "Lokomotor = berpindah tempat (berlari, melompat). Nonlokomotor = bergerak di tempat (memutar badan). Manipulatif = memainkan benda (melempar, menangkap)."
+    },
+    {
+      "id": "amq6-pjk-0030",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Gerakan melempar dan menangkap bola dalam permainan kasti termasuk pola gerak ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "manipulatif"
+        },
+        {
+          "id": "b",
+          "text": "lokomotor"
+        },
+        {
+          "id": "c",
+          "text": "nonlokomotor"
+        },
+        {
+          "id": "d",
+          "text": "ritmik"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Gerak yang memainkan benda (bola) disebut gerak manipulatif."
+    },
+    {
+      "id": "amq6-pjk-0031",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dalam permainan kasti resmi, satu regu terdiri atas ... pemain.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Satu regu kasti terdiri atas 12 pemain."
+    },
+    {
+      "id": "amq6-pjk-0032",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Andi memukul bola, lalu berlari ke tiang hinggap. Penjaga menangkap bola dan melemparnya hingga mengenai Andi sebelum Andi sampai. Apa yang terjadi?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tim pemukul dan tim penjaga bertukar tempat."
+        },
+        {
+          "id": "b",
+          "text": "Andi mendapat nilai satu."
+        },
+        {
+          "id": "c",
+          "text": "Andi boleh memukul lagi."
+        },
+        {
+          "id": "d",
+          "text": "Permainan diulang dari awal tanpa pergantian."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pemukul yang terkena lemparan bola dari tim penjaga menyebabkan pergantian tim."
+    },
+    {
+      "id": "amq6-pjk-0033",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "kali",
+      "stem": "Menurut buku, pemukul terakhir dari tim pemukul berkesempatan memukul bola sebanyak ... kali.",
+      "answer": {
+        "mode": "number",
+        "value": "3"
+      },
+      "explanation": "Pemukul terakhir berkesempatan memukul bola sebanyak tiga kali."
+    },
+    {
+      "id": "amq6-pjk-0034",
+      "subject": "pjok_smt1",
+      "domain": "kasti",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tiang hinggap dalam permainan kasti disebut juga ... (bahasa Inggris).",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "base",
+          "bes"
+        ]
+      },
+      "explanation": "Tiang hinggap disebut juga base."
+    }
+  ]
+}

@@ -88,6 +88,48 @@
         { "key": "menerapkan", "label": "Menerapkan" },
         { "key": "menalar", "label": "Menalar" }
       ]
+    },
+    {
+      "key": "english_smt1",
+      "label": "English · Semester 1",
+      "short": "English 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "unit1_environment", "label": "Unit 1 · Our Environment", "target": 10 },
+        { "key": "unit2_future", "label": "Unit 2 · The Future", "target": 10 },
+        { "key": "unit3_great_ideas", "label": "Unit 3 · Great Ideas from the Past", "target": 10 },
+        { "key": "unit4_competition", "label": "Unit 4 · A School Competition", "target": 10 },
+        { "key": "unit5_vacation", "label": "Unit 5 · What a Vacation!", "target": 10 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
+    },
+    {
+      "key": "pjok_smt1",
+      "label": "PJOK · Semester 1",
+      "short": "PJOK 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "bola_voli", "label": "Permainan bola voli", "target": 17 },
+        { "key": "bola_basket", "label": "Permainan bola basket", "target": 16 },
+        { "key": "kasti", "label": "Permainan kasti", "target": 17 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
     }
   ],
   "questionTypes": ["pg", "pgk_multi", "pgk_kategori", "isian"],

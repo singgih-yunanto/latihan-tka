@@ -1,0 +1,348 @@
+{
+  "batch": "eng1-unit5-01",
+  "note": "English semester 1, Unit 5 What a Vacation!: vacation activities, comparatives, as … as",
+  "stimuli": [
+    {
+      "id": "amq6-stim-017",
+      "subject": "english_smt1",
+      "title": "Two Vacations",
+      "textType": "blog",
+      "body": "Last year my family visited Borobudur Temple, a World Heritage Site in Central Java. We stayed at a campsite near the temple. It was not as comfortable as a resort, but it was very enjoyable. We woke up early to watch the sunrise over the old stones.\n\nThis year we went to Komodo National Park, another World Heritage Site. We rode a ferry between the islands and went snorkeling. Seeing a Komodo dragon was more exciting than visiting the temple, but my mom said it was also more dangerous!",
+      "source": "Written for practice, following the topics of the class coursebook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0045",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-017",
+      "stem": "Where did the family stay near Borobudur?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "at a campsite"
+        },
+        {
+          "id": "b",
+          "text": "at a resort"
+        },
+        {
+          "id": "c",
+          "text": "on a ferry"
+        },
+        {
+          "id": "d",
+          "text": "at a hotel in Jakarta"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"We stayed at a campsite near the temple.\""
+    },
+    {
+      "id": "amq6-eng-0046",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-017",
+      "stem": "What did the family do at Komodo National Park? Choose all the correct answers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rode a ferry"
+        },
+        {
+          "id": "b",
+          "text": "went snorkeling"
+        },
+        {
+          "id": "c",
+          "text": "saw a Komodo dragon"
+        },
+        {
+          "id": "d",
+          "text": "went cliff diving"
+        },
+        {
+          "id": "e",
+          "text": "watched lightning"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "The text says they rode a ferry, went snorkeling and saw a Komodo dragon."
+    },
+    {
+      "id": "amq6-eng-0047",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "amq6-stim-017",
+      "stem": "According to the writer, the campsite was ____ a resort.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "not as comfortable as"
+        },
+        {
+          "id": "b",
+          "text": "as comfortable as"
+        },
+        {
+          "id": "c",
+          "text": "more comfortable than"
+        },
+        {
+          "id": "d",
+          "text": "the same as"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"It was not as comfortable as a resort.\""
+    },
+    {
+      "id": "amq6-eng-0048",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Taking a cab is ____ than taking a bus.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "more comfortable"
+        },
+        {
+          "id": "b",
+          "text": "comfortabler"
+        },
+        {
+          "id": "c",
+          "text": "most comfortable"
+        },
+        {
+          "id": "d",
+          "text": "as comfortable"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Long adjectives make the comparative with \"more\": more comfortable."
+    },
+    {
+      "id": "amq6-eng-0049",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Watching whales is ____ amazing ____ visiting ruins.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "as … as"
+        },
+        {
+          "id": "b",
+          "text": "more … as"
+        },
+        {
+          "id": "c",
+          "text": "as … than"
+        },
+        {
+          "id": "d",
+          "text": "so … than"
+        }
+      ],
+      "answer": "a",
+      "explanation": "To say two things are equal we use \"as + adjective + as\"."
+    },
+    {
+      "id": "amq6-eng-0050",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Choose the correct sentence.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cliff diving is more dangerous than swimming."
+        },
+        {
+          "id": "b",
+          "text": "Cliff diving is dangerouser than swimming."
+        },
+        {
+          "id": "c",
+          "text": "Cliff diving is more dangerous as swimming."
+        },
+        {
+          "id": "d",
+          "text": "Cliff diving is most dangerous than swimming."
+        }
+      ],
+      "answer": "a",
+      "explanation": "more + long adjective + than."
+    },
+    {
+      "id": "amq6-eng-0051",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "A word that means \"very, very good and surprising\" is ____.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "amazing"
+        },
+        {
+          "id": "b",
+          "text": "dangerous"
+        },
+        {
+          "id": "c",
+          "text": "comfortable"
+        },
+        {
+          "id": "d",
+          "text": "endangered"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Amazing = very surprising and wonderful."
+    },
+    {
+      "id": "amq6-eng-0052",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Is each activity done in the water or not in the water?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "go snorkeling"
+        },
+        {
+          "id": "s2",
+          "text": "go windsurfing"
+        },
+        {
+          "id": "s3",
+          "text": "visit ruins"
+        },
+        {
+          "id": "s4",
+          "text": "take a cab"
+        }
+      ],
+      "categories": [
+        {
+          "id": "water",
+          "label": "In the water"
+        },
+        {
+          "id": "land",
+          "label": "Not in the water"
+        }
+      ],
+      "answer": {
+        "s1": "water",
+        "s2": "water",
+        "s3": "land",
+        "s4": "land"
+      },
+      "explanation": "Snorkeling and windsurfing happen in the sea. Visiting ruins and taking a cab happen on land."
+    },
+    {
+      "id": "amq6-eng-0053",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "To ____ means to go in a boat that carries people and cars across water.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ride a ferry"
+        },
+        {
+          "id": "b",
+          "text": "fly in a jet"
+        },
+        {
+          "id": "c",
+          "text": "take a cab"
+        },
+        {
+          "id": "d",
+          "text": "stay at a resort"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A ferry carries people and cars across water."
+    },
+    {
+      "id": "amq6-eng-0054",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Staying at a resort costs Rp2.000.000. Staying at a campsite costs Rp300.000. Which sentence is correct?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Staying at a campsite is not as expensive as staying at a resort."
+        },
+        {
+          "id": "b",
+          "text": "Staying at a campsite is more expensive than staying at a resort."
+        },
+        {
+          "id": "c",
+          "text": "Staying at a resort is as expensive as staying at a campsite."
+        },
+        {
+          "id": "d",
+          "text": "Staying at a resort is not as expensive as staying at a campsite."
+        }
+      ],
+      "answer": "a",
+      "explanation": "The campsite costs less, so it is not as expensive as the resort."
+    },
+    {
+      "id": "amq6-eng-0055",
+      "subject": "english_smt1",
+      "domain": "unit5_vacation",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Complete with one word: \"This beach is more beautiful ____ that one.\"",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "than"
+        ]
+      },
+      "explanation": "Comparatives use \"than\": more beautiful than."
+    }
+  ]
+}

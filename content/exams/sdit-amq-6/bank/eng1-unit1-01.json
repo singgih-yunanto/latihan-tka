@@ -1,0 +1,353 @@
+{
+  "batch": "eng1-unit1-01",
+  "note": "English semester 1, Unit 1 Our Environment: problems and solutions, too much/too many/not enough, could",
+  "stimuli": [
+    {
+      "id": "amq6-stim-013",
+      "subject": "english_smt1",
+      "title": "Rina's Letter to the Mayor",
+      "textType": "letter",
+      "body": "Dear Mayor,\n\nMy name is Rina, and I live on Melati Street. I am writing because our neighborhood has some problems. There is too much noise from the trucks every morning, and there are too many traffic jams near our school. There is not enough clean air, and there are not enough garbage cans in the park, so people leave litter on the grass.\n\nI have some ideas. We could plant more trees along the street. People could ride bikes or take public transportation to school. The city could also put more garbage cans in the park. My friends and I want to start a campaign to pick up litter every Sunday.\n\nThank you for reading my letter.\n\nYours sincerely,\nRina",
+      "source": "Written for practice, following the topics of the class coursebook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0001",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-013",
+      "stem": "Why did Rina write the letter?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "to tell the mayor about problems in her neighborhood"
+        },
+        {
+          "id": "b",
+          "text": "to invite the mayor to her birthday party"
+        },
+        {
+          "id": "c",
+          "text": "to ask the mayor for a new bike"
+        },
+        {
+          "id": "d",
+          "text": "to thank the mayor for a new park"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rina writes \"our neighborhood has some problems\" and then gives her ideas."
+    },
+    {
+      "id": "amq6-eng-0002",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-013",
+      "stem": "Which problems does Rina write about? Choose all the correct answers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "too much noise"
+        },
+        {
+          "id": "b",
+          "text": "too many traffic jams"
+        },
+        {
+          "id": "c",
+          "text": "not enough garbage cans"
+        },
+        {
+          "id": "d",
+          "text": "too many trees"
+        },
+        {
+          "id": "e",
+          "text": "not enough schools"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Rina mentions noise, traffic jams, not enough clean air and not enough garbage cans. She wants more trees, not fewer."
+    },
+    {
+      "id": "amq6-eng-0003",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-013",
+      "stem": "What do Rina and her friends want to do every Sunday?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pick up litter"
+        },
+        {
+          "id": "b",
+          "text": "plant trees in the park"
+        },
+        {
+          "id": "c",
+          "text": "ride bikes to school"
+        },
+        {
+          "id": "d",
+          "text": "write letters to the mayor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"My friends and I want to start a campaign to pick up litter every Sunday.\""
+    },
+    {
+      "id": "amq6-eng-0004",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "There is too ____ pollution in the city.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "much"
+        },
+        {
+          "id": "b",
+          "text": "many"
+        },
+        {
+          "id": "c",
+          "text": "enough"
+        },
+        {
+          "id": "d",
+          "text": "few"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Pollution\" is uncountable, so we use \"too much\"."
+    },
+    {
+      "id": "amq6-eng-0005",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "There are too ____ cars on the road.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "many"
+        },
+        {
+          "id": "b",
+          "text": "much"
+        },
+        {
+          "id": "c",
+          "text": "enough"
+        },
+        {
+          "id": "d",
+          "text": "little"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Cars\" is countable (plural), so we use \"too many\"."
+    },
+    {
+      "id": "amq6-eng-0006",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Choose \"too much\" or \"too many\" for each word.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "noise"
+        },
+        {
+          "id": "s2",
+          "text": "traffic jams"
+        },
+        {
+          "id": "s3",
+          "text": "litter"
+        },
+        {
+          "id": "s4",
+          "text": "garbage cans"
+        },
+        {
+          "id": "s5",
+          "text": "pollution"
+        }
+      ],
+      "categories": [
+        {
+          "id": "much",
+          "label": "too much"
+        },
+        {
+          "id": "many",
+          "label": "too many"
+        }
+      ],
+      "answer": {
+        "s1": "much",
+        "s2": "many",
+        "s3": "much",
+        "s4": "many",
+        "s5": "much"
+      },
+      "explanation": "Uncountable nouns (noise, litter, pollution) take \"too much\"; plural countable nouns (traffic jams, garbage cans) take \"too many\"."
+    },
+    {
+      "id": "amq6-eng-0007",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Choose the correct sentence.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "There are not enough garbage cans in the park."
+        },
+        {
+          "id": "b",
+          "text": "There is not enough garbage cans in the park."
+        },
+        {
+          "id": "c",
+          "text": "There are not much garbage cans in the park."
+        },
+        {
+          "id": "d",
+          "text": "There is too many garbage cans in the park."
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Garbage cans\" is plural, so we say \"There are not enough garbage cans\"."
+    },
+    {
+      "id": "amq6-eng-0008",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "There is too much traffic. We ____ ride bikes to school.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "could"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "did"
+        },
+        {
+          "id": "d",
+          "text": "have"
+        }
+      ],
+      "answer": "a",
+      "explanation": "We use \"could\" to make a suggestion: \"We could ride bikes.\""
+    },
+    {
+      "id": "amq6-eng-0009",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "An animal that is at risk of disappearing from the Earth is called an ____ animal.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "endangered"
+        },
+        {
+          "id": "b",
+          "text": "extinct"
+        },
+        {
+          "id": "c",
+          "text": "enjoyable"
+        },
+        {
+          "id": "d",
+          "text": "amazing"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Endangered animals are at risk of disappearing. Extinct animals no longer exist."
+    },
+    {
+      "id": "amq6-eng-0010",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Which action is a solution, not a problem?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "recycle old newspapers"
+        },
+        {
+          "id": "b",
+          "text": "traffic jams"
+        },
+        {
+          "id": "c",
+          "text": "litter on the beach"
+        },
+        {
+          "id": "d",
+          "text": "noise from factories"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Recycling is a solution. Traffic jams, litter and noise are problems."
+    },
+    {
+      "id": "amq6-eng-0011",
+      "subject": "english_smt1",
+      "domain": "unit1_environment",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Complete with one word: \"There are too ____ people on the bus.\"",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "many"
+        ]
+      },
+      "explanation": "\"People\" is plural and countable, so we use \"too many\"."
+    }
+  ]
+}

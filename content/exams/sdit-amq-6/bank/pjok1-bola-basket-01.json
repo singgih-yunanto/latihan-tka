@@ -1,0 +1,490 @@
+{
+  "batch": "pjok1-bola-basket-01",
+  "note": "PJOK semester 1: permainan bola basket (teknik dasar, operan, pelanggaran, nilai, modifikasi) from standard SD material",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-pjk-0035",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Permainan bola basket diciptakan oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "James Naismith"
+        },
+        {
+          "id": "b",
+          "text": "William G. Morgan"
+        },
+        {
+          "id": "c",
+          "text": "Thomas Edison"
+        },
+        {
+          "id": "d",
+          "text": "Alexander Graham Bell"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola basket diciptakan oleh James Naismith pada tahun 1891. William G. Morgan menciptakan bola voli."
+    },
+    {
+      "id": "amq6-pjk-0036",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Dalam pertandingan bola basket, setiap tim bermain dengan ... pemain di lapangan.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Setiap tim bola basket bermain dengan 5 pemain di lapangan."
+    },
+    {
+      "id": "amq6-pjk-0037",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Gerakan membawa bola sambil memantul-mantulkannya ke lantai disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menggiring (dribbling)"
+        },
+        {
+          "id": "b",
+          "text": "menembak (shooting)"
+        },
+        {
+          "id": "c",
+          "text": "mengoper (passing)"
+        },
+        {
+          "id": "d",
+          "text": "memutar badan (pivot)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Menggiring atau dribbling adalah membawa bola dengan cara memantulkannya ke lantai."
+    },
+    {
+      "id": "amq6-pjk-0038",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Saat menggiring bola basket, bola sebaiknya dipantulkan dengan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jari-jari satu tangan, dengan pandangan ke depan"
+        },
+        {
+          "id": "b",
+          "text": "telapak kedua tangan, dengan pandangan ke bola"
+        },
+        {
+          "id": "c",
+          "text": "kaki, seperti menggiring bola sepak"
+        },
+        {
+          "id": "d",
+          "text": "kepalan tangan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bola dipantulkan dengan jari-jari satu tangan, dan pandangan tetap ke depan agar dapat melihat teman dan lawan."
+    },
+    {
+      "id": "amq6-pjk-0039",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis operan yang sesuai dengan setiap gerakan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Bola didorong dari depan dada lurus ke dada teman."
+        },
+        {
+          "id": "s2",
+          "text": "Bola dipantulkan ke lantai lebih dulu sebelum sampai ke teman."
+        },
+        {
+          "id": "s3",
+          "text": "Bola dilempar dengan kedua tangan dari atas kepala."
+        }
+      ],
+      "categories": [
+        {
+          "id": "dada",
+          "label": "Operan dada (chest pass)"
+        },
+        {
+          "id": "pantul",
+          "label": "Operan pantul (bounce pass)"
+        },
+        {
+          "id": "atas",
+          "label": "Operan atas kepala (overhead pass)"
+        }
+      ],
+      "answer": {
+        "s1": "dada",
+        "s2": "pantul",
+        "s3": "atas"
+      },
+      "explanation": "Operan dada lurus dari dada; operan pantul memantul ke lantai; operan atas kepala dilempar dari atas kepala."
+    },
+    {
+      "id": "amq6-pjk-0040",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Seorang lawan bertubuh tinggi berdiri menghalangi di antara kamu dan temanmu. Operan yang paling tepat agar bola sulit direbut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "operan pantul (bounce pass)"
+        },
+        {
+          "id": "b",
+          "text": "operan atas kepala (overhead pass)"
+        },
+        {
+          "id": "c",
+          "text": "operan dada yang lurus dan tinggi"
+        },
+        {
+          "id": "d",
+          "text": "melempar bola ke arah ring"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Operan pantul lewat bawah sulit direbut oleh lawan yang tinggi."
+    },
+    {
+      "id": "amq6-pjk-0041",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Gerakan memasukkan bola ke dalam ring (keranjang) lawan disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menembak (shooting)"
+        },
+        {
+          "id": "b",
+          "text": "menggiring (dribbling)"
+        },
+        {
+          "id": "c",
+          "text": "mengoper (passing)"
+        },
+        {
+          "id": "d",
+          "text": "menghadang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Shooting atau menembak adalah usaha memasukkan bola ke ring untuk mencetak angka."
+    },
+    {
+      "id": "amq6-pjk-0042",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tembakan yang dilakukan dengan dua langkah lalu melompat dan meletakkan bola ke ring dari jarak dekat disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lay-up"
+        },
+        {
+          "id": "b",
+          "text": "free throw"
+        },
+        {
+          "id": "c",
+          "text": "chest pass"
+        },
+        {
+          "id": "d",
+          "text": "pivot"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Lay-up dilakukan dengan dua langkah, melompat, lalu meletakkan bola ke ring dari dekat."
+    },
+    {
+      "id": "amq6-pjk-0043",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Gerakan memutar badan dengan bertumpu pada satu kaki sambil memegang bola disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pivot"
+        },
+        {
+          "id": "b",
+          "text": "dribbling"
+        },
+        {
+          "id": "c",
+          "text": "lay-up"
+        },
+        {
+          "id": "d",
+          "text": "rebound"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pivot adalah memutar badan dengan satu kaki sebagai poros, untuk melindungi bola dari lawan."
+    },
+    {
+      "id": "amq6-pjk-0044",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pemain yang berjalan lebih dari dua langkah sambil memegang bola tanpa memantulkannya melakukan pelanggaran ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "traveling (berjalan membawa bola)"
+        },
+        {
+          "id": "b",
+          "text": "double dribble"
+        },
+        {
+          "id": "c",
+          "text": "out"
+        },
+        {
+          "id": "d",
+          "text": "jump ball"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Membawa bola lebih dari dua langkah tanpa menggiring disebut traveling."
+    },
+    {
+      "id": "amq6-pjk-0045",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pemain menggiring bola, berhenti, lalu menggiring lagi. Pelanggaran ini disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "double dribble"
+        },
+        {
+          "id": "b",
+          "text": "traveling"
+        },
+        {
+          "id": "c",
+          "text": "foul"
+        },
+        {
+          "id": "d",
+          "text": "out"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Menggiring lagi setelah berhenti, atau menggiring dengan dua tangan sekaligus, disebut double dribble."
+    },
+    {
+      "id": "amq6-pjk-0046",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan nilai setiap jenis tembakan yang masuk berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "tembakan dari luar garis tiga angka"
+        },
+        {
+          "id": "s2",
+          "text": "tembakan dari dalam garis tiga angka"
+        },
+        {
+          "id": "s3",
+          "text": "lemparan bebas (free throw)"
+        }
+      ],
+      "categories": [
+        {
+          "id": "p1",
+          "label": "1 poin"
+        },
+        {
+          "id": "p2",
+          "label": "2 poin"
+        },
+        {
+          "id": "p3",
+          "label": "3 poin"
+        }
+      ],
+      "answer": {
+        "s1": "p3",
+        "s2": "p2",
+        "s3": "p1"
+      },
+      "explanation": "Di luar garis tiga angka = 3 poin, di dalam garis = 2 poin, lemparan bebas = 1 poin."
+    },
+    {
+      "id": "amq6-pjk-0047",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk teknik dasar permainan bola basket? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menggiring (dribbling)"
+        },
+        {
+          "id": "b",
+          "text": "mengoper (passing)"
+        },
+        {
+          "id": "c",
+          "text": "menembak (shooting)"
+        },
+        {
+          "id": "d",
+          "text": "menyundul bola"
+        },
+        {
+          "id": "e",
+          "text": "servis bawah"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Menyundul bola adalah teknik sepak bola, servis bawah teknik bola voli."
+    },
+    {
+      "id": "amq6-pjk-0048",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah modifikasi yang tepat agar bola basket lebih mudah dimainkan siswa SD? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bola yang lebih kecil dan ringan"
+        },
+        {
+          "id": "b",
+          "text": "ring yang dipasang lebih rendah"
+        },
+        {
+          "id": "c",
+          "text": "jumlah pemain dikurangi, misalnya tiga lawan tiga"
+        },
+        {
+          "id": "d",
+          "text": "bola boleh ditendang"
+        },
+        {
+          "id": "e",
+          "text": "tidak ada ring sama sekali"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Bola, tinggi ring, ukuran lapangan, dan jumlah pemain dapat dimodifikasi, tetapi bola tetap dimainkan dengan tangan dan dimasukkan ke ring."
+    },
+    {
+      "id": "amq6-pjk-0049",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tempat memasukkan bola dalam permainan bola basket disebut ring atau ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "keranjang",
+          "basket",
+          "jaring"
+        ]
+      },
+      "explanation": "Bola dimasukkan ke ring atau keranjang (basket)."
+    },
+    {
+      "id": "amq6-pjk-0050",
+      "subject": "pjok_smt1",
+      "domain": "bola_basket",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "poin",
+      "stem": "Tim A mencetak dua tembakan dari dalam garis tiga angka dan satu lemparan bebas. Berapa poin yang diperoleh Tim A?",
+      "answer": {
+        "mode": "number",
+        "value": "5"
+      },
+      "explanation": "2 + 2 + 1 = 5 poin."
+    }
+  ]
+}

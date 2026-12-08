@@ -1,0 +1,349 @@
+{
+  "batch": "eng1-unit2-01",
+  "note": "English semester 1, Unit 2 The Future: future transportation, will for predictions and questions",
+  "stimuli": [
+    {
+      "id": "amq6-stim-014",
+      "subject": "english_smt1",
+      "title": "Life in 2080",
+      "textType": "prediction",
+      "body": "What will life be like in 2080? Scientists think that people will live in very tall towers with gardens on every floor. Some families will live underwater, in glass homes near the sea floor.\n\nCars will not need gas. People will charge their cars at home, and many houses will use solar power. Children won't always go to school by bus. Some of them will fly to school with jetpacks!\n\nWill we travel to the moon for a holiday? Yes, we will. A space elevator will take visitors up into space.",
+      "source": "Written for practice, following the topics of the class coursebook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0012",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-014",
+      "stem": "According to the text, where will some families live?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "underwater"
+        },
+        {
+          "id": "b",
+          "text": "on the sun"
+        },
+        {
+          "id": "c",
+          "text": "in caves"
+        },
+        {
+          "id": "d",
+          "text": "on trains"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Some families will live underwater, in glass homes near the sea floor.\""
+    },
+    {
+      "id": "amq6-eng-0013",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-014",
+      "stem": "How will some children go to school?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "They will fly with jetpacks."
+        },
+        {
+          "id": "b",
+          "text": "They will ride horses."
+        },
+        {
+          "id": "c",
+          "text": "They will take a rocket every day."
+        },
+        {
+          "id": "d",
+          "text": "They will walk through a tunnel."
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"Some of them will fly to school with jetpacks!\""
+    },
+    {
+      "id": "amq6-eng-0014",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-014",
+      "stem": "Read the text again. Are these sentences true or false?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Cars will need gas."
+        },
+        {
+          "id": "s2",
+          "text": "Many houses will use solar power."
+        },
+        {
+          "id": "s3",
+          "text": "People will travel to the moon for a holiday."
+        },
+        {
+          "id": "s4",
+          "text": "Nobody will live in tall towers."
+        }
+      ],
+      "categories": [
+        {
+          "id": "true",
+          "label": "True"
+        },
+        {
+          "id": "false",
+          "label": "False"
+        }
+      ],
+      "answer": {
+        "s1": "false",
+        "s2": "true",
+        "s3": "true",
+        "s4": "false"
+      },
+      "explanation": "Cars will not need gas; houses will use solar power; people will go to the moon; people will live in very tall towers."
+    },
+    {
+      "id": "amq6-eng-0015",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "In the future, people ____ on the moon.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "will live"
+        },
+        {
+          "id": "b",
+          "text": "lived"
+        },
+        {
+          "id": "c",
+          "text": "living"
+        },
+        {
+          "id": "d",
+          "text": "lives"
+        }
+      ],
+      "answer": "a",
+      "explanation": "We use \"will + verb\" to make predictions about the future."
+    },
+    {
+      "id": "amq6-eng-0016",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "____ will we travel in 2050? — We will travel by flying car.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "How"
+        },
+        {
+          "id": "b",
+          "text": "Who"
+        },
+        {
+          "id": "c",
+          "text": "When"
+        },
+        {
+          "id": "d",
+          "text": "Why"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The answer tells the way we travel, so the question uses \"How\"."
+    },
+    {
+      "id": "amq6-eng-0017",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Will robots cook our food? — Yes, ____.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "they will"
+        },
+        {
+          "id": "b",
+          "text": "they do"
+        },
+        {
+          "id": "c",
+          "text": "they are"
+        },
+        {
+          "id": "d",
+          "text": "they did"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A Yes/No question with \"will\" is answered \"Yes, they will\" or \"No, they won't\"."
+    },
+    {
+      "id": "amq6-eng-0018",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Choose the correct question.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Where will we live in the future?"
+        },
+        {
+          "id": "b",
+          "text": "Where we will live in the future?"
+        },
+        {
+          "id": "c",
+          "text": "Where will we lived in the future?"
+        },
+        {
+          "id": "d",
+          "text": "Where do we will live in the future?"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wh-question + will + subject + verb: \"Where will we live?\""
+    },
+    {
+      "id": "amq6-eng-0019",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "A small flying machine without a pilot that people control from the ground is a ____.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "drone"
+        },
+        {
+          "id": "b",
+          "text": "rocket"
+        },
+        {
+          "id": "c",
+          "text": "ferry"
+        },
+        {
+          "id": "d",
+          "text": "cab"
+        }
+      ],
+      "answer": "a",
+      "explanation": "People fly drones from the ground. A rocket goes into space."
+    },
+    {
+      "id": "amq6-eng-0020",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Which are kinds of future transportation from the unit? Choose all the correct answers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "flying car"
+        },
+        {
+          "id": "b",
+          "text": "jetpack"
+        },
+        {
+          "id": "c",
+          "text": "space elevator"
+        },
+        {
+          "id": "d",
+          "text": "garbage can"
+        },
+        {
+          "id": "e",
+          "text": "thermometer"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Flying cars, jetpacks, rockets and space elevators are future transportation. A garbage can and a thermometer are not."
+    },
+    {
+      "id": "amq6-eng-0021",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Which sentence is a prediction about the future?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "People will use holograms to talk to friends."
+        },
+        {
+          "id": "b",
+          "text": "People used letters to talk to friends."
+        },
+        {
+          "id": "c",
+          "text": "People are talking on the phone now."
+        },
+        {
+          "id": "d",
+          "text": "People talked on the phone yesterday."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Only the sentence with \"will\" talks about the future."
+    },
+    {
+      "id": "amq6-eng-0022",
+      "subject": "english_smt1",
+      "domain": "unit2_future",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Write the short form of \"will not\" (one word).",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "won't",
+          "wont"
+        ]
+      },
+      "explanation": "\"Will not\" is shortened to \"won't\"."
+    }
+  ]
+}

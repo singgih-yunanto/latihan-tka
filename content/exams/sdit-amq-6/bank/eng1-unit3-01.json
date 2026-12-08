@@ -1,0 +1,356 @@
+{
+  "batch": "eng1-unit3-01",
+  "note": "English semester 1, Unit 3 Great Ideas from the Past: inventions, discoveries, structures, past passive",
+  "stimuli": [
+    {
+      "id": "amq6-stim-015",
+      "subject": "english_smt1",
+      "title": "Getting Around: Then and Now",
+      "textType": "article",
+      "body": "Long ago, people traveled on foot or on animals. Then the wheel was invented, and people could use carts. Much later, the steam train was built, and goods were carried across countries quickly.\n\nThe first cars were made more than one hundred years ago. They were slow and noisy. The first airplane was flown in 1903 by the Wright brothers in the United States. Today, millions of people travel by plane every day.\n\nIn 1969, people walked on the moon for the first time. They were carried there by a huge rocket.",
+      "source": "Written for practice, following the topics of the class coursebook"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-eng-0023",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-015",
+      "stem": "According to the text, who flew the first airplane?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "the Wright brothers"
+        },
+        {
+          "id": "b",
+          "text": "Thomas Edison"
+        },
+        {
+          "id": "c",
+          "text": "Alexander Graham Bell"
+        },
+        {
+          "id": "d",
+          "text": "the people on the moon"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"The first airplane was flown in 1903 by the Wright brothers.\""
+    },
+    {
+      "id": "amq6-eng-0024",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-015",
+      "stem": "When did people walk on the moon for the first time?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "in 1969"
+        },
+        {
+          "id": "b",
+          "text": "in 1903"
+        },
+        {
+          "id": "c",
+          "text": "one hundred years ago"
+        },
+        {
+          "id": "d",
+          "text": "long ago"
+        }
+      ],
+      "answer": "a",
+      "explanation": "\"In 1969, people walked on the moon for the first time.\""
+    },
+    {
+      "id": "amq6-eng-0025",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "The light bulb ____ by Thomas Edison.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "was invented"
+        },
+        {
+          "id": "b",
+          "text": "invented"
+        },
+        {
+          "id": "c",
+          "text": "is invent"
+        },
+        {
+          "id": "d",
+          "text": "were invented"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Past passive: was/were + past participle. \"The light bulb was invented by Thomas Edison.\""
+    },
+    {
+      "id": "amq6-eng-0026",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "The telephone was invented ____ Alexander Graham Bell.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "by"
+        },
+        {
+          "id": "b",
+          "text": "for"
+        },
+        {
+          "id": "c",
+          "text": "at"
+        },
+        {
+          "id": "d",
+          "text": "on"
+        }
+      ],
+      "answer": "a",
+      "explanation": "In the passive, \"by\" shows who did the action."
+    },
+    {
+      "id": "amq6-eng-0027",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "____ was gravity discovered? — It was discovered in 1666.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "When"
+        },
+        {
+          "id": "b",
+          "text": "Who"
+        },
+        {
+          "id": "c",
+          "text": "What"
+        },
+        {
+          "id": "d",
+          "text": "How many"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The answer is a year, so the question uses \"When\"."
+    },
+    {
+      "id": "amq6-eng-0028",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Choose the best verb for each thing.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "the compass"
+        },
+        {
+          "id": "s2",
+          "text": "oxygen"
+        },
+        {
+          "id": "s3",
+          "text": "the Eiffel Tower"
+        },
+        {
+          "id": "s4",
+          "text": "X-rays"
+        },
+        {
+          "id": "s5",
+          "text": "the Golden Gate Bridge"
+        }
+      ],
+      "categories": [
+        {
+          "id": "invented",
+          "label": "was invented"
+        },
+        {
+          "id": "discovered",
+          "label": "was discovered"
+        },
+        {
+          "id": "built",
+          "label": "was built"
+        }
+      ],
+      "answer": {
+        "s1": "invented",
+        "s2": "discovered",
+        "s3": "built",
+        "s4": "discovered",
+        "s5": "built"
+      },
+      "explanation": "Inventions are invented (compass); things that already existed in nature are discovered (oxygen, X-rays); structures are built (Eiffel Tower, Golden Gate Bridge)."
+    },
+    {
+      "id": "amq6-eng-0029",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "We use a ____ to measure temperature.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thermometer"
+        },
+        {
+          "id": "b",
+          "text": "microscope"
+        },
+        {
+          "id": "c",
+          "text": "compass"
+        },
+        {
+          "id": "d",
+          "text": "telephone"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A thermometer measures temperature. A microscope makes small things look bigger; a compass shows direction."
+    },
+    {
+      "id": "amq6-eng-0030",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Which invention keeps people safe in a car?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "seat belt"
+        },
+        {
+          "id": "b",
+          "text": "light bulb"
+        },
+        {
+          "id": "c",
+          "text": "cement"
+        },
+        {
+          "id": "d",
+          "text": "elevator"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A seat belt keeps people safe in a car."
+    },
+    {
+      "id": "amq6-eng-0031",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Which are famous structures? Choose all the correct answers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "the Taj Mahal"
+        },
+        {
+          "id": "b",
+          "text": "the Empire State Building"
+        },
+        {
+          "id": "c",
+          "text": "the Eiffel Tower"
+        },
+        {
+          "id": "d",
+          "text": "gravity"
+        },
+        {
+          "id": "e",
+          "text": "Pluto"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Gravity and Pluto are discoveries, not structures."
+    },
+    {
+      "id": "amq6-eng-0032",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Choose the correct passive sentence.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The Taj Mahal was built in India."
+        },
+        {
+          "id": "b",
+          "text": "The Taj Mahal built in India."
+        },
+        {
+          "id": "c",
+          "text": "The Taj Mahal were built in India."
+        },
+        {
+          "id": "d",
+          "text": "The Taj Mahal was build in India."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Singular subject + \"was\" + past participle (built)."
+    },
+    {
+      "id": "amq6-eng-0033",
+      "subject": "english_smt1",
+      "domain": "unit3_great_ideas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Complete with one word: \"Pluto was ____ in 1930.\" (discover)",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "discovered"
+        ]
+      },
+      "explanation": "Past passive uses the past participle: discovered."
+    }
+  ]
+}
