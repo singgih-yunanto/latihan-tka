@@ -164,7 +164,19 @@ Children often answer in a sentence, so two rules read past it:
 A wrong answer never costs points. The key is frozen in the attempt's item
 snapshot like any other key, and the typed text is stored as typed. The score is
 stored when the attempt is graded, so later changes to these rules never alter
-it. `bank:validate` refuses an unreadable key, a `simplest` key not in lowest
+it on their own. When a fix to the matcher should reach answers already given,
+re-mark them deliberately:
+
+```bash
+npm run grade:isian                 # list what would change; writes nothing
+npm run grade:isian -- --apply      # write it (back up first)
+npm run grade:isian -- --attempt 12 13   # only these attempts
+```
+
+Only `isian` items of finished attempts are re-marked, with the key frozen in
+each attempt's snapshot and the scoring frozen on its assignment; every other
+item keeps its points. On the server, run it through `deploy/tka-run.sh` after
+`db:backup` (see `docs/DEPLOY.md`). `bank:validate` refuses an unreadable key, a `simplest` key not in lowest
 terms, and set items that share a spelling.
 
 Typing Arabic or aksara Sunda is not realistic on a child's phone. Ask the other

@@ -147,6 +147,16 @@ sudo -u tka /opt/tka/deploy/tka-run.sh user:reset-password -- --role student
 sudo -u tka /opt/tka/deploy/tka-run.sh user:reset-password -- --pending
 ```
 
+After a release fixes how short answers (`isian`) are matched, re-mark the
+answers already given. The first command only lists what would change; check
+any score that would go down before applying.
+
+```bash
+sudo -u tka /opt/tka/deploy/tka-run.sh db:backup
+sudo -u tka /opt/tka/deploy/tka-run.sh grade:isian
+sudo -u tka /opt/tka/deploy/tka-run.sh grade:isian -- --apply
+```
+
 > **Upgrading an installation that predates accounts?** `npm run db:migrate`
 > issues a username and a one-time password to every account that has none,
 > and prints the list. It only touches accounts with no password set, so

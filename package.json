@@ -15,6 +15,7 @@
     "db:backup": "tsx scripts/db-backup.ts",
     "create:admin": "tsx scripts/create-admin.ts",
     "user:reset-password": "tsx scripts/reset-password.ts",
+    "grade:isian": "tsx scripts/regrade-isian.ts",
     "bank:validate": "tsx scripts/bank-validate.ts",
     "bank:sync": "tsx scripts/bank-sync.ts",
     "bank:stats": "tsx scripts/bank-stats.ts",
