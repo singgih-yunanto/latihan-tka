@@ -172,6 +172,7 @@ export function ItemExplanation({
           answer={extra.answer}
           response={response}
           unit={question.isian?.unit ?? undefined}
+          stem={extra.stem}
           points={points}
           pickedLabel={pickedLabel}
         />
@@ -204,19 +205,21 @@ function IsianReview({
   answer,
   response,
   unit,
+  stem,
   points,
   pickedLabel,
 }: {
   answer: Extract<AnswerKey, { kind: 'isian' }>;
   response: Response | undefined;
   unit?: string;
+  stem?: string;
   points?: number | null;
   pickedLabel: string;
 }) {
   const typed = response?.kind === 'isian' ? response.text.trim() : '';
   // The stored points decide once graded; before that, grade on the spot.
   const benar =
-    points !== undefined && points !== null ? points >= 1 : gradeIsian(answer.spec, typed, unit).isCorrect;
+    points !== undefined && points !== null ? points >= 1 : gradeIsian(answer.spec, typed, { unit, stem }).isCorrect;
   const tone = typed ? (benar ? 'border-ok bg-oksoft' : 'border-bad bg-badsoft') : 'border-line';
   // Show the unit after a bare number, as the student saw it beside the box.
   const withUnit =

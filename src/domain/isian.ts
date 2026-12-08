@@ -106,7 +106,10 @@ function foldArabic(text: string): string {
     .replace(/ؤ/g, 'و')
     .replace(/ئ/g, 'ي')
     .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
-    .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0));
+    .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
+    // The Arabic decimal and thousands separators, as the Indonesian ones.
+    .replace(/٫/g, ',')
+    .replace(/٬/g, '.');
 }
 
 /** Drop a leading honorific ("Pak Rahmat" → "rahmat") unless nothing would remain. */
@@ -143,6 +146,9 @@ export function foldTranslit(input: string): string {
     .replace(/ts|th/g, 't')
     .replace(/gh/g, 'g')
     .replace(/q/g, 'k')
+    // Pesantren spelling writes the fathah after an emphatic letter as o:
+    // Shomad, Muqoddim, Qodir. No Asmaul Husna name differs by a/o alone.
+    .replace(/o/g, 'a')
     .replace(/iy$/, 'i')
     .replace(/uw$/, 'u')
     .replace(/([aiueo])h$/, '$1')
@@ -152,10 +158,40 @@ export function foldTranslit(input: string): string {
 
 type TextRules = { translit?: boolean; optionalWords?: readonly string[] };
 
-/** The comparison form of one answer under an item's rules. */
+/**
+ * The comparison form of one answer under an item's rules. Spaces are left out
+ * at the end, after optional words are dropped, so "sa-ko-la" = "sakola",
+ * "ke satu" = "kesatu" and "oleh oleh" = "oleh-oleh".
+ */
 export function textForm(input: string, rules: TextRules = {}): string {
   const plain = dropWords(dropHonorific(normText(input)), rules.optionalWords ?? []);
-  return rules.translit ? foldTranslit(plain) : plain;
+  return rules.translit ? foldTranslit(plain) : plain.replace(/ /g, '');
+}
+
+/** Words that introduce the answer when a child restates the question first. */
+const COPULA = /\b(?:adalah|yaitu|yakni|ialah|artinya|berarti|maksudnya|merupakan)\b/gi;
+
+/**
+ * The ways one typed answer may be read: as typed, and the part after the last
+ * "adalah / yaitu / artinya / …" ("buah hati artinya anak" → "anak").
+ */
+function readings(text: string): string[] {
+  const out = [text];
+  let last: RegExpExecArray | null = null;
+  for (const m of text.matchAll(COPULA)) last = m as RegExpExecArray;
+  if (last) {
+    const rest = text.slice(last.index + last[0].length).trim();
+    if (normText(rest)) out.push(rest);
+  }
+  return out;
+}
+
+/** Two answers joined by "atau" or "/", each to be checked on its own. */
+function alternatives(text: string): string[] {
+  return String(text)
+    .split(/\s+atau\s+|\//i)
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 /** Split a typed list on commas, "dan", "serta", "&", ";" and "/". */
@@ -226,16 +262,37 @@ export function parseDecimal(raw: string): Rational | null {
 
 export type ParsedNumber = { value: Rational; written: 'integer' | 'decimal' | 'fraction' };
 
+/** Other ways of writing a unit; rupiah is usually written before the number. */
+const UNIT_ALIASES: Record<string, string[]> = {
+  rp: ['rupiah', 'rp.', 'rp'],
+  rupiah: ['rupiah', 'rp.', 'rp'],
+};
+
+/** The item's unit and its other spellings, normalised, longest first. */
+function unitSpellings(unit: string | undefined): string[] {
+  if (!unit) return [];
+  const u = unit.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  if (!u) return [];
+  return [...new Set([u, u.replace(/\^/g, ''), ...(UNIT_ALIASES[u.replace(/\.$/, '')] ?? [])])].sort(
+    (a, b) => b.length - a.length,
+  );
+}
+
 /** Strip a unit the student may have typed: the item's own unit, case and spaces ignored. */
 function stripUnit(text: string, unit: string | undefined): string {
   if (!unit) return text;
   const u = unit.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
   if (!u) return text;
-  const compact = text.replace(/\s+$/, '');
+  const compact = text.trim();
   const lower = compact.toLowerCase();
-  // Compare without spaces between the number and the unit ("625ml", "625 mL").
-  for (const candidate of [u, u.replace(/\^/g, '')]) {
+  // Longest first, so "rupiah" is tried before "rp".
+  const candidates = [...new Set([u, u.replace(/\^/g, ''), ...(UNIT_ALIASES[u.replace(/\.$/, '')] ?? [])])].sort(
+    (a, b) => b.length - a.length,
+  );
+  // With or without a space: "625ml", "625 mL", "Rp 40.000", "Rp40.000".
+  for (const candidate of candidates) {
     if (lower.endsWith(candidate)) return compact.slice(0, compact.length - candidate.length).trim();
+    if (lower.startsWith(candidate)) return compact.slice(candidate.length).trim();
   }
   return text;
 }
@@ -250,8 +307,23 @@ export function parseNumber(input: string, unit?: string): ParsedNumber | null {
     .replace(/[  ]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  s = stripUnit(s, unit ?? undefined).replace(/\.$/, '').trim();
+  // A trailing ",-" closes a rupiah amount ("Rp 40.000,-").
+  s = stripUnit(s, unit ?? undefined).replace(/\.$/, '').replace(/,\s*[-–]$/, '').trim();
   if (!s || s.length > 40) return null;
+
+  // "15 ribu", "1,5 juta": digits with a scale word, never a number in words.
+  const scaled = /^(-?\d[\d.,]*)\s*(ribu|rb|juta|jt|miliar)\.?$/i.exec(s);
+  if (scaled) {
+    const base = parseDecimal(scaled[1]);
+    if (!base) return null;
+    const word = scaled[2].toLowerCase();
+    const factor = word === 'ribu' || word === 'rb' ? 1000n : word === 'miliar' ? 1_000_000_000n : 1_000_000n;
+    const value = rational(base.n * factor, base.d);
+    if (!value) return null;
+    const g = gcd(value.n, value.d) || 1n;
+    const reduced = { n: value.n / g, d: value.d / g };
+    return { value: reduced, written: reduced.d === 1n ? 'integer' : 'decimal' };
+  }
 
   const mixed = /^(-?)(\d+) (\d+)\s*\/\s*(\d+)$/.exec(s);
   if (mixed) {
@@ -306,7 +378,78 @@ export function parseTime(input: string): number | null {
 
 /* --------------------------------------------------------------- grading */
 
+/* ------------------------------------------------------- answers in context */
+
+/** Measurement and money units: a different one after the number makes it another quantity. */
+const UNIT_WORDS = new Set([
+  'mm', 'cm', 'dm', 'm', 'km', 'meter', 'sentimeter', 'milimeter', 'kilometer',
+  'mg', 'g', 'gr', 'gram', 'ons', 'kg', 'kilogram', 'kuintal', 'ton',
+  'ml', 'cc', 'l', 'liter', 'dl', 'kl', 'mililiter',
+  'mm2', 'cm2', 'dm2', 'm2', 'km2', 'ha', 'are', 'mm3', 'cm3', 'dm3', 'm3',
+  '%', 'persen', 'rp', 'rupiah', 'derajat', '°',
+]);
+
+/**
+ * When the typed text is not a bare number, the number written inside it:
+ * "tanggal 10 bulan Maret" gives "10". Only when exactly one number appears,
+ * and it is not followed by a unit other than the item's own ("625 L" for an
+ * mL item stays wrong). Null otherwise.
+ */
+function numberInSentence(text: string, unit: string | undefined): string | null {
+  const s = foldArabic(text.normalize('NFKC')).toLowerCase();
+  const pattern = /-?\d+(?:[.,]\d+)*(?: \d+\/\d+|\/\d+|\s*(?:ribu|rb|juta|jt|miliar)\b)?/g;
+  const found = [...s.matchAll(pattern)];
+  if (found.length !== 1) return null;
+  const match = found[0];
+  const after = s.slice(match.index + match[0].length);
+  const next = /^\s*([a-z%°]+[23]?)/.exec(after)?.[1];
+  if (next && UNIT_WORDS.has(next) && !unitSpellings(unit).includes(next)) return null;
+  return match[0];
+}
+
+/** The clock time written inside a sentence ("jamnya pukul 3.30 sore"), when there is exactly one. */
+function timeInSentence(text: string): string | null {
+  const found = String(text).match(/\b\d{1,2}[.:]\d{2}\b/g) ?? [];
+  return found.length === 1 ? found[0] : null;
+}
+
+/**
+ * Words from the question that a student may repeat in the answer ("perihal
+ * surat" for "Bagian surat … disebut ….", key "perihal"). Words the question
+ * marks out (in quotes, *italic* or **bold**) are the thing being asked about,
+ * so they never count as an echo: "Antonim kata *tinggi*" does not let
+ * "tinggi rendah" pass as "rendah".
+ */
+export function echoWords(stem: string | undefined): Set<string> {
+  if (!stem) return new Set();
+  const marked = new Set<string>();
+  for (const m of stem.matchAll(/\*\*([^*]+)\*\*|\*([^*]+)\*|_([^_]+)_|"([^"]+)"|“([^”]+)”|'([^']+)'|‘([^’]+)’/g)) {
+    const span = m.slice(1).find(Boolean) ?? '';
+    for (const word of normText(span).split(' ')) if (word) marked.add(word);
+  }
+  // KaTeX source is not prose.
+  const prose = stem.replace(/\$[^$]*\$/g, ' ');
+  return new Set(normText(prose).split(' ').filter((w) => w && !marked.has(w) && !/^\d/.test(w)));
+}
+
+/** Echo words that are not part of the given answers, so they may be dropped from a response. */
+function droppableEchoes(echoes: Set<string>, answers: readonly string[]): string[] {
+  if (echoes.size === 0) return [];
+  const inKey = new Set(answers.flatMap((a) => normText(a).split(' ')));
+  return [...echoes].filter((w) => !inKey.has(w));
+}
+
+/* --------------------------------------------------------------- grading */
+
 export type IsianResult = { points: number; isCorrect: boolean };
+
+/** What the grader may know about the item besides its key. */
+export type IsianContext = {
+  /** The unit shown beside the box, which the student may also type. */
+  unit?: string;
+  /** The question's text (markdown), whose words a student may repeat. */
+  stem?: string;
+};
 
 const WRONG: IsianResult = { points: 0, isCorrect: false };
 
@@ -314,54 +457,90 @@ const WRONG: IsianResult = { points: 0, isCorrect: false };
  * Grade one typed answer. `points` is the partial-credit value for set mode;
  * the caller decides whether partial credit applies. Never throws.
  */
-export function gradeIsian(spec: IsianSpec, typed: string, unit?: string): IsianResult {
+export function gradeIsian(spec: IsianSpec, typed: string, context: IsianContext = {}): IsianResult {
   try {
+    const { unit, stem } = context;
     const text = String(typed ?? '').slice(0, ISIAN_MAX_LENGTH);
     if (!text.trim()) return WRONG;
 
     switch (spec.mode) {
       case 'number': {
         const key = parseNumber(spec.value);
-        const got = parseNumber(text, unit);
-        if (!key || !got || !sameValue(key.value, got.value)) return WRONG;
-        if (spec.simplest && !inSimplestForm(text, unit)) return WRONG;
+        if (!key) return WRONG;
+        // A bare number first; failing that, the one number inside a sentence.
+        const written = parseNumber(text, unit) ? text : numberInSentence(text, unit);
+        const got = written === null ? null : parseNumber(written, unit);
+        if (!got || written === null) return WRONG;
+        if (!sameValue(key.value, got.value)) {
+          // "15,000" is 15 in Indonesian but 15000 in English, which children
+          // also see. Only that exact grouping pattern gets the second reading.
+          const bare = stripUnit(foldArabic(written.normalize('NFKC')).trim(), unit);
+          if (!/^-?[1-9]\d{0,2}(,\d{3})+$/.test(bare)) return WRONG;
+          const english = parseNumber(bare.replace(/,/g, ''));
+          if (!english || !sameValue(key.value, english.value)) return WRONG;
+        }
+        if (spec.simplest && !inSimplestForm(written, unit)) return WRONG;
         return { points: 1, isCorrect: true };
       }
       case 'time': {
         const key = parseTime(spec.value);
-        const got = parseTime(text);
+        const written = parseTime(text) !== null ? text : timeInSentence(text);
+        const got = written === null ? null : parseTime(written);
         if (key === null || got === null) return WRONG;
         const same = spec.clock12 ? key % 720 === got % 720 : key === got;
         return same ? { points: 1, isCorrect: true } : WRONG;
       }
       case 'text': {
-        const plainGot = textForm(text, { optionalWords: spec.optionalWords });
-        if ((spec.reject ?? []).some((r) => textForm(r, { optionalWords: spec.optionalWords }) === plainGot)) {
-          return WRONG;
-        }
-        const got = textForm(text, spec);
-        if (!got) return WRONG;
-        return spec.accepted.some((a) => textForm(a, spec) === got) ? { points: 1, isCorrect: true } : WRONG;
+        const echoes = echoWords(stem);
+        const rejected = new Set(
+          (spec.reject ?? []).map((r) => textForm(r, { optionalWords: spec.optionalWords })),
+        );
+        const isRejected = (answer: string) =>
+          readings(answer).some((r) => rejected.has(textForm(r, { optionalWords: spec.optionalWords })));
+        const isAccepted = (answer: string) =>
+          readings(answer).some((reading) =>
+            spec.accepted.some((a) => {
+              const optionalWords = [...(spec.optionalWords ?? []), ...droppableEchoes(echoes, [a])];
+              const got = textForm(reading, { ...spec, optionalWords });
+              return got !== '' && got === textForm(a, spec);
+            }),
+          );
+        // "asosiasi atau perumpamaan": every alternative given must be right.
+        const parts = alternatives(text);
+        const all = [text, ...(parts.length > 1 ? parts : [])];
+        if (all.some(isRejected)) return WRONG;
+        const ok = isAccepted(text) || (parts.length > 1 && parts.every(isAccepted));
+        return ok ? { points: 1, isCorrect: true } : WRONG;
       }
       case 'set': {
         const keys = spec.items.map((alts) => new Set(alts.map((a) => textForm(a, spec))));
-        const used = new Set<number>();
-        let hit = 0;
-        let miss = 0;
-        const parts = new Set(splitList(text).map((p) => textForm(p, spec)).filter(Boolean));
-        for (const part of parts) {
-          const at = keys.findIndex((k, i) => !used.has(i) && k.has(part));
-          if (at >= 0) {
-            used.add(at);
-            hit += 1;
-          } else {
-            miss += 1;
-          }
-        }
         const need = Math.min(spec.need ?? keys.length, keys.length);
-        // Naming more right items than needed is fine; each wrong one cancels a right one.
-        const points = Math.min(1, Math.max(0, (Math.min(hit, need) - miss) / need));
-        return { points, isCorrect: hit >= need && miss === 0 };
+        const partRules = {
+          ...spec,
+          optionalWords: [...(spec.optionalWords ?? []), ...droppableEchoes(echoWords(stem), spec.items.flat())],
+        };
+        const score = (answer: string): IsianResult => {
+          const used = new Set<number>();
+          let hit = 0;
+          let miss = 0;
+          const parts = new Set(splitList(answer).map((p) => textForm(p, partRules)).filter(Boolean));
+          for (const part of parts) {
+            const at = keys.findIndex((k, i) => !used.has(i) && k.has(part));
+            if (at >= 0) {
+              used.add(at);
+              hit += 1;
+            } else {
+              miss += 1;
+            }
+          }
+          // Naming more right items than needed is fine; each wrong one cancels a right one.
+          const points = Math.min(1, Math.max(0, (Math.min(hit, need) - miss) / need));
+          return { points, isCorrect: hit >= need && miss === 0 };
+        };
+        // "metodenya adalah naskah, memoriter" is read from after "adalah" too.
+        return readings(text)
+          .map(score)
+          .reduce((best, r) => (r.points > best.points ? r : best), WRONG);
       }
     }
   } catch {
@@ -398,7 +577,7 @@ export function isianSpecIssues(spec: IsianSpec, unit?: string): string[] {
     else if (spec.simplest && !inSimplestForm(spec.value)) {
       issues.push(`number answer "${spec.value}" is marked simplest but is not in lowest terms`);
     }
-    if (unit && key && !gradeIsian(spec, `${spec.value} ${unit}`, unit).isCorrect) {
+    if (unit && key && !gradeIsian(spec, `${spec.value} ${unit}`, { unit }).isCorrect) {
       issues.push(`the key typed with its unit ("${spec.value} ${unit}") would not match`);
     }
   }

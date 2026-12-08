@@ -118,27 +118,48 @@ How answers are compared (`src/domain/isian.ts`):
 
 - **number**: Indonesian formats. A comma is the decimal mark. A dot is a
   thousands separator only in a proper group pattern (`4.608` = 4608,
-  `1.250.000`), otherwise a decimal point (`1.5`, `0.625`). Fractions (`5/12`,
+  `1.250.000`), otherwise a decimal point (`1.5`, `0.625`). Digits with a scale
+  word count (`15 ribu`, `1,5 juta`); numbers written in words do not. Fractions (`5/12`,
   `1 1/2`) are compared exactly. `simplest` accepts only a whole number or a
   fraction in lowest terms. The `unit` is shown beside the box and may also be
-  typed (`625 mL`, `625ml`); another unit is wrong. Arabic-Indic digits count as
-  digits.
+  typed (`625 mL`, `625ml`); another unit is wrong. Rupiah may come first and
+  in any common form (`Rp 40.000`, `Rp40.000,-`, `40.000 rupiah`). An
+  English-style grouping (`15,000`, `118,000`) also gets its English reading,
+  since children see both. Arabic-Indic digits and the Arabic separators ٫ ٬
+  count as digits and separators.
 - **time**: `3.30`, `03:30`, `pukul 3.30 WIB`. `clock12` also accepts 15.30 for
   03:30, for a question that does not say morning or afternoon.
 - **text**: case, accents, punctuation, extra spaces and a leading honorific
   (`Pak`, `Bu`, `si`, …) are ignored, and `optionalWords` may be typed or left
-  out. Arabic is compared without harakat, with أ/إ/آ as ا, ى as ي and ة as ه.
-  Otherwise the answer must equal one of `accepted`: there is **no fuzzy
-  matching**, so list every spelling you accept.
+  out. Spaces and hyphens inside an answer do not count (`sa-ko-la` = `sakola`,
+  `ke satu` = `kesatu`). Arabic is compared without harakat, with أ/إ/آ as ا,
+  ى as ي and ة as ه. Otherwise the answer must equal one of `accepted`: there
+  is **no fuzzy matching**, so list every spelling you accept. Two answers
+  joined by `atau` or `/` count only when both are accepted.
 - **translit** (text and set): folds the spelling variants of transliterated
   Arabic names: the article (al-, ash-, as-, …), hyphens and apostrophes,
-  sy/sh, kh, dz/dh, ts/th, gh, q/k, a final -h after a vowel, and doubled
-  letters. Al-Ikhlas, Al-iklas and Al Ikhlas all match. Put near misses that
+  sy/sh, kh, dz/dh, ts/th, gh, q/k, o/a (the pesantren spelling Shomad,
+  Muqoddim), a final -h after a vowel, and doubled letters. Al-Ikhlas, Al-iklas and Al Ikhlas all match. Put near misses that
   must stay wrong in `reject`.
 - **set**: the parts may come in any order, separated by commas, `dan`, `serta`
   or `&`. Each item lists its own spellings. Scored like `pgk_multi`:
   (right − extra) / number of items. With `"need": 3` the student names any 3
   of a longer list ("sebutkan 3 macam pidato"); naming more right ones is fine.
+
+Children often answer in a sentence, so two rules read past it:
+
+- **Words from the question** may be repeated: "perihal surat" counts for
+  "Bagian surat … disebut ….", key `perihal`. Words that belong to the key are
+  never dropped, and a word the question marks out (`*tinggi*`, `"tinggi"`,
+  `**tinggi**`) is the subject being asked about, never an echo: so mark that
+  word in the stem.
+- **A restated question** is read from after `adalah`, `yaitu`, `ialah`,
+  `artinya`, `berarti`, `maksudnya` or `merupakan`: "buah hati artinya anak"
+  gives "anak".
+- **A number or time inside a sentence** counts when it is the only one:
+  "Maryam lahir pada tanggal 10 bulan Maret" gives 10. Two numbers ("10 Maret
+  2015") are ambiguous and wrong, and a different unit after the number ("625
+  L" for an mL item) is wrong.
 
 A wrong answer never costs points. The key is frozen in the attempt's item
 snapshot like any other key, and the typed text is stored as typed. The score is

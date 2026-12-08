@@ -86,6 +86,8 @@ export type RunnerQuestion = {
 
 export type ReviewExtras = {
   answer: AnswerKey;
+  /** The question as written (markdown): isian grading lets a student repeat its words. */
+  stem: string;
   explanationHtml: string;
   explanationFigure: PreparedFigure | null;
 };
@@ -268,6 +270,7 @@ export function loadReviewExtras(
     if (!answer) continue;
     out[row.id] = {
       answer: answer as AnswerKey,
+      stem: row.stemMd,
       explanationHtml: renderRichText(row.explanationMd),
       explanationFigure: prepareFigure(row.explanationFigureJson),
     };

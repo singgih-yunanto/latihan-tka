@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import type { AnswerKey, Response } from './question';
-import { gradeIsian } from './isian';
+import { gradeIsian, type IsianContext } from './isian';
 import { DEFAULT_SCORING, type QuestionType, type ScoringRules, type Subject } from './exam';
 
 /**
@@ -33,8 +33,8 @@ export function scoreItem(
   answer: AnswerKey,
   response: Response | null,
   rules: ScoringRules = DEFAULT_SCORING,
-  /** isian only: the unit shown beside the box, which the student may also type. */
-  unit?: string,
+  /** isian only: the unit beside the box and the question text. */
+  isian: IsianContext = {},
 ): ItemScore {
   const pointsMax = 1;
   if (!response) return { points: 0, pointsMax, isCorrect: false };
@@ -96,7 +96,7 @@ export function scoreItem(
     response.kind === 'isian' &&
     typeof response.text === 'string'
   ) {
-    const result = gradeIsian(answer.spec, response.text, unit);
+    const result = gradeIsian(answer.spec, response.text, isian);
     return partial(result.points, result.isCorrect);
   }
 

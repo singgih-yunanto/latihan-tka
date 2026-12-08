@@ -23,6 +23,7 @@ function ringkasJawaban(
   answer: AnswerKey | undefined,
   labelOf: (id: string) => string,
   unit?: string,
+  stem?: string,
 ): { murid: string; kunci: string; cocok: boolean } {
   if (!answer) return { murid: '-', kunci: '-', cocok: false };
 
@@ -31,7 +32,7 @@ function ringkasJawaban(
     return {
       murid: text || '-',
       kunci: isianKeyText(answer.spec, unit),
-      cocok: gradeIsian(answer.spec, text, unit).isCorrect,
+      cocok: gradeIsian(answer.spec, text, { unit, stem }).isCorrect,
     };
   }
 
@@ -250,6 +251,7 @@ export async function AttemptReview({ attemptId, basePath, canReset = true, erro
                 extra?.answer,
                 labelOf,
                 question.isian?.unit ?? undefined,
+                extra?.stem,
               );
               const poin = view.points[question.id];
               const tepat = poin !== undefined && poin !== null ? poin >= 1 : murid !== '-' && cocok;

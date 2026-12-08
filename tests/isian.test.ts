@@ -11,7 +11,7 @@ import {
 import { bankQuestionSchema, splitQuestion } from '../src/domain/question';
 import { scoreItem } from '../src/domain/scoring';
 
-const ok = (spec: IsianSpec, typed: string, unit?: string) => gradeIsian(spec, typed, unit).isCorrect;
+const ok = (spec: IsianSpec, typed: string, unit?: string) => gradeIsian(spec, typed, { unit }).isCorrect;
 
 describe('Indonesian numbers', () => {
   const value = (text: string) => {
@@ -57,11 +57,34 @@ describe('isian number answers', () => {
     expect(ok(mL, '0,625 L', 'mL')).toBe(false);
   });
 
-  it('reads 4.608 as Indonesian thousands but 4,608 as a decimal', () => {
+  it('reads 4.608 as Indonesian thousands, and gives 4,608 its English reading too', () => {
     const vol: IsianSpec = { mode: 'number', value: '4608' };
     expect(ok(vol, '4.608 cm3', 'cm3')).toBe(true);
     expect(ok(vol, '4608 cm³', 'cm3')).toBe(true);
-    expect(ok(vol, '4,608')).toBe(false);
+    expect(ok(vol, '4,608')).toBe(true);
+    expect(ok(vol, '4,6')).toBe(false);
+    expect(ok(vol, '46,08')).toBe(false);
+  });
+
+  it('reads the forms an Arabic lesson produces', () => {
+    // أجب هذه الأسئلة بكتابة أعدادها: the book writes Arabic-Indic digits.
+    const big: IsianSpec = { mode: 'number', value: '118000' };
+    for (const typed of ['118000', '118.000', '١١٨٠٠٠', '١١٨٬٠٠٠', '118,000']) {
+      expect(ok(big, typed), typed).toBe(true);
+    }
+    // The English reading applies to the exact grouping pattern only.
+    expect(ok({ mode: 'number', value: '15' }, '15,000')).toBe(true);
+    expect(ok({ mode: 'number', value: '2.5' }, '2,500')).toBe(true);
+    expect(ok({ mode: 'number', value: '2500' }, '2,5')).toBe(false);
+    expect(ok({ mode: 'number', value: '1.5' }, '١٫٥')).toBe(true);
+  });
+
+  it('takes rupiah before or after the amount', () => {
+    const change: IsianSpec = { mode: 'number', value: '40000' };
+    for (const typed of ['40.000', 'Rp 40.000', 'Rp40.000', 'rp. 40.000', '40.000 rupiah', 'Rp 40.000,-', '40000 Rp']) {
+      expect(ok(change, typed, 'rupiah'), typed).toBe(true);
+    }
+    expect(ok(change, 'Rp 4.000', 'rupiah')).toBe(false);
   });
 
   it('compares fractions exactly and can demand lowest terms', () => {
@@ -86,6 +109,13 @@ describe('isian time answers', () => {
     expect(parseTime('7')).toBe(420);
     expect(parseTime('25.00')).toBeNull();
     expect(parseTime('3.75')).toBeNull();
+  });
+
+  it('takes 14.45 and 02.45 for الساعة الثالثة إلا الربع نهارا with clock12', () => {
+    const spec: IsianSpec = { mode: 'time', value: '14:45', clock12: true };
+    expect(ok(spec, '14.45')).toBe(true);
+    expect(ok(spec, '2.45')).toBe(true);
+    expect(ok(spec, '3.45')).toBe(false);
   });
 
   it('takes the afternoon reading only with clock12', () => {
@@ -286,5 +316,136 @@ describe('isian in a bank file', () => {
     expect(isianKeyText({ mode: 'time', value: '03:30' })).toBe('03.30');
     expect(isianKeyText({ mode: 'set', items: [['Asia'], ['Australia', 'Benua Australia']] })).toBe('Asia, Australia');
     expect(isianSpecIssues({ mode: 'time', value: '25:00' })).toHaveLength(1);
+  });
+});
+
+describe('answers written in context', () => {
+  it('lets a student repeat words from the question', () => {
+    const spec: IsianSpec = { mode: 'text', accepted: ['perihal', 'hal'] };
+    const stem = 'Bagian surat resmi yang berisi pokok surat secara singkat disebut ....';
+    for (const typed of ['perihal surat', 'hal surat', 'perihal surat resmi', 'perihal']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(true);
+    }
+    // Question words alone, or a wrong word beside them, are still wrong.
+    for (const typed of ['surat resmi', 'pokok surat', 'isi surat']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(false);
+    }
+  });
+
+  it('never treats the word being asked about as an echo', () => {
+    const spec: IsianSpec = { mode: 'text', accepted: ['rendah', 'pendek'] };
+    const stem = 'Antonim kata *tinggi* pada kalimat tersebut adalah ....';
+    expect(gradeIsian(spec, 'rendah', { stem }).isCorrect).toBe(true);
+    expect(gradeIsian(spec, 'antonim kata rendah', { stem }).isCorrect).toBe(true);
+    expect(gradeIsian(spec, 'tinggi rendah', { stem }).isCorrect).toBe(false);
+  });
+
+  it('keeps words that belong to the key', () => {
+    const spec: IsianSpec = { mode: 'text', accepted: ['kepala surat'] };
+    const stem = 'Bagian surat yang memuat nama dan alamat instansi disebut ....';
+    expect(gradeIsian(spec, 'kepala surat', { stem }).isCorrect).toBe(true);
+    expect(gradeIsian(spec, 'kepala', { stem }).isCorrect).toBe(false);
+  });
+
+  it('drops question words from each part of a list', () => {
+    const spec: IsianSpec = { mode: 'set', need: 2, items: [['naskah'], ['memoriter'], ['impromptu']] };
+    const stem = 'Sebutkan 2 metode pidato!';
+    expect(gradeIsian(spec, 'metode naskah dan metode memoriter', { stem }).isCorrect).toBe(true);
+  });
+
+  it('finds the one number inside a sentence', () => {
+    const spec: IsianSpec = { mode: 'number', value: '10' };
+    const stem = 'Maryam berkata:\n\nوُلِدْتُ فِي الْيَوْمِ الْعَاشِرِ مِنْ مارس\n\nMaryam lahir pada tanggal berapa?';
+    for (const typed of ['maryam lahir pada tanggal 10 bulan maret', 'tanggal 10', '10 Maret']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(true);
+    }
+    // Two numbers are ambiguous, and a wrong one is wrong.
+    for (const typed of ['tanggal 11', 'bukan 9 tapi 10', '10 maret 2015']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(false);
+    }
+  });
+
+  it('keeps a different unit inside a sentence wrong', () => {
+    const spec: IsianSpec = { mode: 'number', value: '625' };
+    expect(gradeIsian(spec, 'isi tiap gelas 625 mL', { unit: 'mL' }).isCorrect).toBe(true);
+    expect(gradeIsian(spec, 'isi tiap gelas 625 L', { unit: 'mL' }).isCorrect).toBe(false);
+    expect(gradeIsian(spec, 'isinya 625 gelas', { unit: 'mL' }).isCorrect).toBe(true);
+    const money: IsianSpec = { mode: 'number', value: '40000' };
+    expect(gradeIsian(money, 'kembaliannya Rp 40.000', { unit: 'rupiah' }).isCorrect).toBe(true);
+  });
+
+  it('finds the one clock time inside a sentence', () => {
+    const spec: IsianSpec = { mode: 'time', value: '14:45', clock12: true };
+    expect(gradeIsian(spec, 'jam tiga kurang seperempat yaitu 14.45').isCorrect).toBe(true);
+    expect(gradeIsian(spec, 'antara 14.30 dan 14.45').isCorrect).toBe(false);
+  });
+});
+
+describe('more ways children write a right answer', () => {
+  it('folds the pesantren o for a in transliterated names, without mixing names up', () => {
+    const shamad: IsianSpec = { mode: 'text', accepted: ['Ash-Shamad', 'As-Samad'], translit: true };
+    for (const typed of ['Assomad', 'Ash Shomad', 'as-somad']) expect(ok(shamad, typed), typed).toBe(true);
+    const muqaddim: IsianSpec = {
+      mode: 'text',
+      accepted: ['Al-Muqaddim'],
+      translit: true,
+      reject: ['Al-Muqtadir', "Al-Mu'akhkhir"],
+    };
+    expect(ok(muqaddim, 'Muqoddim')).toBe(true);
+    expect(ok(muqaddim, 'Al-Muqtadir')).toBe(false);
+    expect(ok({ mode: 'text', accepted: ['Al-Qadir'], translit: true }, 'Al-Qodir')).toBe(true);
+    expect(ok({ mode: 'text', accepted: ['Al-Qadir'], translit: true }, 'Al-Qohhar')).toBe(false);
+    // Without translit, o and a stay different.
+    expect(ok({ mode: 'text', accepted: ['sakola'] }, 'sakolo')).toBe(false);
+  });
+
+  it('reads the answer after "artinya / adalah / yaitu"', () => {
+    const spec: IsianSpec = { mode: 'text', accepted: ['anak'] };
+    const stem = 'Tuliskan arti ungkapan **buah hati**.';
+    for (const typed of ['buah hati artinya anak', 'jawabannya adalah anak', 'yaitu anak']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(true);
+    }
+    for (const typed of ['buah hati artinya kekasih', 'anak artinya kekasih']) {
+      expect(gradeIsian(spec, typed, { stem }).isCorrect, typed).toBe(false);
+    }
+  });
+
+  it('accepts two answers joined by "atau" only when both are right', () => {
+    const spec: IsianSpec = {
+      mode: 'text',
+      accepted: ['asosiasi', 'perumpamaan', 'simile'],
+      optionalWords: ['majas'],
+    };
+    expect(ok(spec, 'majas asosiasi atau perumpamaan')).toBe(true);
+    expect(ok(spec, 'simile / perumpamaan')).toBe(true);
+    expect(ok(spec, 'perumpamaan atau metafora')).toBe(false);
+    expect(ok(spec, 'metafora atau')).toBe(false);
+  });
+
+  it('a rejected name stays wrong even beside a right one', () => {
+    const spec: IsianSpec = { mode: 'text', accepted: ['Al-Ikhlas'], translit: true, reject: ['Al-Falaq'] };
+    expect(ok(spec, 'Al-Ikhlas atau Al-Falaq')).toBe(false);
+  });
+
+  it('ignores spaces and hyphens inside an answer', () => {
+    expect(ok({ mode: 'text', accepted: ['sakola'] }, 'sa-ko-la')).toBe(true);
+    expect(ok({ mode: 'text', accepted: ['oleh-oleh'] }, 'oleh oleh')).toBe(true);
+    expect(ok({ mode: 'text', accepted: ['kesatu'] }, 'ke satu')).toBe(true);
+    expect(ok({ mode: 'text', accepted: ['sakola'] }, 'sa-ku-la')).toBe(false);
+  });
+
+  it('reads digits with ribu, juta or miliar, but not numbers in words', () => {
+    expect(ok({ mode: 'number', value: '15000' }, '15 ribu')).toBe(true);
+    expect(ok({ mode: 'number', value: '15000' }, '15rb')).toBe(true);
+    expect(ok({ mode: 'number', value: '1500000' }, '1,5 juta')).toBe(true);
+    expect(ok({ mode: 'number', value: '40000' }, 'Rp 40 ribu', 'rupiah')).toBe(true);
+    expect(gradeIsian({ mode: 'number', value: '40000' }, 'kembaliannya 40 ribu rupiah', { unit: 'rupiah' }).isCorrect).toBe(true);
+    expect(ok({ mode: 'number', value: '1500' }, '15 ribu')).toBe(false);
+    expect(ok({ mode: 'number', value: '15000' }, 'lima belas ribu')).toBe(false);
+  });
+
+  it('reads a list after "adalah"', () => {
+    const spec: IsianSpec = { mode: 'set', need: 2, items: [['naskah'], ['memoriter'], ['impromptu']] };
+    expect(gradeIsian(spec, 'metodenya adalah naskah dan memoriter').isCorrect).toBe(true);
   });
 });

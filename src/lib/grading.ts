@@ -93,7 +93,7 @@ export function gradeAndClose(attemptId: number): GradeOutcome | null {
             item.answer,
             response,
             rules,
-            item.body?.kind === 'isian' ? item.body.unit : undefined,
+            { unit: item.body?.kind === 'isian' ? item.body.unit : undefined, stem: row.stemMd },
           )
         : { points: 0, pointsMax: 1, isCorrect: false };
 
