@@ -130,6 +130,27 @@
         { "key": "menerapkan", "label": "Menerapkan" },
         { "key": "menalar", "label": "Menalar" }
       ]
+    },
+    {
+      "key": "ipas_smt1",
+      "label": "IPAS · Semester 1",
+      "short": "IPAS 1",
+      "provisional": true,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "organ_tubuh", "label": "Sistem organ tubuh & kesehatan", "target": 15 },
+        { "key": "energi", "label": "Hemat energi & energi alternatif", "target": 12 },
+        { "key": "tata_surya", "label": "Tata surya, rotasi & revolusi", "target": 12 },
+        { "key": "sejarah_kemerdekaan", "label": "Perjuangan & kemerdekaan", "target": 11 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
     }
   ],
   "questionTypes": ["pg", "pgk_multi", "pgk_kategori", "isian"],

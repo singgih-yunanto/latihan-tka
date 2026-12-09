@@ -1,0 +1,429 @@
+{
+  "batch": "ipas1-tata-surya-01",
+  "note": "IPAS semester 1: tata surya, rotasi dan revolusi Bumi (standard grade-6 material)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-ipa-0034",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pusat tata surya kita adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Matahari"
+        },
+        {
+          "id": "b",
+          "text": "Bumi"
+        },
+        {
+          "id": "c",
+          "text": "Bulan"
+        },
+        {
+          "id": "d",
+          "text": "Jupiter"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Semua planet beredar mengelilingi Matahari."
+    },
+    {
+      "id": "amq6-ipa-0035",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Planet yang paling dekat dengan Matahari adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Merkurius"
+        },
+        {
+          "id": "b",
+          "text": "Venus"
+        },
+        {
+          "id": "c",
+          "text": "Bumi"
+        },
+        {
+          "id": "d",
+          "text": "Neptunus"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Urutan planet: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus."
+    },
+    {
+      "id": "amq6-ipa-0036",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Planet terbesar dalam tata surya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jupiter"
+        },
+        {
+          "id": "b",
+          "text": "Saturnus"
+        },
+        {
+          "id": "c",
+          "text": "Bumi"
+        },
+        {
+          "id": "d",
+          "text": "Mars"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jupiter adalah planet terbesar; Merkurius yang terkecil."
+    },
+    {
+      "id": "amq6-ipa-0037",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Planet yang dijuluki \"planet merah\" adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mars"
+        },
+        {
+          "id": "b",
+          "text": "Venus"
+        },
+        {
+          "id": "c",
+          "text": "Merkurius"
+        },
+        {
+          "id": "d",
+          "text": "Uranus"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Permukaan Mars berwarna kemerahan karena tanahnya mengandung besi oksida."
+    },
+    {
+      "id": "amq6-ipa-0038",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Rotasi Bumi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "perputaran Bumi pada porosnya"
+        },
+        {
+          "id": "b",
+          "text": "peredaran Bumi mengelilingi Matahari"
+        },
+        {
+          "id": "c",
+          "text": "peredaran Bulan mengelilingi Bumi"
+        },
+        {
+          "id": "d",
+          "text": "perputaran Matahari pada porosnya"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rotasi = berputar pada poros. Revolusi = beredar mengelilingi Matahari."
+    },
+    {
+      "id": "amq6-ipa-0039",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Terjadinya siang dan malam merupakan akibat dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rotasi Bumi"
+        },
+        {
+          "id": "b",
+          "text": "revolusi Bumi"
+        },
+        {
+          "id": "c",
+          "text": "revolusi Bulan"
+        },
+        {
+          "id": "d",
+          "text": "gerhana Matahari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Karena Bumi berputar pada porosnya, bagian yang menghadap Matahari mengalami siang, yang membelakangi mengalami malam."
+    },
+    {
+      "id": "amq6-ipa-0040",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap peristiwa berikut terjadi akibat rotasi atau revolusi Bumi.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "pergantian siang dan malam"
+        },
+        {
+          "id": "s2",
+          "text": "pergantian musim"
+        },
+        {
+          "id": "s3",
+          "text": "perbedaan waktu antara WIB, WITA, dan WIT"
+        },
+        {
+          "id": "s4",
+          "text": "Matahari tampak terbit di timur dan terbenam di barat"
+        },
+        {
+          "id": "s5",
+          "text": "perhitungan satu tahun kalender Masehi"
+        }
+      ],
+      "categories": [
+        {
+          "id": "rotasi",
+          "label": "Akibat rotasi Bumi"
+        },
+        {
+          "id": "revolusi",
+          "label": "Akibat revolusi Bumi"
+        }
+      ],
+      "answer": {
+        "s1": "rotasi",
+        "s2": "revolusi",
+        "s3": "rotasi",
+        "s4": "rotasi",
+        "s5": "revolusi"
+      },
+      "explanation": "Rotasi: siang-malam, perbedaan waktu, gerak semu harian Matahari. Revolusi: pergantian musim dan perhitungan kalender (satu tahun)."
+    },
+    {
+      "id": "amq6-ipa-0041",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Di Jakarta (WIB) pukul 08.00. Pada saat yang sama, pukul berapa di Jayapura (WIT)?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10.00"
+        },
+        {
+          "id": "b",
+          "text": "09.00"
+        },
+        {
+          "id": "c",
+          "text": "07.00"
+        },
+        {
+          "id": "d",
+          "text": "06.00"
+        }
+      ],
+      "answer": "a",
+      "explanation": "WIT lebih cepat 2 jam dari WIB, karena Bumi berotasi dari barat ke timur. 08.00 + 2 jam = 10.00."
+    },
+    {
+      "id": "amq6-ipa-0042",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pergantian musim di Bumi terjadi karena revolusi Bumi dan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sumbu Bumi yang miring"
+        },
+        {
+          "id": "b",
+          "text": "Bulan yang mengelilingi Bumi"
+        },
+        {
+          "id": "c",
+          "text": "Matahari yang berputar mengelilingi Bumi"
+        },
+        {
+          "id": "d",
+          "text": "jarak Bumi ke Mars"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sumbu Bumi miring sekitar 23,5°, sehingga saat berevolusi belahan Bumi bergantian lebih banyak menerima sinar Matahari."
+    },
+    {
+      "id": "amq6-ipa-0043",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Gerhana Matahari terjadi ketika ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bulan berada di antara Matahari dan Bumi"
+        },
+        {
+          "id": "b",
+          "text": "Bumi berada di antara Matahari dan Bulan"
+        },
+        {
+          "id": "c",
+          "text": "Matahari berada di antara Bumi dan Bulan"
+        },
+        {
+          "id": "d",
+          "text": "Mars berada di antara Bumi dan Matahari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bulan menutupi cahaya Matahari yang menuju Bumi. Pada gerhana Bulan, Bumi yang berada di tengah."
+    },
+    {
+      "id": "amq6-ipa-0044",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk planet luar (letaknya lebih jauh dari sabuk asteroid)? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jupiter"
+        },
+        {
+          "id": "b",
+          "text": "Saturnus"
+        },
+        {
+          "id": "c",
+          "text": "Neptunus"
+        },
+        {
+          "id": "d",
+          "text": "Venus"
+        },
+        {
+          "id": "e",
+          "text": "Mars"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Planet luar: Jupiter, Saturnus, Uranus, Neptunus. Merkurius, Venus, Bumi, dan Mars adalah planet dalam."
+    },
+    {
+      "id": "amq6-ipa-0045",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bulan disebut satelit Bumi karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bulan beredar mengelilingi Bumi"
+        },
+        {
+          "id": "b",
+          "text": "Bulan memancarkan cahaya sendiri"
+        },
+        {
+          "id": "c",
+          "text": "Bulan lebih besar daripada Bumi"
+        },
+        {
+          "id": "d",
+          "text": "Bulan adalah sebuah planet"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Satelit adalah benda langit yang beredar mengelilingi planet. Bulan memantulkan cahaya Matahari, tidak bercahaya sendiri."
+    },
+    {
+      "id": "amq6-ipa-0046",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "jam",
+      "stem": "Bumi memerlukan waktu sekitar ... jam untuk sekali berotasi.",
+      "answer": {
+        "mode": "number",
+        "value": "24"
+      },
+      "explanation": "Satu kali rotasi Bumi kurang lebih 24 jam (satu hari)."
+    },
+    {
+      "id": "amq6-ipa-0047",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "hari",
+      "stem": "Bumi memerlukan waktu sekitar ... hari untuk sekali berevolusi mengelilingi Matahari.",
+      "answer": {
+        "mode": "number",
+        "value": "365"
+      },
+      "explanation": "Satu kali revolusi Bumi sekitar 365¼ hari (satu tahun)."
+    },
+    {
+      "id": "amq6-ipa-0048",
+      "subject": "ipas_smt1",
+      "domain": "tata_surya",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Planet keempat dari Matahari adalah ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Mars"
+        ]
+      },
+      "explanation": "Urutan: Merkurius, Venus, Bumi, Mars."
+    }
+  ]
+}

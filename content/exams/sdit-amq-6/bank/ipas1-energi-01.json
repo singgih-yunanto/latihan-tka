@@ -1,0 +1,437 @@
+{
+  "batch": "ipas1-energi-01",
+  "note": "IPAS semester 1: hemat energi, energi alternatif, perubahan iklim dan mitigasi (standard grade-6 material)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-ipa-0020",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sumber energi yang tidak dapat diperbarui adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "minyak bumi"
+        },
+        {
+          "id": "b",
+          "text": "sinar matahari"
+        },
+        {
+          "id": "c",
+          "text": "angin"
+        },
+        {
+          "id": "d",
+          "text": "air terjun"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Minyak bumi, batu bara, dan gas alam adalah bahan bakar fosil yang terbentuk jutaan tahun dan tidak dapat diperbarui."
+    },
+    {
+      "id": "amq6-ipa-0021",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap sumber energi berikut terbarukan atau tidak terbarukan.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "batu bara"
+        },
+        {
+          "id": "s2",
+          "text": "sinar matahari"
+        },
+        {
+          "id": "s3",
+          "text": "gas alam"
+        },
+        {
+          "id": "s4",
+          "text": "angin"
+        },
+        {
+          "id": "s5",
+          "text": "panas bumi"
+        },
+        {
+          "id": "s6",
+          "text": "minyak bumi"
+        }
+      ],
+      "categories": [
+        {
+          "id": "ya",
+          "label": "Terbarukan"
+        },
+        {
+          "id": "tidak",
+          "label": "Tidak terbarukan"
+        }
+      ],
+      "answer": {
+        "s1": "tidak",
+        "s2": "ya",
+        "s3": "tidak",
+        "s4": "ya",
+        "s5": "ya",
+        "s6": "tidak"
+      },
+      "explanation": "Matahari, angin, dan panas bumi tidak akan habis (terbarukan). Batu bara, gas alam, dan minyak bumi adalah energi fosil."
+    },
+    {
+      "id": "amq6-ipa-0022",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Alat yang mengubah energi cahaya matahari menjadi energi listrik adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "panel surya (sel surya)"
+        },
+        {
+          "id": "b",
+          "text": "kincir angin"
+        },
+        {
+          "id": "c",
+          "text": "bendungan"
+        },
+        {
+          "id": "d",
+          "text": "generator diesel"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Panel surya mengubah cahaya matahari menjadi listrik, seperti pada PLTS."
+    },
+    {
+      "id": "amq6-ipa-0023",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pembangkit listrik yang memanfaatkan tenaga angin disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "PLTB (Pembangkit Listrik Tenaga Bayu)"
+        },
+        {
+          "id": "b",
+          "text": "PLTA (Pembangkit Listrik Tenaga Air)"
+        },
+        {
+          "id": "c",
+          "text": "PLTP (Pembangkit Listrik Tenaga Panas Bumi)"
+        },
+        {
+          "id": "d",
+          "text": "PLTU (Pembangkit Listrik Tenaga Uap)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bayu berarti angin. PLTB menggunakan kincir (turbin) angin."
+    },
+    {
+      "id": "amq6-ipa-0024",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Biogas dapat dibuat dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kotoran ternak"
+        },
+        {
+          "id": "b",
+          "text": "batu bara"
+        },
+        {
+          "id": "c",
+          "text": "pasir pantai"
+        },
+        {
+          "id": "d",
+          "text": "plastik bekas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Biogas dihasilkan dari penguraian bahan organik seperti kotoran ternak; bisa dipakai untuk memasak."
+    },
+    {
+      "id": "amq6-ipa-0025",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pembakaran bahan bakar fosil menghasilkan gas karbon dioksida. Jika terlalu banyak, gas ini menyebabkan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pemanasan global karena efek rumah kaca"
+        },
+        {
+          "id": "b",
+          "text": "udara menjadi lebih segar"
+        },
+        {
+          "id": "c",
+          "text": "lapisan es di kutub bertambah tebal"
+        },
+        {
+          "id": "d",
+          "text": "tanaman tidak bisa berfotosintesis sama sekali"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Karbon dioksida menahan panas di atmosfer (efek rumah kaca), sehingga suhu bumi naik dan iklim berubah."
+    },
+    {
+      "id": "amq6-ipa-0026",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Manakah contoh tindakan menghemat energi listrik di rumah? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mematikan lampu saat siang hari atau saat ruangan kosong"
+        },
+        {
+          "id": "b",
+          "text": "mencabut pengisi daya (charger) yang tidak dipakai"
+        },
+        {
+          "id": "c",
+          "text": "menggunakan lampu LED yang hemat energi"
+        },
+        {
+          "id": "d",
+          "text": "membiarkan televisi menyala saat tidur"
+        },
+        {
+          "id": "e",
+          "text": "membuka pintu kulkas terlalu lama"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Mematikan lampu, mencabut charger, dan memakai lampu hemat energi mengurangi pemakaian listrik."
+    },
+    {
+      "id": "amq6-ipa-0027",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jarak rumah Rina ke sekolah hanya 1 km. Cara berangkat sekolah yang paling hemat energi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bersepeda atau berjalan kaki"
+        },
+        {
+          "id": "b",
+          "text": "diantar dengan mobil pribadi"
+        },
+        {
+          "id": "c",
+          "text": "naik sepeda motor sendirian"
+        },
+        {
+          "id": "d",
+          "text": "naik taksi setiap hari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bersepeda dan berjalan kaki tidak memakai bahan bakar dan tidak menghasilkan asap."
+    },
+    {
+      "id": "amq6-ipa-0028",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Upaya mengurangi penyebab perubahan iklim, misalnya menghemat energi dan menanam pohon, disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mitigasi"
+        },
+        {
+          "id": "b",
+          "text": "adaptasi"
+        },
+        {
+          "id": "c",
+          "text": "evakuasi"
+        },
+        {
+          "id": "d",
+          "text": "reboisasi saja"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Mitigasi = mengurangi penyebab perubahan iklim. Adaptasi = menyesuaikan diri dengan dampaknya."
+    },
+    {
+      "id": "amq6-ipa-0029",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sebuah desa di pegunungan memiliki sungai berarus deras sepanjang tahun. Sumber energi alternatif yang paling cocok dimanfaatkan desa itu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tenaga air (mikrohidro)"
+        },
+        {
+          "id": "b",
+          "text": "tenaga gelombang laut"
+        },
+        {
+          "id": "c",
+          "text": "minyak bumi"
+        },
+        {
+          "id": "d",
+          "text": "batu bara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Arus sungai yang deras dapat memutar turbin pembangkit listrik tenaga air (mikrohidro)."
+    },
+    {
+      "id": "amq6-ipa-0030",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Mengapa Indonesia sangat cocok memanfaatkan energi matahari?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Karena Indonesia terletak di khatulistiwa sehingga mendapat sinar matahari hampir sepanjang tahun."
+        },
+        {
+          "id": "b",
+          "text": "Karena Indonesia memiliki musim salju."
+        },
+        {
+          "id": "c",
+          "text": "Karena matahari lebih dekat ke Indonesia daripada ke negara lain."
+        },
+        {
+          "id": "d",
+          "text": "Karena Indonesia tidak memiliki minyak bumi."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Letaknya di garis khatulistiwa membuat Indonesia disinari matahari sepanjang tahun."
+    },
+    {
+      "id": "amq6-ipa-0031",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan benar atau salah pernyataan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Panas bumi dapat dimanfaatkan untuk pembangkit listrik."
+        },
+        {
+          "id": "s2",
+          "text": "Energi fosil tidak akan pernah habis."
+        },
+        {
+          "id": "s3",
+          "text": "Menanam pohon membantu menyerap karbon dioksida."
+        },
+        {
+          "id": "s4",
+          "text": "Membakar sampah plastik mengurangi pemanasan global."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar",
+        "s4": "salah"
+      },
+      "explanation": "Panas bumi dipakai di PLTP; energi fosil bisa habis; pohon menyerap CO₂; membakar sampah menambah gas rumah kaca."
+    },
+    {
+      "id": "amq6-ipa-0032",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Gas rumah kaca utama yang dihasilkan dari pembakaran bahan bakar fosil adalah karbon ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "dioksida",
+          "karbon dioksida",
+          "co2"
+        ]
+      },
+      "explanation": "Pembakaran bahan bakar fosil menghasilkan karbon dioksida (CO₂)."
+    },
+    {
+      "id": "amq6-ipa-0033",
+      "subject": "ipas_smt1",
+      "domain": "energi",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Pembangkit listrik tenaga air disingkat ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "PLTA"
+        ]
+      },
+      "explanation": "PLTA = Pembangkit Listrik Tenaga Air."
+    }
+  ]
+}

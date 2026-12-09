@@ -1,0 +1,594 @@
+{
+  "batch": "ipas1-organ-tubuh-01",
+  "note": "IPAS semester 1: sistem pernapasan, pencernaan, peredaran darah dan cara menjaga kesehatannya (standard grade-6 material)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-ipa-0001",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Urutan jalannya udara pernapasan yang benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hidung → tenggorokan → bronkus → paru-paru (alveolus)"
+        },
+        {
+          "id": "b",
+          "text": "hidung → bronkus → tenggorokan → paru-paru (alveolus)"
+        },
+        {
+          "id": "c",
+          "text": "mulut → kerongkongan → lambung → paru-paru"
+        },
+        {
+          "id": "d",
+          "text": "hidung → paru-paru → bronkus → tenggorokan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Udara masuk lewat hidung, melewati tenggorokan (trakea), bronkus, bronkiolus, lalu sampai di alveolus dalam paru-paru."
+    },
+    {
+      "id": "amq6-ipa-0002",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pertukaran oksigen dan karbon dioksida di paru-paru terjadi di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "alveolus"
+        },
+        {
+          "id": "b",
+          "text": "trakea"
+        },
+        {
+          "id": "c",
+          "text": "diafragma"
+        },
+        {
+          "id": "d",
+          "text": "laring"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Alveolus adalah gelembung kecil di ujung bronkiolus, tempat oksigen masuk ke darah dan karbon dioksida keluar."
+    },
+    {
+      "id": "amq6-ipa-0003",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rambut halus dan lendir di dalam rongga hidung berfungsi untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyaring debu dan kotoran dari udara"
+        },
+        {
+          "id": "b",
+          "text": "mencium bau makanan"
+        },
+        {
+          "id": "c",
+          "text": "menghasilkan oksigen"
+        },
+        {
+          "id": "d",
+          "text": "mendinginkan otak"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rambut dan lendir hidung menyaring debu serta kotoran agar tidak masuk ke paru-paru."
+    },
+    {
+      "id": "amq6-ipa-0004",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pernapasan perut terjadi karena kerja otot ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "diafragma"
+        },
+        {
+          "id": "b",
+          "text": "antartulang rusuk"
+        },
+        {
+          "id": "c",
+          "text": "jantung"
+        },
+        {
+          "id": "d",
+          "text": "lambung"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pernapasan perut digerakkan oleh diafragma; pernapasan dada oleh otot antartulang rusuk."
+    },
+    {
+      "id": "amq6-ipa-0005",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Penyakit pernapasan yang disebabkan oleh bakteri dan menular lewat percikan batuk adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "TBC (tuberkulosis)"
+        },
+        {
+          "id": "b",
+          "text": "asma"
+        },
+        {
+          "id": "c",
+          "text": "anemia"
+        },
+        {
+          "id": "d",
+          "text": "maag"
+        }
+      ],
+      "answer": "a",
+      "explanation": "TBC disebabkan bakteri Mycobacterium tuberculosis dan menular lewat percikan ludah atau batuk."
+    },
+    {
+      "id": "amq6-ipa-0006",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Urutan saluran pencernaan makanan yang benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mulut → kerongkongan → lambung → usus halus → usus besar → anus"
+        },
+        {
+          "id": "b",
+          "text": "mulut → lambung → kerongkongan → usus besar → usus halus → anus"
+        },
+        {
+          "id": "c",
+          "text": "mulut → kerongkongan → usus halus → lambung → usus besar → anus"
+        },
+        {
+          "id": "d",
+          "text": "mulut → tenggorokan → paru-paru → lambung → anus"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Makanan melewati mulut, kerongkongan, lambung, usus halus, usus besar, lalu sisanya dibuang lewat anus."
+    },
+    {
+      "id": "amq6-ipa-0007",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Penyerapan sari-sari makanan ke dalam darah terutama terjadi di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "usus halus"
+        },
+        {
+          "id": "b",
+          "text": "usus besar"
+        },
+        {
+          "id": "c",
+          "text": "lambung"
+        },
+        {
+          "id": "d",
+          "text": "kerongkongan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dinding usus halus memiliki banyak jonjot (vili) untuk menyerap sari makanan."
+    },
+    {
+      "id": "amq6-ipa-0008",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Asam klorida (HCl) yang dihasilkan lambung berfungsi untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "membunuh kuman yang ikut masuk bersama makanan"
+        },
+        {
+          "id": "b",
+          "text": "menyerap air dari sisa makanan"
+        },
+        {
+          "id": "c",
+          "text": "mengunyah makanan menjadi halus"
+        },
+        {
+          "id": "d",
+          "text": "memompa darah ke seluruh tubuh"
+        }
+      ],
+      "answer": "a",
+      "explanation": "HCl di lambung membunuh kuman dan membantu kerja enzim pencernaan."
+    },
+    {
+      "id": "amq6-ipa-0009",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Doni jarang makan sayur dan buah, serta kurang minum air. Ia sering sulit buang air besar. Gangguan yang dialami Doni adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sembelit (konstipasi)"
+        },
+        {
+          "id": "b",
+          "text": "diare"
+        },
+        {
+          "id": "c",
+          "text": "maag"
+        },
+        {
+          "id": "d",
+          "text": "asma"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kurang serat dan kurang minum membuat feses keras sehingga sulit dikeluarkan: sembelit."
+    },
+    {
+      "id": "amq6-ipa-0010",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Organ yang memompa darah ke seluruh tubuh adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jantung"
+        },
+        {
+          "id": "b",
+          "text": "paru-paru"
+        },
+        {
+          "id": "c",
+          "text": "hati"
+        },
+        {
+          "id": "d",
+          "text": "ginjal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jantung memompa darah melalui pembuluh darah ke seluruh tubuh."
+    },
+    {
+      "id": "amq6-ipa-0011",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pembuluh darah yang membawa darah keluar dari jantung disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "arteri (pembuluh nadi)"
+        },
+        {
+          "id": "b",
+          "text": "vena (pembuluh balik)"
+        },
+        {
+          "id": "c",
+          "text": "kapiler"
+        },
+        {
+          "id": "d",
+          "text": "bronkus"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Arteri membawa darah dari jantung; vena membawa darah kembali ke jantung."
+    },
+    {
+      "id": "amq6-ipa-0012",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap bagian darah dengan fungsinya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "mengangkut oksigen ke seluruh tubuh"
+        },
+        {
+          "id": "s2",
+          "text": "melawan kuman penyakit"
+        },
+        {
+          "id": "s3",
+          "text": "membantu pembekuan darah saat luka"
+        }
+      ],
+      "categories": [
+        {
+          "id": "merah",
+          "label": "Sel darah merah"
+        },
+        {
+          "id": "putih",
+          "label": "Sel darah putih"
+        },
+        {
+          "id": "keping",
+          "label": "Keping darah"
+        }
+      ],
+      "answer": {
+        "s1": "merah",
+        "s2": "putih",
+        "s3": "keping"
+      },
+      "explanation": "Sel darah merah (berhemoglobin) mengangkut oksigen, sel darah putih melawan kuman, keping darah membantu pembekuan."
+    },
+    {
+      "id": "amq6-ipa-0013",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Pada peredaran darah kecil, darah mengalir dari jantung ke ... lalu kembali ke jantung.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "paru-paru"
+        },
+        {
+          "id": "b",
+          "text": "seluruh tubuh"
+        },
+        {
+          "id": "c",
+          "text": "lambung"
+        },
+        {
+          "id": "d",
+          "text": "otak saja"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Peredaran darah kecil: jantung → paru-paru → jantung. Peredaran darah besar: jantung → seluruh tubuh → jantung."
+    },
+    {
+      "id": "amq6-ipa-0014",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Seseorang mudah lelah, pucat, dan pusing karena kekurangan sel darah merah. Ia kemungkinan menderita ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "anemia"
+        },
+        {
+          "id": "b",
+          "text": "hipertensi"
+        },
+        {
+          "id": "c",
+          "text": "hemofilia"
+        },
+        {
+          "id": "d",
+          "text": "bronkitis"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Anemia adalah kekurangan sel darah merah atau hemoglobin, sehingga tubuh kurang oksigen."
+    },
+    {
+      "id": "amq6-ipa-0015",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Tentukan sistem organ tempat setiap organ berikut bekerja.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "alveolus"
+        },
+        {
+          "id": "s2",
+          "text": "usus halus"
+        },
+        {
+          "id": "s3",
+          "text": "bilik kiri jantung"
+        },
+        {
+          "id": "s4",
+          "text": "kerongkongan"
+        },
+        {
+          "id": "s5",
+          "text": "bronkus"
+        },
+        {
+          "id": "s6",
+          "text": "pembuluh vena"
+        }
+      ],
+      "categories": [
+        {
+          "id": "napas",
+          "label": "Pernapasan"
+        },
+        {
+          "id": "cerna",
+          "label": "Pencernaan"
+        },
+        {
+          "id": "darah",
+          "label": "Peredaran darah"
+        }
+      ],
+      "answer": {
+        "s1": "napas",
+        "s2": "cerna",
+        "s3": "darah",
+        "s4": "cerna",
+        "s5": "napas",
+        "s6": "darah"
+      },
+      "explanation": "Alveolus dan bronkus = pernapasan; usus halus dan kerongkongan = pencernaan; bilik jantung dan vena = peredaran darah."
+    },
+    {
+      "id": "amq6-ipa-0016",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah cara menjaga kesehatan alat pernapasan? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memakai masker di tempat berdebu atau berasap"
+        },
+        {
+          "id": "b",
+          "text": "tidak merokok dan menjauhi asap rokok"
+        },
+        {
+          "id": "c",
+          "text": "berolahraga secara teratur"
+        },
+        {
+          "id": "d",
+          "text": "membakar sampah di dekat rumah"
+        },
+        {
+          "id": "e",
+          "text": "tidur di ruangan tertutup penuh asap obat nyamuk"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Udara bersih, tanpa asap, dan olahraga teratur menjaga paru-paru. Asap sampah dan obat nyamuk merusak saluran napas."
+    },
+    {
+      "id": "amq6-ipa-0017",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah kebiasaan yang menjaga kesehatan jantung dan pembuluh darah? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "berolahraga secara teratur"
+        },
+        {
+          "id": "b",
+          "text": "mengurangi makanan berlemak dan terlalu asin"
+        },
+        {
+          "id": "c",
+          "text": "makan sayur dan buah"
+        },
+        {
+          "id": "d",
+          "text": "sering begadang dan jarang bergerak"
+        },
+        {
+          "id": "e",
+          "text": "banyak makan gorengan setiap hari"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Olahraga dan makanan bergizi menjaga jantung; lemak dan garam berlebih memicu darah tinggi."
+    },
+    {
+      "id": "amq6-ipa-0018",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Sel darah yang bertugas melawan kuman penyakit adalah sel darah ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "putih",
+          "sel darah putih",
+          "leukosit"
+        ]
+      },
+      "explanation": "Sel darah putih (leukosit) melawan kuman penyakit."
+    },
+    {
+      "id": "amq6-ipa-0019",
+      "subject": "ipas_smt1",
+      "domain": "organ_tubuh",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Organ pencernaan yang menyerap air dari sisa makanan adalah usus ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "besar",
+          "usus besar"
+        ]
+      },
+      "explanation": "Usus besar menyerap air dari sisa makanan."
+    }
+  ]
+}

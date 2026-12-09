@@ -1,0 +1,447 @@
+{
+  "batch": "ipas1-sejarah-kemerdekaan-01",
+  "note": "IPAS semester 1: perjuangan melawan penjajah, proklamasi, mempertahankan kemerdekaan (standard grade-6 material)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-ipa-0049",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Teks Proklamasi Kemerdekaan Indonesia dibacakan pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 Agustus 1945"
+        },
+        {
+          "id": "b",
+          "text": "16 Agustus 1945"
+        },
+        {
+          "id": "c",
+          "text": "18 Agustus 1945"
+        },
+        {
+          "id": "d",
+          "text": "10 November 1945"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Proklamasi dibacakan pada Jumat, 17 Agustus 1945."
+    },
+    {
+      "id": "amq6-ipa-0050",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Proklamasi Kemerdekaan Indonesia dibacakan oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ir. Soekarno, didampingi Drs. Mohammad Hatta"
+        },
+        {
+          "id": "b",
+          "text": "Sutan Sjahrir"
+        },
+        {
+          "id": "c",
+          "text": "Jenderal Soedirman"
+        },
+        {
+          "id": "d",
+          "text": "Bung Tomo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Soekarno membacakan teks Proklamasi didampingi Mohammad Hatta."
+    },
+    {
+      "id": "amq6-ipa-0051",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Proklamasi Kemerdekaan dibacakan di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jalan Pegangsaan Timur 56, Jakarta"
+        },
+        {
+          "id": "b",
+          "text": "rumah Laksamana Maeda"
+        },
+        {
+          "id": "c",
+          "text": "Rengasdengklok"
+        },
+        {
+          "id": "d",
+          "text": "Lapangan Ikada"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Proklamasi dibacakan di kediaman Soekarno, Jalan Pegangsaan Timur 56, Jakarta."
+    },
+    {
+      "id": "amq6-ipa-0052",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Peristiwa Rengasdengklok terjadi karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "golongan muda ingin Proklamasi segera dilaksanakan tanpa campur tangan Jepang"
+        },
+        {
+          "id": "b",
+          "text": "Soekarno dan Hatta ingin bersembunyi dari Sekutu"
+        },
+        {
+          "id": "c",
+          "text": "golongan tua ingin menunda kemerdekaan selamanya"
+        },
+        {
+          "id": "d",
+          "text": "Jepang memerintahkan Soekarno pergi ke Rengasdengklok"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Golongan muda membawa Soekarno-Hatta ke Rengasdengklok (16 Agustus 1945) agar segera memproklamasikan kemerdekaan."
+    },
+    {
+      "id": "amq6-ipa-0053",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Teks Proklamasi yang telah dirumuskan kemudian diketik oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sayuti Melik"
+        },
+        {
+          "id": "b",
+          "text": "Fatmawati"
+        },
+        {
+          "id": "c",
+          "text": "Ahmad Soebardjo"
+        },
+        {
+          "id": "d",
+          "text": "Latief Hendraningrat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sayuti Melik mengetik naskah Proklamasi. Fatmawati menjahit bendera Merah Putih."
+    },
+    {
+      "id": "amq6-ipa-0054",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jepang menyerah kepada Sekutu setelah kota ... dijatuhi bom atom.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hiroshima dan Nagasaki"
+        },
+        {
+          "id": "b",
+          "text": "Tokyo dan Osaka"
+        },
+        {
+          "id": "c",
+          "text": "Kyoto dan Kobe"
+        },
+        {
+          "id": "d",
+          "text": "Hiroshima dan Tokyo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bom atom dijatuhkan di Hiroshima (6 Agustus 1945) dan Nagasaki (9 Agustus 1945), lalu Jepang menyerah."
+    },
+    {
+      "id": "amq6-ipa-0055",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap pahlawan dengan daerah perjuangannya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Pangeran Diponegoro"
+        },
+        {
+          "id": "s2",
+          "text": "Kapitan Pattimura"
+        },
+        {
+          "id": "s3",
+          "text": "Sultan Hasanuddin"
+        },
+        {
+          "id": "s4",
+          "text": "Cut Nyak Dien"
+        }
+      ],
+      "categories": [
+        {
+          "id": "diponegoro",
+          "label": "Jawa Tengah dan Yogyakarta"
+        },
+        {
+          "id": "pattimura",
+          "label": "Maluku"
+        },
+        {
+          "id": "hasanuddin",
+          "label": "Sulawesi Selatan"
+        },
+        {
+          "id": "cutnyak",
+          "label": "Aceh"
+        }
+      ],
+      "answer": {
+        "s1": "diponegoro",
+        "s2": "pattimura",
+        "s3": "hasanuddin",
+        "s4": "cutnyak"
+      },
+      "explanation": "Diponegoro: Perang Jawa; Pattimura: Maluku (Saparua); Sultan Hasanuddin: Makassar; Cut Nyak Dien: Aceh."
+    },
+    {
+      "id": "amq6-ipa-0056",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sultan Hasanuddin dari Kerajaan Gowa mendapat julukan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ayam Jantan dari Timur"
+        },
+        {
+          "id": "b",
+          "text": "Singa dari Utara"
+        },
+        {
+          "id": "c",
+          "text": "Bapak Proklamator"
+        },
+        {
+          "id": "d",
+          "text": "Harimau Sumatra"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Belanda menjuluki Sultan Hasanuddin \"Ayam Jantan dari Timur\" karena keberaniannya."
+    },
+    {
+      "id": "amq6-ipa-0057",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tuanku Imam Bonjol memimpin perlawanan terhadap Belanda dalam Perang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Padri"
+        },
+        {
+          "id": "b",
+          "text": "Diponegoro"
+        },
+        {
+          "id": "c",
+          "text": "Aceh"
+        },
+        {
+          "id": "d",
+          "text": "Banjar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perang Padri terjadi di Sumatra Barat dengan tokoh Tuanku Imam Bonjol."
+    },
+    {
+      "id": "amq6-ipa-0058",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pertempuran di Surabaya yang kini diperingati sebagai Hari Pahlawan terjadi pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 November 1945"
+        },
+        {
+          "id": "b",
+          "text": "17 Agustus 1945"
+        },
+        {
+          "id": "c",
+          "text": "24 Maret 1946"
+        },
+        {
+          "id": "d",
+          "text": "1 Maret 1949"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pertempuran 10 November 1945 di Surabaya dengan tokoh Bung Tomo diperingati sebagai Hari Pahlawan."
+    },
+    {
+      "id": "amq6-ipa-0059",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Peristiwa Bandung Lautan Api terjadi karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "para pejuang membakar kota Bandung agar tidak dapat dipakai Sekutu dan Belanda"
+        },
+        {
+          "id": "b",
+          "text": "terjadi gunung meletus di dekat Bandung"
+        },
+        {
+          "id": "c",
+          "text": "Jepang membakar kota sebelum pergi"
+        },
+        {
+          "id": "d",
+          "text": "terjadi kebakaran hutan yang besar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pada 24 Maret 1946, para pejuang dan warga membakar Bandung Selatan agar tidak dijadikan markas Sekutu dan Belanda."
+    },
+    {
+      "id": "amq6-ipa-0060",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan upaya mempertahankan kemerdekaan melalui jalur diplomasi (perundingan)? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Perundingan Linggarjati"
+        },
+        {
+          "id": "b",
+          "text": "Perjanjian Renville"
+        },
+        {
+          "id": "c",
+          "text": "Konferensi Meja Bundar (KMB)"
+        },
+        {
+          "id": "d",
+          "text": "Pertempuran 10 November"
+        },
+        {
+          "id": "e",
+          "text": "Serangan Umum 1 Maret 1949"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Linggarjati, Renville, Roem-Royen, dan KMB adalah perundingan. Pertempuran Surabaya dan Serangan Umum adalah perjuangan bersenjata."
+    },
+    {
+      "id": "amq6-ipa-0061",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sikap yang paling tepat untuk meneladani semangat para pahlawan dalam kehidupan siswa sekarang adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "belajar dengan sungguh-sungguh dan mencintai produk dalam negeri"
+        },
+        {
+          "id": "b",
+          "text": "mengangkat senjata melawan negara lain"
+        },
+        {
+          "id": "c",
+          "text": "mengutamakan kepentingan pribadi"
+        },
+        {
+          "id": "d",
+          "text": "melupakan sejarah karena sudah merdeka"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Mengisi kemerdekaan dilakukan dengan belajar giat, rukun, dan cinta tanah air."
+    },
+    {
+      "id": "amq6-ipa-0062",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Proklamasi Kemerdekaan Indonesia dibacakan pada tahun ....",
+      "answer": {
+        "mode": "number",
+        "value": "1945"
+      },
+      "explanation": "Proklamasi dibacakan pada 17 Agustus 1945."
+    },
+    {
+      "id": "amq6-ipa-0063",
+      "subject": "ipas_smt1",
+      "domain": "sejarah_kemerdekaan",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tokoh yang membakar semangat arek-arek Surabaya lewat pidato di radio pada pertempuran 10 November 1945 adalah Bung ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Tomo",
+          "Bung Tomo",
+          "Sutomo"
+        ]
+      },
+      "explanation": "Bung Tomo (Sutomo) membakar semangat rakyat Surabaya lewat siaran radio."
+    }
+  ]
+}

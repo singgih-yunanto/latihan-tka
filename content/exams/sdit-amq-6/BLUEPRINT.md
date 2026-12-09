@@ -19,6 +19,7 @@ practising for; the ranking board covers the whole year.
 | `basa_sunda_smt1` | Basa Sunda · Semester 1 | `riwayat_hirup` Pelajaran 1 (25), `aksara_sunda` Pelajaran 2 (25) |
 | `pai_smt1` | PAI · Semester 1 | `haji_umrah` (20), `asmaul_husna` (18), `adab_makan_minum` (12) |
 | `bahasa_arab_smt1` | Bahasa Arab · Semester 1 | `bilangan` Pelajaran 1 (20), `bulan_masehi` Pelajaran 2 (15), `jam` Pelajaran 3 (15) |
+| `ipas_smt1` | IPAS · Semester 1 (provisional) | `organ_tubuh` (15), `energi` (12), `tata_surya` (12), `sejarah_kemerdekaan` (11) |
 | `english_smt1` | English · Semester 1 | `unit1_environment` … `unit5_vacation` (10 each) |
 | `pjok_smt1` | PJOK · Semester 1 | `bola_voli` (17), `bola_basket` (16), `kasti` (17) |
 | `bahasa_indonesia_smt1` | Bahasa Indonesia · Semester 1 | `surat` (6), `cerpen` (7), `wawancara` (6), `fakta_opini` (6), `sinonim_antonim` (7, with ungkapan and peribahasa), `kalimat_langsung` (6), `majas` (6), `pidato` (6) |
@@ -43,6 +44,13 @@ in your own wording; never copy an exercise.
 
 | English | The class coursebook (Units 1–9; its scope-and-sequence pages list each unit's vocabulary, structures and reading) | Unit 1 Our Environment (too much / too many / not enough, could), Unit 2 The Future (will), Unit 3 Great Ideas from the Past (past passive), Unit 4 A School Competition (present perfect: have you ever / never), Unit 5 What a Vacation! (more + adjective, as … as) |
 | PJOK | *Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas VI* | Bab 2 Permainan Net (bola voli), Bab 3 Permainan Lapangan (kasti). Bola basket is not in this book; at the user's request its items follow standard SD material (dribbling, chest/bounce/overhead pass, shooting, lay-up, pivot, traveling, double dribble, scoring). Voli and kasti items add the standard basic rules (players per team, touches per side). |
+
+**IPAS** has no class book yet. Its items follow standard grade-6 material for
+the four kisi-kisi topics (pernapasan, pencernaan, peredaran darah and their
+health; hemat energi, energi alternatif, mitigasi perubahan iklim; tata surya,
+rotasi and revolusi; pahlawan melawan penjajah, proklamasi, mempertahankan
+kemerdekaan), so the subject is marked `provisional`. When the book arrives,
+check the items against it and drop that flag.
 
 English items are written in English; the passages (a letter, predictions, an
 interview, a travel blog) are new. `eng1-workbook-01.json` follows the class
