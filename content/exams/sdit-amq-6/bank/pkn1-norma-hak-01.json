@@ -1,0 +1,914 @@
+{
+  "batch": "pkn1-norma-hak-01",
+  "note": "PKN semester 1, Bab 2: norma, hak anak, hak dan kewajiban warga negara",
+  "stimuli": [
+    {
+      "id": "amq6-stim-020",
+      "subject": "pkn_smt1",
+      "title": "Hari Minggu Raka",
+      "textType": "cerita",
+      "body": "Minggu pagi, Raka bangun sebelum subuh lalu salat berjamaah bersama Ayah di masjid. Sepulang dari masjid, ia membantu Ibu menyapu halaman. Siangnya Raka bersepeda ke rumah nenek. Di perempatan, lampu lalu lintas menyala merah, dan Raka berhenti meskipun jalan sedang sepi.\n\nDi rumah nenek, Raka mencium tangan nenek dan berbicara dengan bahasa yang halus. Ketika nenek bertanya apakah PR-nya sudah selesai, Raka menjawab jujur bahwa masih ada satu soal yang belum dikerjakan.",
+      "source": "Teks latihan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-pkn-0028",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Norma adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "aturan atau ketentuan yang mengikat warga suatu kelompok atau masyarakat"
+        },
+        {
+          "id": "b",
+          "text": "hadiah bagi orang yang berbuat baik"
+        },
+        {
+          "id": "c",
+          "text": "kebiasaan yang boleh dilanggar kapan saja"
+        },
+        {
+          "id": "d",
+          "text": "perintah yang hanya berlaku di sekolah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Menurut KBBI, norma adalah aturan atau ketentuan yang mengikat warga kelompok atau masyarakat."
+    },
+    {
+      "id": "amq6-pkn-0029",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Norma diperlukan dalam kehidupan bersama karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setiap orang memiliki latar belakang, cara berpikir, dan keinginan berbeda sehingga perlu aturan agar tidak terjadi pertengkaran"
+        },
+        {
+          "id": "b",
+          "text": "agar orang dewasa dapat menghukum anak-anak"
+        },
+        {
+          "id": "c",
+          "text": "agar setiap orang bebas berbuat sesuka hati"
+        },
+        {
+          "id": "d",
+          "text": "hanya untuk mengisi buku pelajaran"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Perbedaan latar belakang, tingkah laku, keinginan, dan selera dapat menimbulkan konflik, sehingga dibutuhkan aturan yang disepakati."
+    },
+    {
+      "id": "amq6-pkn-0030",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "jenis",
+      "stem": "Ada berapa jenis norma yang dipelajari pada bab ini (agama, kesusilaan, kesopanan, hukum)?",
+      "answer": {
+        "mode": "number",
+        "value": "4"
+      },
+      "explanation": "Empat jenis norma: norma agama, kesusilaan, kesopanan, dan hukum."
+    },
+    {
+      "id": "amq6-pkn-0031",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Norma yang bersumber dari kitab suci dan menjadi pedoman bagi pemeluk agama disebut norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "agama"
+        },
+        {
+          "id": "b",
+          "text": "hukum"
+        },
+        {
+          "id": "c",
+          "text": "kesopanan"
+        },
+        {
+          "id": "d",
+          "text": "kesusilaan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Norma agama bersumber dari kitab suci dan berisi anjuran, perintah, dan larangan dari Tuhan."
+    },
+    {
+      "id": "amq6-pkn-0032",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Norma yang bersumber dari hati nurani dan menuntun seseorang untuk berbuat kebaikan disebut norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kesusilaan"
+        },
+        {
+          "id": "b",
+          "text": "kesopanan"
+        },
+        {
+          "id": "c",
+          "text": "hukum"
+        },
+        {
+          "id": "d",
+          "text": "agama"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Norma kesusilaan adalah aturan tentang baik dan buruk berdasarkan kejujuran hati nurani."
+    },
+    {
+      "id": "amq6-pkn-0033",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Norma yang mengatur tata krama atau tingkah laku dan bersumber dari kebiasaan sehari-hari masyarakat disebut norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kesopanan"
+        },
+        {
+          "id": "b",
+          "text": "kesusilaan"
+        },
+        {
+          "id": "c",
+          "text": "agama"
+        },
+        {
+          "id": "d",
+          "text": "hukum"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Norma kesopanan bersumber dari kebiasaan sehari-hari, misalnya cara makan bersama, berpakaian, dan berbicara."
+    },
+    {
+      "id": "amq6-pkn-0034",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Norma hukum dibuat oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pemerintah dan Dewan Perwakilan Rakyat (DPR)"
+        },
+        {
+          "id": "b",
+          "text": "tokoh agama"
+        },
+        {
+          "id": "c",
+          "text": "masing-masing keluarga"
+        },
+        {
+          "id": "d",
+          "text": "ketua kelas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Norma hukum dibuat oleh pemerintah dan DPR sebagai wakil seluruh rakyat, dan wajib dipatuhi semua warga negara."
+    },
+    {
+      "id": "amq6-pkn-0035",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis norma untuk setiap contoh berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Menaati peraturan lalu lintas"
+        },
+        {
+          "id": "s2",
+          "text": "Menunaikan salat lima waktu"
+        },
+        {
+          "id": "s3",
+          "text": "Berkata jujur dalam segala tindakan"
+        },
+        {
+          "id": "s4",
+          "text": "Berbicara dengan bahasa halus kepada orang yang lebih tua"
+        },
+        {
+          "id": "s5",
+          "text": "Membayar pajak"
+        }
+      ],
+      "categories": [
+        {
+          "id": "agama",
+          "label": "Norma agama"
+        },
+        {
+          "id": "kesusilaan",
+          "label": "Norma kesusilaan"
+        },
+        {
+          "id": "kesopanan",
+          "label": "Norma kesopanan"
+        },
+        {
+          "id": "hukum",
+          "label": "Norma hukum"
+        }
+      ],
+      "answer": {
+        "s1": "hukum",
+        "s2": "agama",
+        "s3": "kesusilaan",
+        "s4": "kesopanan",
+        "s5": "hukum"
+      },
+      "explanation": "Lalu lintas dan pajak diatur norma hukum; salat norma agama; jujur norma kesusilaan; berbahasa halus norma kesopanan."
+    },
+    {
+      "id": "amq6-pkn-0036",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan jenis norma yang sanksi pelanggarannya disebutkan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Dosa dan hukuman di akhirat"
+        },
+        {
+          "id": "s2",
+          "text": "Rasa bersalah, menyesal, dan malu"
+        },
+        {
+          "id": "s3",
+          "text": "Dicap tidak sopan dan dijauhi orang lain"
+        },
+        {
+          "id": "s4",
+          "text": "Penjara atau denda"
+        }
+      ],
+      "categories": [
+        {
+          "id": "agama",
+          "label": "Norma agama"
+        },
+        {
+          "id": "kesusilaan",
+          "label": "Norma kesusilaan"
+        },
+        {
+          "id": "kesopanan",
+          "label": "Norma kesopanan"
+        },
+        {
+          "id": "hukum",
+          "label": "Norma hukum"
+        }
+      ],
+      "answer": {
+        "s1": "agama",
+        "s2": "kesusilaan",
+        "s3": "kesopanan",
+        "s4": "hukum"
+      },
+      "explanation": "Sanksi norma agama datang dari Tuhan; kesusilaan berupa perasaan bersalah; kesopanan berupa celaan masyarakat; hukum berupa penjara atau denda."
+    },
+    {
+      "id": "amq6-pkn-0037",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Norma yang sanksinya paling tegas dan dijatuhkan oleh negara adalah norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hukum"
+        },
+        {
+          "id": "b",
+          "text": "kesopanan"
+        },
+        {
+          "id": "c",
+          "text": "kesusilaan"
+        },
+        {
+          "id": "d",
+          "text": "agama"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pelanggar norma hukum mendapat sanksi berupa hukuman penjara, denda, atau dicabut hak-haknya menurut peraturan perundang-undangan."
+    },
+    {
+      "id": "amq6-pkn-0038",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Menatap mata lawan bicara dianggap tidak sopan di sebagian masyarakat, tetapi dianggap sopan di masyarakat lain. Hal ini menunjukkan bahwa norma kesopanan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dapat berbeda di setiap daerah dan budaya"
+        },
+        {
+          "id": "b",
+          "text": "berlaku sama di seluruh dunia"
+        },
+        {
+          "id": "c",
+          "text": "dibuat oleh pemerintah"
+        },
+        {
+          "id": "d",
+          "text": "bersumber dari kitab suci"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Setiap budaya memiliki norma kesopanan yang berbeda, misalnya cara berbahasa dan menatap lawan bicara."
+    },
+    {
+      "id": "amq6-pkn-0039",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Doni mencontek saat ulangan dan kemudian merasa gelisah serta menyesal. Perasaan itu merupakan sanksi dari pelanggaran norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kesusilaan"
+        },
+        {
+          "id": "b",
+          "text": "hukum"
+        },
+        {
+          "id": "c",
+          "text": "kesopanan"
+        },
+        {
+          "id": "d",
+          "text": "agama"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sanksi norma kesusilaan datang dari diri sendiri: rasa bersalah, menyesal, cemas, atau malu."
+    },
+    {
+      "id": "amq6-pkn-0040",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk contoh norma kesopanan? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mengucapkan permisi saat lewat di depan orang tua"
+        },
+        {
+          "id": "b",
+          "text": "Tidak berbicara ketika mulut penuh makanan"
+        },
+        {
+          "id": "c",
+          "text": "Berpakaian rapi ke sekolah"
+        },
+        {
+          "id": "d",
+          "text": "Membayar pajak kendaraan"
+        },
+        {
+          "id": "e",
+          "text": "Berpuasa di bulan Ramadan"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Permisi, adab makan, dan cara berpakaian adalah tata krama (norma kesopanan). Pajak termasuk norma hukum, puasa norma agama."
+    },
+    {
+      "id": "amq6-pkn-0041",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "amq6-stim-020",
+      "stem": "Kebiasaan Raka berhenti di lampu merah meskipun jalan sepi menunjukkan ia menaati norma ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hukum"
+        },
+        {
+          "id": "b",
+          "text": "agama"
+        },
+        {
+          "id": "c",
+          "text": "kesopanan"
+        },
+        {
+          "id": "d",
+          "text": "kesusilaan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Peraturan lalu lintas adalah norma hukum yang dibuat pemerintah."
+    },
+    {
+      "id": "amq6-pkn-0042",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stimulusId": "amq6-stim-020",
+      "stem": "Tentukan norma yang dijalankan Raka dalam setiap kegiatan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Salat berjamaah di masjid"
+        },
+        {
+          "id": "s2",
+          "text": "Mencium tangan nenek dan berbicara dengan bahasa halus"
+        },
+        {
+          "id": "s3",
+          "text": "Menjawab jujur tentang PR yang belum selesai"
+        },
+        {
+          "id": "s4",
+          "text": "Berhenti di lampu merah"
+        }
+      ],
+      "categories": [
+        {
+          "id": "agama",
+          "label": "Norma agama"
+        },
+        {
+          "id": "kesusilaan",
+          "label": "Norma kesusilaan"
+        },
+        {
+          "id": "kesopanan",
+          "label": "Norma kesopanan"
+        },
+        {
+          "id": "hukum",
+          "label": "Norma hukum"
+        }
+      ],
+      "answer": {
+        "s1": "agama",
+        "s2": "kesopanan",
+        "s3": "kesusilaan",
+        "s4": "hukum"
+      },
+      "explanation": "Salat = norma agama; tata krama kepada nenek = kesopanan; jujur = kesusilaan; lalu lintas = hukum."
+    },
+    {
+      "id": "amq6-pkn-0043",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Indonesia mengesahkan Konvensi Hak Anak melalui ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Keputusan Presiden Nomor 36 Tahun 1990"
+        },
+        {
+          "id": "b",
+          "text": "Undang-Undang Dasar 1945 Pasal 1"
+        },
+        {
+          "id": "c",
+          "text": "Piagam Jakarta"
+        },
+        {
+          "id": "d",
+          "text": "Sumpah Pemuda"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Konvensi Hak Anak adalah perjanjian internasional tentang 10 hak anak, dan Indonesia mengesahkannya dengan Keppres Nomor 36 Tahun 1990."
+    },
+    {
+      "id": "amq6-pkn-0044",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "hak",
+      "stem": "Menurut Konvensi Hak Anak, ada ... hak anak.",
+      "answer": {
+        "mode": "number",
+        "value": "10"
+      },
+      "explanation": "Ada 10 hak anak, antara lain hak mendapatkan nama, pendidikan, perlindungan, dan bermain."
+    },
+    {
+      "id": "amq6-pkn-0045",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk 10 hak anak? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hak mendapatkan nama atau identitas"
+        },
+        {
+          "id": "b",
+          "text": "Hak mendapatkan pendidikan"
+        },
+        {
+          "id": "c",
+          "text": "Hak bermain"
+        },
+        {
+          "id": "d",
+          "text": "Hak memilih presiden"
+        },
+        {
+          "id": "e",
+          "text": "Hak mengemudikan mobil"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Hak memilih dan mengemudi hanya untuk orang dewasa. 10 hak anak meliputi nama, kewarganegaraan, perlindungan, makanan, kesehatan, rekreasi, pendidikan, bermain, berperan dalam pembangunan, dan kesempatan yang sama."
+    },
+    {
+      "id": "amq6-pkn-0046",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Seorang anak dibuatkan akta kelahiran oleh orang tuanya. Hak anak yang terpenuhi adalah hak ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mendapatkan nama atau identitas"
+        },
+        {
+          "id": "b",
+          "text": "bermain"
+        },
+        {
+          "id": "c",
+          "text": "rekreasi"
+        },
+        {
+          "id": "d",
+          "text": "berperan dalam pembangunan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Akta kelahiran mencatat nama dan identitas anak."
+    },
+    {
+      "id": "amq6-pkn-0047",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Anak-anak di sebuah kampung tidak bersekolah karena harus bekerja seharian membantu orang tua. Hak anak yang tidak terpenuhi adalah hak ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mendapatkan pendidikan dan bermain"
+        },
+        {
+          "id": "b",
+          "text": "mendapatkan kewarganegaraan"
+        },
+        {
+          "id": "c",
+          "text": "mendapatkan nama"
+        },
+        {
+          "id": "d",
+          "text": "berperan dalam pembangunan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Anak berhak bersekolah dan bermain; bekerja seharian menghilangkan kedua hak itu."
+    },
+    {
+      "id": "amq6-pkn-0048",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Hak adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sesuatu yang harus kita terima"
+        },
+        {
+          "id": "b",
+          "text": "sesuatu yang harus kita kerjakan"
+        },
+        {
+          "id": "c",
+          "text": "hukuman bagi pelanggar aturan"
+        },
+        {
+          "id": "d",
+          "text": "hadiah dari teman"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Hak adalah sesuatu yang semestinya kita terima, sedangkan kewajiban adalah sesuatu yang harus kita lakukan."
+    },
+    {
+      "id": "amq6-pkn-0049",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap pernyataan berikut termasuk hak atau kewajiban seorang siswa.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Mendapatkan pelajaran dari guru"
+        },
+        {
+          "id": "s2",
+          "text": "Mengerjakan tugas yang diberikan guru"
+        },
+        {
+          "id": "s3",
+          "text": "Menggunakan fasilitas perpustakaan sekolah"
+        },
+        {
+          "id": "s4",
+          "text": "Menjaga kebersihan kelas"
+        },
+        {
+          "id": "s5",
+          "text": "Datang ke sekolah tepat waktu"
+        }
+      ],
+      "categories": [
+        {
+          "id": "hak",
+          "label": "Hak"
+        },
+        {
+          "id": "kewajiban",
+          "label": "Kewajiban"
+        }
+      ],
+      "answer": {
+        "s1": "hak",
+        "s2": "kewajiban",
+        "s3": "hak",
+        "s4": "kewajiban",
+        "s5": "kewajiban"
+      },
+      "explanation": "Mendapat pelajaran dan memakai fasilitas adalah hak; mengerjakan tugas, menjaga kebersihan, dan tepat waktu adalah kewajiban."
+    },
+    {
+      "id": "amq6-pkn-0050",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sikap yang benar dalam melaksanakan hak dan kewajiban adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mendahulukan kewajiban sebelum menuntut hak"
+        },
+        {
+          "id": "b",
+          "text": "menuntut hak tanpa melaksanakan kewajiban"
+        },
+        {
+          "id": "c",
+          "text": "melaksanakan kewajiban hanya bila diawasi"
+        },
+        {
+          "id": "d",
+          "text": "mengabaikan hak orang lain"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Hak dan kewajiban harus seimbang; kewajiban sebaiknya didahulukan sebelum menuntut hak."
+    },
+    {
+      "id": "amq6-pkn-0051",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hak setiap warga negara atas persamaan kedudukan di dalam hukum diatur dalam UUD 1945 ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pasal 27 ayat 1"
+        },
+        {
+          "id": "b",
+          "text": "Pasal 29"
+        },
+        {
+          "id": "c",
+          "text": "Pasal 28"
+        },
+        {
+          "id": "d",
+          "text": "Pasal 30"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pasal 27 ayat 1: segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan."
+    },
+    {
+      "id": "amq6-pkn-0052",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap hak warga negara dengan pasal UUD 1945 yang mengaturnya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Hak atas pekerjaan dan penghidupan yang layak"
+        },
+        {
+          "id": "s2",
+          "text": "Kemerdekaan berserikat (hak politik)"
+        },
+        {
+          "id": "s3",
+          "text": "Hak atas agama"
+        },
+        {
+          "id": "s4",
+          "text": "Hak asasi manusia"
+        }
+      ],
+      "categories": [
+        {
+          "id": "p272",
+          "label": "Pasal 27 ayat 2"
+        },
+        {
+          "id": "p28",
+          "label": "Pasal 28"
+        },
+        {
+          "id": "p29",
+          "label": "Pasal 29"
+        },
+        {
+          "id": "p28aj",
+          "label": "Pasal 28 A–J"
+        }
+      ],
+      "answer": {
+        "s1": "p272",
+        "s2": "p28",
+        "s3": "p29",
+        "s4": "p28aj"
+      },
+      "explanation": "Pasal 27 ayat 2 tentang pekerjaan; Pasal 28 tentang berserikat; Pasal 29 tentang agama; Pasal 28 A–J tentang HAM."
+    },
+    {
+      "id": "amq6-pkn-0053",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Menurut UUD 1945 Pasal 27 ayat 3, setiap warga negara berhak dan wajib ikut serta dalam ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "upaya pembelaan negara"
+        },
+        {
+          "id": "b",
+          "text": "pemilihan ketua RT"
+        },
+        {
+          "id": "c",
+          "text": "kegiatan perlombaan"
+        },
+        {
+          "id": "d",
+          "text": "membayar pajak kendaraan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pasal 27 ayat 3: setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+    },
+    {
+      "id": "amq6-pkn-0054",
+      "subject": "pkn_smt1",
+      "domain": "norma_hak",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk kewajiban warga negara menurut UUD 1945? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Menjunjung hukum dan pemerintahan"
+        },
+        {
+          "id": "b",
+          "text": "Menghormati hak asasi orang lain"
+        },
+        {
+          "id": "c",
+          "text": "Ikut serta dalam upaya pembelaan negara"
+        },
+        {
+          "id": "d",
+          "text": "Mendapatkan pekerjaan yang layak"
+        },
+        {
+          "id": "e",
+          "text": "Memeluk agama sesuai keyakinannya"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Menjunjung hukum (Pasal 27 ayat 1), menghormati HAM orang lain (Pasal 28 J ayat 1), dan bela negara (Pasal 27 ayat 3) adalah kewajiban. Pekerjaan layak dan memeluk agama adalah hak."
+    }
+  ]
+}

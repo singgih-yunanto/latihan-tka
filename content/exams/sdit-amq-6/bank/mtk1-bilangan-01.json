@@ -1,0 +1,271 @@
+{
+  "batch": "mtk1-bilangan-01",
+  "note": "Matematika semester 1: bilangan (cacah, prima, nilai tempat, operasi hitung, soal cerita)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-mtk-0001",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bilangan cacah adalah bilangan yang dimulai dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 sampai tak terhingga"
+        },
+        {
+          "id": "b",
+          "text": "1 sampai tak terhingga"
+        },
+        {
+          "id": "c",
+          "text": "2 sampai tak terhingga"
+        },
+        {
+          "id": "d",
+          "text": "−1 sampai tak terhingga"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bilangan cacah: 0, 1, 2, 3, .... Bilangan asli dimulai dari 1."
+    },
+    {
+      "id": "amq6-mtk-0002",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan apakah setiap bilangan berikut termasuk bilangan prima atau bukan.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "2"
+        },
+        {
+          "id": "s2",
+          "text": "9"
+        },
+        {
+          "id": "s3",
+          "text": "13"
+        },
+        {
+          "id": "s4",
+          "text": "21"
+        },
+        {
+          "id": "s5",
+          "text": "31"
+        },
+        {
+          "id": "s6",
+          "text": "1"
+        }
+      ],
+      "categories": [
+        {
+          "id": "prima",
+          "label": "Prima"
+        },
+        {
+          "id": "bukan",
+          "label": "Bukan prima"
+        }
+      ],
+      "answer": {
+        "s1": "prima",
+        "s2": "bukan",
+        "s3": "prima",
+        "s4": "bukan",
+        "s5": "prima",
+        "s6": "bukan"
+      },
+      "explanation": "Bilangan prima hanya memiliki dua faktor: 1 dan dirinya sendiri. 9 = 3 × 3, 21 = 3 × 7, dan 1 hanya punya satu faktor."
+    },
+    {
+      "id": "amq6-mtk-0003",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Perhatikan bilangan 1.534.876. Nilai angka 3 pada bilangan tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "30000"
+      },
+      "explanation": "Angka 3 menempati tempat puluh ribuan, jadi nilainya 30.000."
+    },
+    {
+      "id": "amq6-mtk-0004",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "1.000.000 + 600.000 + 3.000 + 400 + 50 + 3 = ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1.603.453"
+        },
+        {
+          "id": "b",
+          "text": "1.630.453"
+        },
+        {
+          "id": "c",
+          "text": "1.603.543"
+        },
+        {
+          "id": "d",
+          "text": "1.063.453"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tidak ada puluh ribuan, jadi tempat itu diisi 0: 1.603.453."
+    },
+    {
+      "id": "amq6-mtk-0005",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bilangan 872.342 dibaca ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "delapan ratus tujuh puluh dua ribu tiga ratus empat puluh dua"
+        },
+        {
+          "id": "b",
+          "text": "delapan juta tujuh ratus dua puluh tiga ribu empat ratus dua"
+        },
+        {
+          "id": "c",
+          "text": "delapan ratus dua puluh tujuh ribu tiga ratus empat puluh dua"
+        },
+        {
+          "id": "d",
+          "text": "delapan puluh tujuh ribu dua ratus tiga puluh empat dua"
+        }
+      ],
+      "answer": "a",
+      "explanation": "872 ribu dan 342: delapan ratus tujuh puluh dua ribu tiga ratus empat puluh dua."
+    },
+    {
+      "id": "amq6-mtk-0006",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Hitunglah: (24 − 4 × 3 + 18) : 5 − 1 = ....",
+      "answer": {
+        "mode": "number",
+        "value": "5"
+      },
+      "explanation": "Kerjakan perkalian dulu: 4 × 3 = 12. Dalam kurung: 24 − 12 + 18 = 30. Lalu 30 : 5 = 6, dan 6 − 1 = 5."
+    },
+    {
+      "id": "amq6-mtk-0007",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "buah",
+      "stem": "Ayah menyiapkan 75.000 batu bata. Untuk membangun rumah dibutuhkan 62.480 batu bata dan untuk pagar 9.350 batu bata. Berapa batu bata yang tersisa?",
+      "answer": {
+        "mode": "number",
+        "value": "3170"
+      },
+      "explanation": "75.000 − 62.480 − 9.350 = 3.170 batu bata."
+    },
+    {
+      "id": "amq6-mtk-0008",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "buku",
+      "stem": "Sebuah sekolah memiliki 15 kelas. Setiap kelas berisi 32 siswa, dan setiap siswa mendapat 2 buku. Berapa banyak buku yang dibutuhkan?",
+      "answer": {
+        "mode": "number",
+        "value": "960"
+      },
+      "explanation": "15 × 32 = 480 siswa; 480 × 2 = 960 buku."
+    },
+    {
+      "id": "amq6-mtk-0009",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Susunlah angka 1, 2, 3, 4, 5, 6, dan 7 (masing-masing dipakai sekali) menjadi bilangan tujuh angka yang terbesar.",
+      "answer": {
+        "mode": "number",
+        "value": "7654321"
+      },
+      "explanation": "Angka terbesar ditaruh paling depan: 7.654.321."
+    },
+    {
+      "id": "amq6-mtk-0010",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "8.640 : 24 = ....",
+      "answer": {
+        "mode": "number",
+        "value": "360"
+      },
+      "explanation": "24 × 360 = 8.640."
+    },
+    {
+      "id": "amq6-mtk-0011",
+      "subject": "matematika_smt1",
+      "domain": "bilangan",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang merupakan bilangan prima? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        },
+        {
+          "id": "d",
+          "text": "27"
+        },
+        {
+          "id": "e",
+          "text": "51"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "17, 23 dan 29 hanya habis dibagi 1 dan dirinya sendiri. 27 = 3 × 9 dan 51 = 3 × 17."
+    }
+  ]
+}

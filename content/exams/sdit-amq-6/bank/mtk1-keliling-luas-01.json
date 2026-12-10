@@ -1,0 +1,223 @@
+{
+  "batch": "mtk1-keliling-luas-01",
+  "note": "Matematika semester 1: keliling dan luas bangun datar dan gabungan",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-mtk-0039",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "cm",
+      "stem": "Sebuah persegi panjang berukuran panjang 20 cm dan lebar 9 cm. Kelilingnya adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "58"
+      },
+      "explanation": "K = 2 × (20 + 9) = 58 cm."
+    },
+    {
+      "id": "amq6-mtk-0040",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Luas persegi dengan panjang sisi 12 cm adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "144"
+      },
+      "explanation": "L = 12 × 12 = 144 cm²."
+    },
+    {
+      "id": "amq6-mtk-0041",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Luas segitiga dengan alas 14 cm dan tinggi 9 cm adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "63"
+      },
+      "explanation": "L = (14 × 9) : 2 = 63 cm²."
+    },
+    {
+      "id": "amq6-mtk-0042",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Sebuah trapesium memiliki sisi sejajar 8 cm dan 12 cm, dengan tinggi 5 cm. Luasnya adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "50"
+      },
+      "explanation": "L = (8 + 12) × 5 : 2 = 50 cm²."
+    },
+    {
+      "id": "amq6-mtk-0043",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Luas jajargenjang dengan alas 15 cm dan tinggi 8 cm adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "120"
+      },
+      "explanation": "L = alas × tinggi = 15 × 8 = 120 cm²."
+    },
+    {
+      "id": "amq6-mtk-0044",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Sebuah layang-layang memiliki diagonal 16 cm dan 10 cm. Luasnya adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "80"
+      },
+      "explanation": "L = (16 × 10) : 2 = 80 cm²."
+    },
+    {
+      "id": "amq6-mtk-0045",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "cm",
+      "stem": "Keliling segi enam beraturan dengan panjang sisi 15 cm adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "90"
+      },
+      "explanation": "Segi enam beraturan punya 6 sisi sama panjang: 6 × 15 = 90 cm."
+    },
+    {
+      "id": "amq6-mtk-0046",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Sebuah bangun gabungan terdiri atas persegi panjang berukuran 10 cm × 6 cm dan sebuah persegi bersisi 4 cm yang menempel di sampingnya. Luas bangun gabungan tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "76"
+      },
+      "explanation": "Luas persegi panjang 60 cm² + luas persegi 16 cm² = 76 cm²."
+    },
+    {
+      "id": "amq6-mtk-0047",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Rumus luas belah ketupat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(diagonal 1 × diagonal 2) : 2"
+        },
+        {
+          "id": "b",
+          "text": "sisi × sisi"
+        },
+        {
+          "id": "c",
+          "text": "alas × tinggi"
+        },
+        {
+          "id": "d",
+          "text": "(jumlah sisi sejajar × tinggi) : 2"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Luas belah ketupat dan layang-layang = (d₁ × d₂) : 2."
+    },
+    {
+      "id": "amq6-mtk-0048",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "rupiah",
+      "stem": "Taman berbentuk persegi panjang berukuran 25 m × 12 m akan dipagari di sekelilingnya. Harga pagar Rp50.000,00 per meter. Berapa biaya yang dibutuhkan?",
+      "answer": {
+        "mode": "number",
+        "value": "3700000"
+      },
+      "explanation": "Keliling = 2 × (25 + 12) = 74 m. Biaya = 74 × 50.000 = 3.700.000."
+    },
+    {
+      "id": "amq6-mtk-0049",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "cm²",
+      "stem": "Sebuah persegi memiliki keliling 48 cm. Luas persegi tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "144"
+      },
+      "explanation": "Sisi = 48 : 4 = 12 cm. Luas = 12 × 12 = 144 cm²."
+    },
+    {
+      "id": "amq6-mtk-0050",
+      "subject": "matematika_smt1",
+      "domain": "keliling_luas",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stem": "Manakah bangun yang luasnya 24 cm²? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "persegi panjang 6 cm × 4 cm"
+        },
+        {
+          "id": "b",
+          "text": "segitiga dengan alas 8 cm dan tinggi 6 cm"
+        },
+        {
+          "id": "c",
+          "text": "jajargenjang dengan alas 12 cm dan tinggi 2 cm"
+        },
+        {
+          "id": "d",
+          "text": "persegi dengan sisi 6 cm"
+        },
+        {
+          "id": "e",
+          "text": "segitiga dengan alas 6 cm dan tinggi 4 cm"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "6 × 4 = 24; (8 × 6) : 2 = 24; 12 × 2 = 24. Persegi bersisi 6 cm luasnya 36 cm², dan segitiga 6 × 4 : 2 = 12 cm²."
+    }
+  ]
+}

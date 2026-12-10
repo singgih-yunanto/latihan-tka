@@ -1,0 +1,257 @@
+{
+  "batch": "mtk1-waktu-01",
+  "note": "Matematika semester 1: waktu (satuan waktu, konversi, durasi)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-mtk-0029",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap satuan waktu dengan lamanya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "1 abad"
+        },
+        {
+          "id": "s2",
+          "text": "1 windu"
+        },
+        {
+          "id": "s3",
+          "text": "1 dasawarsa"
+        },
+        {
+          "id": "s4",
+          "text": "1 lustrum"
+        }
+      ],
+      "categories": [
+        {
+          "id": "s5",
+          "label": "5 tahun"
+        },
+        {
+          "id": "s8",
+          "label": "8 tahun"
+        },
+        {
+          "id": "s10",
+          "label": "10 tahun"
+        },
+        {
+          "id": "s100",
+          "label": "100 tahun"
+        }
+      ],
+      "answer": {
+        "s1": "s100",
+        "s2": "s8",
+        "s3": "s10",
+        "s4": "s5"
+      },
+      "explanation": "1 abad = 100 tahun, 1 windu = 8 tahun, 1 dasawarsa = 10 tahun, 1 lustrum = 5 tahun."
+    },
+    {
+      "id": "amq6-mtk-0030",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "menit",
+      "stem": "2 jam 15 menit = ... menit.",
+      "answer": {
+        "mode": "number",
+        "value": "135"
+      },
+      "explanation": "2 × 60 + 15 = 135 menit."
+    },
+    {
+      "id": "amq6-mtk-0031",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "unit": "tahun",
+      "stem": "3 windu + 2 tahun = ... tahun.",
+      "answer": {
+        "mode": "number",
+        "value": "26"
+      },
+      "explanation": "3 × 8 + 2 = 26 tahun."
+    },
+    {
+      "id": "amq6-mtk-0032",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bus berangkat pukul 07.45 dan tiba pukul 10.20. Lama perjalanan bus tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 jam 35 menit"
+        },
+        {
+          "id": "b",
+          "text": "2 jam 25 menit"
+        },
+        {
+          "id": "c",
+          "text": "3 jam 35 menit"
+        },
+        {
+          "id": "d",
+          "text": "3 jam 25 menit"
+        }
+      ],
+      "answer": "a",
+      "explanation": "07.45 sampai 09.45 = 2 jam; 09.45 sampai 10.20 = 35 menit. Jadi 2 jam 35 menit."
+    },
+    {
+      "id": "amq6-mtk-0033",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Sebuah film mulai diputar pukul 13.50 dan berlangsung selama 2 jam 25 menit. Pukul berapa film tersebut selesai? (Tulis seperti 14.30)",
+      "answer": {
+        "mode": "time",
+        "value": "16:15"
+      },
+      "explanation": "13.50 + 2 jam = 15.50; 15.50 + 25 menit = 16.15."
+    },
+    {
+      "id": "amq6-mtk-0034",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "semester",
+      "stem": "2 tahun = ... semester.",
+      "answer": {
+        "mode": "number",
+        "value": "4"
+      },
+      "explanation": "1 tahun = 2 semester, jadi 2 tahun = 4 semester."
+    },
+    {
+      "id": "amq6-mtk-0035",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "unit": "detik",
+      "stem": "5 menit = ... detik.",
+      "answer": {
+        "mode": "number",
+        "value": "300"
+      },
+      "explanation": "5 × 60 = 300 detik."
+    },
+    {
+      "id": "amq6-mtk-0036",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pukul 21.30 sama dengan pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "09.30 malam"
+        },
+        {
+          "id": "b",
+          "text": "09.30 pagi"
+        },
+        {
+          "id": "c",
+          "text": "11.30 malam"
+        },
+        {
+          "id": "d",
+          "text": "12.30 siang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "21.30 − 12.00 = 9.30, dan karena setelah pukul 18.00, itu malam hari."
+    },
+    {
+      "id": "amq6-mtk-0037",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Kakak tiba di rumah nenek pukul 09.15 setelah menempuh perjalanan 1 jam 40 menit. Kakak berangkat pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "07.35"
+        },
+        {
+          "id": "b",
+          "text": "07.55"
+        },
+        {
+          "id": "c",
+          "text": "08.35"
+        },
+        {
+          "id": "d",
+          "text": "10.55"
+        }
+      ],
+      "answer": "a",
+      "explanation": "09.15 − 1 jam = 08.15; 08.15 − 40 menit = 07.35."
+    },
+    {
+      "id": "amq6-mtk-0038",
+      "subject": "matematika_smt1",
+      "domain": "waktu",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang sama dengan 2 jam? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "120 menit"
+        },
+        {
+          "id": "b",
+          "text": "7.200 detik"
+        },
+        {
+          "id": "c",
+          "text": "1 jam 60 menit"
+        },
+        {
+          "id": "d",
+          "text": "200 menit"
+        },
+        {
+          "id": "e",
+          "text": "1.200 detik"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "2 jam = 2 × 60 = 120 menit = 120 × 60 = 7.200 detik, dan 1 jam 60 menit juga 2 jam."
+    }
+  ]
+}

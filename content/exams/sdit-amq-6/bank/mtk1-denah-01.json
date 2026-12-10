@@ -1,0 +1,292 @@
+{
+  "batch": "mtk1-denah-01",
+  "note": "Matematika semester 1: denah (arah mata angin, koordinat Kartesius, skala)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-mtk-0061",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arah yang berlawanan dengan timur laut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "barat daya"
+        },
+        {
+          "id": "b",
+          "text": "barat laut"
+        },
+        {
+          "id": "c",
+          "text": "tenggara"
+        },
+        {
+          "id": "d",
+          "text": "selatan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Timur laut berlawanan dengan barat daya; barat laut berlawanan dengan tenggara."
+    },
+    {
+      "id": "amq6-mtk-0062",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Arah di antara utara dan barat disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "barat laut"
+        },
+        {
+          "id": "b",
+          "text": "timur laut"
+        },
+        {
+          "id": "c",
+          "text": "barat daya"
+        },
+        {
+          "id": "d",
+          "text": "tenggara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Utara dan barat mengapit arah barat laut."
+    },
+    {
+      "id": "amq6-mtk-0063",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Titik (3, −2) terletak di kuadran ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "IV"
+        },
+        {
+          "id": "b",
+          "text": "I"
+        },
+        {
+          "id": "c",
+          "text": "II"
+        },
+        {
+          "id": "d",
+          "text": "III"
+        }
+      ],
+      "answer": "a",
+      "explanation": "x positif dan y negatif berada di kuadran IV (kanan bawah)."
+    },
+    {
+      "id": "amq6-mtk-0064",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada bidang koordinat Kartesius, titik di kuadran II memiliki ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "nilai x negatif dan nilai y positif"
+        },
+        {
+          "id": "b",
+          "text": "nilai x positif dan nilai y positif"
+        },
+        {
+          "id": "c",
+          "text": "nilai x negatif dan nilai y negatif"
+        },
+        {
+          "id": "d",
+          "text": "nilai x positif dan nilai y negatif"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kuadran II berada di kiri atas: x negatif, y positif."
+    },
+    {
+      "id": "amq6-mtk-0065",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap istilah dengan artinya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "sumbu mendatar (sumbu x)"
+        },
+        {
+          "id": "s2",
+          "text": "sumbu tegak (sumbu y)"
+        },
+        {
+          "id": "s3",
+          "text": "titik perpotongan sumbu x dan sumbu y"
+        }
+      ],
+      "categories": [
+        {
+          "id": "absis",
+          "label": "Absis"
+        },
+        {
+          "id": "ordinat",
+          "label": "Ordinat"
+        },
+        {
+          "id": "nol",
+          "label": "Titik nol (0, 0)"
+        }
+      ],
+      "answer": {
+        "s1": "absis",
+        "s2": "ordinat",
+        "s3": "nol"
+      },
+      "explanation": "Sumbu x disebut absis, sumbu y disebut ordinat, dan perpotongannya adalah titik nol (0, 0)."
+    },
+    {
+      "id": "amq6-mtk-0066",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dimas berjalan ke arah utara, lalu belok ke kanan, kemudian belok ke kanan lagi. Sekarang Dimas berjalan ke arah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "selatan"
+        },
+        {
+          "id": "b",
+          "text": "timur"
+        },
+        {
+          "id": "c",
+          "text": "barat"
+        },
+        {
+          "id": "d",
+          "text": "utara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dari utara belok kanan menjadi timur; dari timur belok kanan menjadi selatan."
+    },
+    {
+      "id": "amq6-mtk-0067",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "m",
+      "stem": "Sebuah denah dibuat dengan skala 1 : 500. Jarak rumah ke masjid pada denah 4 cm. Jarak sebenarnya adalah ... meter.",
+      "answer": {
+        "mode": "number",
+        "value": "20"
+      },
+      "explanation": "4 × 500 = 2.000 cm = 20 m."
+    },
+    {
+      "id": "amq6-mtk-0068",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Titik A(2, 3) digeser 4 satuan ke kiri. Koordinat titik A yang baru adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(−2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "(6, 3)"
+        },
+        {
+          "id": "c",
+          "text": "(2, −1)"
+        },
+        {
+          "id": "d",
+          "text": "(2, 7)"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bergeser ke kiri mengurangi nilai x: 2 − 4 = −2, nilai y tetap 3."
+    },
+    {
+      "id": "amq6-mtk-0069",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Alat yang digunakan untuk menunjukkan arah mata angin disebut ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "kompas"
+        ]
+      },
+      "explanation": "Kompas menunjukkan arah mata angin; jarumnya selalu menunjuk ke utara."
+    },
+    {
+      "id": "amq6-mtk-0070",
+      "subject": "matematika_smt1",
+      "domain": "denah",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah titik yang terletak di kuadran I? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(1, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(5, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(3, 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2, 5)"
+        },
+        {
+          "id": "e",
+          "text": "(4, −1)"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Kuadran I: x dan y sama-sama positif. (−2, 5) di kuadran II dan (4, −1) di kuadran IV."
+    }
+  ]
+}

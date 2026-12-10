@@ -151,6 +151,49 @@
         { "key": "menerapkan", "label": "Menerapkan" },
         { "key": "menalar", "label": "Menalar" }
       ]
+    },
+    {
+      "key": "matematika_smt1",
+      "label": "Matematika · Semester 1",
+      "short": "MTK 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "bilangan", "label": "Bilangan", "target": 8 },
+        { "key": "uang", "label": "Uang", "target": 6 },
+        { "key": "aljabar", "label": "Aljabar", "target": 8 },
+        { "key": "waktu", "label": "Waktu", "target": 7 },
+        { "key": "keliling_luas", "label": "Keliling dan luas", "target": 8 },
+        { "key": "analisis_data", "label": "Analisis data", "target": 7 },
+        { "key": "denah", "label": "Denah", "target": 6 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
+    },
+    {
+      "key": "pkn_smt1",
+      "label": "PKN · Semester 1",
+      "short": "PKN 1",
+      "provisional": false,
+      "itemsInRealExam": 25,
+      "minutesInRealExam": 60,
+      "bankTarget": 50,
+      "domains": [
+        { "key": "sejarah_pancasila", "label": "Bab 1 · Sejarah Pancasila", "target": 25 },
+        { "key": "norma_hak", "label": "Bab 2 · Norma, aturan & hak anak", "target": 25 }
+      ],
+      "competencies": [
+        { "key": "mengingat", "label": "Mengingat" },
+        { "key": "memahami", "label": "Memahami" },
+        { "key": "menerapkan", "label": "Menerapkan" },
+        { "key": "menalar", "label": "Menalar" }
+      ]
     }
   ],
   "questionTypes": ["pg", "pgk_multi", "pgk_kategori", "isian"],

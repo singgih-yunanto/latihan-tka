@@ -1,0 +1,857 @@
+{
+  "batch": "pkn1-sejarah-pancasila-01",
+  "note": "PKN semester 1, Bab 1: Lahirnya Pancasila (BPUPKI, usulan dasar negara, Panitia Sembilan, Piagam Jakarta, PPKI, nilai sila)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-pkn-0001",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "BPUPKI dalam bahasa Jepang disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dokuritsu Junbi Cosakai"
+        },
+        {
+          "id": "b",
+          "text": "Dokuritsu Junbi Inkai"
+        },
+        {
+          "id": "c",
+          "text": "Chuo Sangi In"
+        },
+        {
+          "id": "d",
+          "text": "Seinendan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "BPUPKI (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia) disebut Dokuritsu Junbi Cosakai. Dokuritsu Junbi Inkai adalah PPKI."
+    },
+    {
+      "id": "amq6-pkn-0002",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pembentukan BPUPKI diumumkan pada tanggal 1 Maret 1945 oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Letnan Jenderal Kumakichi Harada"
+        },
+        {
+          "id": "b",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "id": "c",
+          "text": "Dr. K.R.T. Radjiman Wedyodiningrat"
+        },
+        {
+          "id": "d",
+          "text": "Mohammad Hatta"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Letjen Kumakichi Harada, pimpinan pemerintah pendudukan Jepang di Jawa, mengumumkan pembentukan BPUPKI."
+    },
+    {
+      "id": "amq6-pkn-0003",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Ketua BPUPKI adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dr. K.R.T. Radjiman Wedyodiningrat"
+        },
+        {
+          "id": "b",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "id": "c",
+          "text": "Mr. Muhammad Yamin"
+        },
+        {
+          "id": "d",
+          "text": "Prof. Dr. Soepomo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pengurus BPUPKI diumumkan pada 29 April 1945, dan Dr. K.R.T. Radjiman Wedyodiningrat diangkat sebagai ketua."
+    },
+    {
+      "id": "amq6-pkn-0004",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "BPUPKI dibentuk dengan tujuan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyelidiki hal-hal penting tentang pembentukan negara Indonesia merdeka"
+        },
+        {
+          "id": "b",
+          "text": "mengesahkan Undang-Undang Dasar 1945"
+        },
+        {
+          "id": "c",
+          "text": "membacakan teks proklamasi kemerdekaan"
+        },
+        {
+          "id": "d",
+          "text": "memilih presiden dan wakil presiden"
+        }
+      ],
+      "answer": "a",
+      "explanation": "BPUPKI bertugas menyelidiki hal-hal penting untuk pembentukan negara Indonesia merdeka. Pengesahan UUD dan pemilihan presiden dilakukan PPKI."
+    },
+    {
+      "id": "amq6-pkn-0005",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sidang pertama BPUPKI berlangsung pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29 Mei – 1 Juni 1945"
+        },
+        {
+          "id": "b",
+          "text": "1 – 22 Juni 1945"
+        },
+        {
+          "id": "c",
+          "text": "10 – 17 Juli 1945"
+        },
+        {
+          "id": "d",
+          "text": "17 – 18 Agustus 1945"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sidang pertama BPUPKI berlangsung 29 Mei – 1 Juni 1945 dan membahas dasar negara Indonesia."
+    },
+    {
+      "id": "amq6-pkn-0006",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Pasangkan setiap tokoh dengan tanggal ia menyampaikan usulan dasar negara dalam sidang pertama BPUPKI.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Mohammad Yamin"
+        },
+        {
+          "id": "s2",
+          "text": "Prof. Dr. Soepomo"
+        },
+        {
+          "id": "s3",
+          "text": "Ir. Soekarno"
+        }
+      ],
+      "categories": [
+        {
+          "id": "m29",
+          "label": "29 Mei 1945"
+        },
+        {
+          "id": "m31",
+          "label": "31 Mei 1945"
+        },
+        {
+          "id": "j1",
+          "label": "1 Juni 1945"
+        }
+      ],
+      "answer": {
+        "s1": "m29",
+        "s2": "m31",
+        "s3": "j1"
+      },
+      "explanation": "Muhammad Yamin berpidato 29 Mei, Soepomo 31 Mei, dan Soekarno 1 Juni 1945."
+    },
+    {
+      "id": "amq6-pkn-0007",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tanggal 1 Juni diperingati sebagai Hari Lahir Pancasila karena pada hari itu ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ir. Soekarno pertama kali menyebut nama \"Pancasila\" dalam pidatonya"
+        },
+        {
+          "id": "b",
+          "text": "PPKI mengesahkan Pancasila"
+        },
+        {
+          "id": "c",
+          "text": "Piagam Jakarta ditandatangani"
+        },
+        {
+          "id": "d",
+          "text": "Indonesia memproklamasikan kemerdekaan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dalam pidato 1 Juni 1945, Ir. Soekarno menyebut lima dasar itu dengan nama Pancasila."
+    },
+    {
+      "id": "amq6-pkn-0008",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Kata \"Pancasila\" berarti lima ... (dasar atau asas).",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "dasar",
+          "asas",
+          "dasar atau asas",
+          "dasar/asas"
+        ]
+      },
+      "explanation": "Panca berarti lima, sila berarti dasar atau asas. Pancasila = lima dasar."
+    },
+    {
+      "id": "amq6-pkn-0009",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rumusan dasar negara yang berbunyi \"Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat\" diusulkan oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mohammad Yamin"
+        },
+        {
+          "id": "b",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "id": "c",
+          "text": "Prof. Dr. Soepomo"
+        },
+        {
+          "id": "d",
+          "text": "Mohammad Hatta"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Lima \"peri\" itu adalah usulan Mohammad Yamin pada 29 Mei 1945."
+    },
+    {
+      "id": "amq6-pkn-0010",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Usulan dasar negara \"Persatuan, Kekeluargaan, Keseimbangan lahir batin, Musyawarah, Keadilan rakyat\" disampaikan oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Prof. Dr. Soepomo"
+        },
+        {
+          "id": "b",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "id": "c",
+          "text": "Ki Bagus Hadikusumo"
+        },
+        {
+          "id": "d",
+          "text": "A.A. Maramis"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rumusan itu disampaikan Prof. Dr. Soepomo pada 31 Mei 1945."
+    },
+    {
+      "id": "amq6-pkn-0011",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dalam usulan Ir. Soekarno pada 1 Juni 1945, \"Ketuhanan Yang Maha Esa\" berada pada urutan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kelima"
+        },
+        {
+          "id": "b",
+          "text": "pertama"
+        },
+        {
+          "id": "c",
+          "text": "ketiga"
+        },
+        {
+          "id": "d",
+          "text": "kedua"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Urutan usulan Soekarno: Kebangsaan Indonesia, Internasionalisme atau Perikemanusiaan, Mufakat atau Demokrasi, Kesejahteraan Sosial, Ketuhanan Yang Maha Esa."
+    },
+    {
+      "id": "amq6-pkn-0012",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Panitia kecil yang dibentuk pada 22 Juni 1945 untuk merumuskan dasar negara beranggotakan sembilan orang. Panitia ini disebut Panitia ....",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Sembilan",
+          "9"
+        ]
+      },
+      "explanation": "Panitia Sembilan dibentuk pada 22 Juni 1945 dan menghasilkan Piagam Jakarta."
+    },
+    {
+      "id": "amq6-pkn-0013",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Rumusan dasar negara yang dihasilkan Panitia Sembilan disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Piagam Jakarta (Jakarta Charter)"
+        },
+        {
+          "id": "b",
+          "text": "Teks Proklamasi"
+        },
+        {
+          "id": "c",
+          "text": "Sumpah Pemuda"
+        },
+        {
+          "id": "d",
+          "text": "Dekrit Presiden"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Panitia Sembilan berhasil menyusun Piagam Jakarta yang kemudian menjadi dasar Pancasila."
+    },
+    {
+      "id": "amq6-pkn-0014",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Manakah yang termasuk anggota Panitia Sembilan? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Haji Agus Salim"
+        },
+        {
+          "id": "b",
+          "text": "Wahid Hasjim"
+        },
+        {
+          "id": "c",
+          "text": "A.A. Maramis"
+        },
+        {
+          "id": "d",
+          "text": "Kumakichi Harada"
+        },
+        {
+          "id": "e",
+          "text": "Radjiman Wedyodiningrat"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Anggota Panitia Sembilan: Soekarno, Mohammad Hatta, Achmad Soebardjo, M. Yamin, Wahid Hasjim, Abdoel Kahar Moezakir, Abikusno Tjokrosoejoso, Haji Agus Salim, dan A.A. Maramis. Harada adalah pejabat Jepang, Radjiman ketua BPUPKI."
+    },
+    {
+      "id": "amq6-pkn-0015",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sila pertama dalam Piagam Jakarta berbunyi ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya"
+        },
+        {
+          "id": "b",
+          "text": "Ketuhanan Yang Maha Esa"
+        },
+        {
+          "id": "c",
+          "text": "Peri Ketuhanan"
+        },
+        {
+          "id": "d",
+          "text": "Ketuhanan yang berkebudayaan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Piagam Jakarta memuat tujuh kata \"dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\" pada sila pertama."
+    },
+    {
+      "id": "amq6-pkn-0016",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bunyi sila pertama Piagam Jakarta kemudian diubah karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "wakil dari Indonesia Timur merasa keberatan, dan perubahan itu menjaga persatuan bangsa"
+        },
+        {
+          "id": "b",
+          "text": "para pemimpin Islam menolak Pancasila"
+        },
+        {
+          "id": "c",
+          "text": "pemerintah Jepang memerintahkannya"
+        },
+        {
+          "id": "d",
+          "text": "kalimatnya terlalu pendek"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Wakil Protestan dan Katolik dari Indonesia Timur keberatan. Para pemimpin Islam sepakat menggantinya demi persatuan dan kesatuan bangsa."
+    },
+    {
+      "id": "amq6-pkn-0017",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stem": "Tokoh Islam mana saja yang diajak Mohammad Hatta membahas keberatan atas sila pertama Piagam Jakarta? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ki Bagus Hadikusumo"
+        },
+        {
+          "id": "b",
+          "text": "Kasman Singodimedjo"
+        },
+        {
+          "id": "c",
+          "text": "Teuku Muhammad Hasan"
+        },
+        {
+          "id": "d",
+          "text": "Achmad Soebardjo"
+        },
+        {
+          "id": "e",
+          "text": "Abikusno Tjokrosoejoso"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Hatta bertemu Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, dan Teuku Muhammad Hasan."
+    },
+    {
+      "id": "amq6-pkn-0018",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Tujuh kata dalam sila pertama Piagam Jakarta diganti menjadi \"Ketuhanan Yang Maha ....\"",
+      "answer": {
+        "mode": "text",
+        "accepted": [
+          "Esa"
+        ]
+      },
+      "explanation": "Sila pertama Pancasila berbunyi \"Ketuhanan Yang Maha Esa\"."
+    },
+    {
+      "id": "amq6-pkn-0019",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pancasila disahkan sebagai dasar negara oleh PPKI pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 Agustus 1945"
+        },
+        {
+          "id": "b",
+          "text": "17 Agustus 1945"
+        },
+        {
+          "id": "c",
+          "text": "1 Juni 1945"
+        },
+        {
+          "id": "d",
+          "text": "22 Juni 1945"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pada 18 Agustus 1945, PPKI bersidang dan mengesahkan Piagam Jakarta yang telah diubah sebagai Pembukaan UUD 1945."
+    },
+    {
+      "id": "amq6-pkn-0020",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Setelah perubahan disahkan, Piagam Jakarta diubah namanya menjadi ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pembukaan UUD 1945"
+        },
+        {
+          "id": "b",
+          "text": "Batang Tubuh UUD 1945"
+        },
+        {
+          "id": "c",
+          "text": "Teks Proklamasi"
+        },
+        {
+          "id": "d",
+          "text": "Garis-Garis Besar Haluan Negara"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rumusan Pancasila tercantum dalam alinea keempat Pembukaan UUD 1945."
+    },
+    {
+      "id": "amq6-pkn-0021",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bunyi sila keempat Pancasila adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        },
+        {
+          "id": "b",
+          "text": "Persatuan Indonesia"
+        },
+        {
+          "id": "c",
+          "text": "Keadilan sosial bagi seluruh rakyat Indonesia"
+        },
+        {
+          "id": "d",
+          "text": "Kemanusiaan yang adil dan beradab"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan."
+    },
+    {
+      "id": "amq6-pkn-0022",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Tentukan sila yang dilambangkan oleh setiap gambar pada perisai Garuda Pancasila.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Bintang"
+        },
+        {
+          "id": "s2",
+          "text": "Rantai"
+        },
+        {
+          "id": "s3",
+          "text": "Pohon beringin"
+        },
+        {
+          "id": "s4",
+          "text": "Kepala banteng"
+        },
+        {
+          "id": "s5",
+          "text": "Padi dan kapas"
+        }
+      ],
+      "categories": [
+        {
+          "id": "s1",
+          "label": "Sila 1"
+        },
+        {
+          "id": "s2",
+          "label": "Sila 2"
+        },
+        {
+          "id": "s3",
+          "label": "Sila 3"
+        },
+        {
+          "id": "s4",
+          "label": "Sila 4"
+        },
+        {
+          "id": "s5",
+          "label": "Sila 5"
+        }
+      ],
+      "answer": {
+        "s1": "s1",
+        "s2": "s2",
+        "s3": "s3",
+        "s4": "s4",
+        "s5": "s5"
+      },
+      "explanation": "Bintang = sila 1, rantai = sila 2, pohon beringin = sila 3, kepala banteng = sila 4, padi dan kapas = sila 5."
+    },
+    {
+      "id": "amq6-pkn-0023",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Setiap perilaku berikut sesuai dengan nilai sila Pancasila yang mana?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Menghormati teman yang sedang beribadah menurut agamanya."
+        },
+        {
+          "id": "s2",
+          "text": "Bermain bersama teman dari suku yang berbeda tanpa membeda-bedakan."
+        },
+        {
+          "id": "s3",
+          "text": "Memilih ketua kelas melalui musyawarah."
+        },
+        {
+          "id": "s4",
+          "text": "Menolong teman yang terjatuh di lapangan."
+        },
+        {
+          "id": "s5",
+          "text": "Membagi tugas piket kelas secara adil."
+        }
+      ],
+      "categories": [
+        {
+          "id": "s1",
+          "label": "Sila 1"
+        },
+        {
+          "id": "s2",
+          "label": "Sila 2"
+        },
+        {
+          "id": "s3",
+          "label": "Sila 3"
+        },
+        {
+          "id": "s4",
+          "label": "Sila 4"
+        },
+        {
+          "id": "s5",
+          "label": "Sila 5"
+        }
+      ],
+      "answer": {
+        "s1": "s1",
+        "s2": "s3",
+        "s3": "s4",
+        "s4": "s2",
+        "s5": "s5"
+      },
+      "explanation": "Toleransi beragama = sila 1; persatuan dalam keberagaman = sila 3; musyawarah = sila 4; menolong sesama = sila 2 (kemanusiaan); bersikap adil = sila 5."
+    },
+    {
+      "id": "amq6-pkn-0024",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sebagai seorang muslim, nilai sila pertama Pancasila kita amalkan dengan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bertakwa kepada Allah Swt. dan menghormati pemeluk agama lain"
+        },
+        {
+          "id": "b",
+          "text": "memaksa teman untuk mengikuti agama kita"
+        },
+        {
+          "id": "c",
+          "text": "beribadah hanya ketika ada ujian"
+        },
+        {
+          "id": "d",
+          "text": "mengejek cara ibadah agama lain"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sila pertama mengandung nilai takwa kepada Tuhan Yang Maha Esa, toleransi, kerukunan antarumat beragama, dan bersyukur."
+    },
+    {
+      "id": "amq6-pkn-0025",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Mohammad Hatta mengatakan bahwa kelima sila Pancasila merupakan satu kesatuan. Artinya ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kelima sila saling berkaitan dan tidak dapat dipisahkan satu sama lain"
+        },
+        {
+          "id": "b",
+          "text": "kita boleh memilih sila yang kita sukai saja"
+        },
+        {
+          "id": "c",
+          "text": "sila pertama tidak berhubungan dengan sila lainnya"
+        },
+        {
+          "id": "d",
+          "text": "setiap sila berdiri sendiri-sendiri"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Lima sila Pancasila saling terkait. Jika satu sila dihilangkan, hilanglah makna kesatuannya."
+    },
+    {
+      "id": "amq6-pkn-0026",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Sikap para perumus Pancasila yang dapat kita teladani adalah .... Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Berani membela kebenaran"
+        },
+        {
+          "id": "b",
+          "text": "Menghargai perbedaan pendapat"
+        },
+        {
+          "id": "c",
+          "text": "Mendahulukan kepentingan bangsa"
+        },
+        {
+          "id": "d",
+          "text": "Memaksakan pendapat sendiri"
+        },
+        {
+          "id": "e",
+          "text": "Mementingkan golongan sendiri"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Para perumus berbeda latar belakang, tetapi bekerja sama demi bangsa: berani, menghargai perbedaan, menjaga persatuan, dan bertanggung jawab."
+    },
+    {
+      "id": "amq6-pkn-0027",
+      "subject": "pkn_smt1",
+      "domain": "sejarah_pancasila",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Saat musyawarah kelas, pendapat Rina tidak dipilih. Sikap Rina yang sesuai dengan teladan para perumus Pancasila adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menerima hasil musyawarah dan ikut melaksanakannya"
+        },
+        {
+          "id": "b",
+          "text": "marah dan keluar dari kelas"
+        },
+        {
+          "id": "c",
+          "text": "mengajak teman lain menolak keputusan"
+        },
+        {
+          "id": "d",
+          "text": "tidak mau ikut kegiatan kelas lagi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Para tokoh menerima keputusan bersama demi persatuan, seperti saat sila pertama Piagam Jakarta diubah."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "batch": "mtk1-analisis-data-01",
+  "note": "Matematika semester 1: analisis data (modus, median, rata-rata, tabel, piktogram)",
+  "stimuli": [
+    {
+      "id": "amq6-stim-019",
+      "subject": "matematika_smt1",
+      "title": "Penjualan Roti",
+      "textType": "tabel data",
+      "body": "Data penjualan roti di kantin sekolah selama satu minggu:\n\n| Hari | Roti terjual |\n|---|---|\n| Senin | 15 |\n| Selasa | 20 |\n| Rabu | 10 |\n| Kamis | 25 |\n| Jumat | 30 |",
+      "source": "Data latihan"
+    }
+  ],
+  "questions": [
+    {
+      "id": "amq6-mtk-0051",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "mengingat",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Nilai yang paling sering muncul dalam sekumpulan data disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "modus"
+        },
+        {
+          "id": "b",
+          "text": "median"
+        },
+        {
+          "id": "c",
+          "text": "rata-rata (mean)"
+        },
+        {
+          "id": "d",
+          "text": "jangkauan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Modus = nilai yang paling sering muncul. Median = nilai tengah. Mean = jumlah data dibagi banyak data."
+    },
+    {
+      "id": "amq6-mtk-0052",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Nilai ulangan beberapa siswa: 6, 6, 8, 8, 7, 7, 8, 6, 6, 6, 8. Modus data tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "6"
+      },
+      "explanation": "Nilai 6 muncul 5 kali, 8 muncul 4 kali, 7 muncul 2 kali. Modusnya 6."
+    },
+    {
+      "id": "amq6-mtk-0053",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menerapkan",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "kg",
+      "stem": "Berat badan 10 siswa (kg): 34, 35, 34, 36, 35, 32, 30, 30, 35, 37. Rata-rata berat badan mereka adalah ... kg.",
+      "answer": {
+        "mode": "number",
+        "value": "33,8"
+      },
+      "explanation": "Jumlah = 338, dibagi 10 = 33,8 kg."
+    },
+    {
+      "id": "amq6-mtk-0054",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Nilai ulangan 12 siswa: 6, 8, 5, 7, 6, 8, 5, 9, 6, 6, 8, 7. Median data tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "6,5"
+      },
+      "explanation": "Urutkan: 5, 5, 6, 6, 6, 6, 7, 7, 8, 8, 8, 9. Data ke-6 = 6 dan ke-7 = 7, mediannya (6 + 7) : 2 = 6,5."
+    },
+    {
+      "id": "amq6-mtk-0055",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Dalam sebuah piktogram, satu gambar buku mewakili 10 buku. Jika rak dongeng digambarkan dengan 4 gambar buku, banyak buku dongeng adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "400"
+        }
+      ],
+      "answer": "a",
+      "explanation": "4 × 10 = 40 buku."
+    },
+    {
+      "id": "amq6-mtk-0056",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "memahami",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "amq6-stim-019",
+      "stem": "Berdasarkan tabel, roti paling banyak terjual pada hari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jumat"
+        },
+        {
+          "id": "b",
+          "text": "Kamis"
+        },
+        {
+          "id": "c",
+          "text": "Selasa"
+        },
+        {
+          "id": "d",
+          "text": "Senin"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Penjualan terbanyak 30 roti pada hari Jumat."
+    },
+    {
+      "id": "amq6-mtk-0057",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menerapkan",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stimulusId": "amq6-stim-019",
+      "unit": "roti",
+      "stem": "Berdasarkan tabel, berapa rata-rata roti yang terjual setiap hari?",
+      "answer": {
+        "mode": "number",
+        "value": "20"
+      },
+      "explanation": "(15 + 20 + 10 + 25 + 30) : 5 = 100 : 5 = 20 roti."
+    },
+    {
+      "id": "amq6-mtk-0058",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stimulusId": "amq6-stim-019",
+      "unit": "roti",
+      "stem": "Berdasarkan tabel, selisih penjualan roti hari Kamis dan hari Rabu adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "15"
+      },
+      "explanation": "25 − 10 = 15 roti."
+    },
+    {
+      "id": "amq6-mtk-0059",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Diagram yang paling tepat untuk menunjukkan perbandingan setiap bagian terhadap keseluruhan (misalnya persentase siswa yang menyukai tiap olahraga) adalah diagram ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lingkaran"
+        },
+        {
+          "id": "b",
+          "text": "garis"
+        },
+        {
+          "id": "c",
+          "text": "batang bertingkat waktu"
+        },
+        {
+          "id": "d",
+          "text": "piktogram tanpa keterangan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Diagram lingkaran menunjukkan bagian-bagian dari satu keseluruhan."
+    },
+    {
+      "id": "amq6-mtk-0060",
+      "subject": "matematika_smt1",
+      "domain": "analisis_data",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stimulusId": "amq6-stim-019",
+      "stem": "Berdasarkan tabel, pernyataan mana yang benar? Pilih semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Penjualan hari Jumat dua kali penjualan hari Senin."
+        },
+        {
+          "id": "b",
+          "text": "Penjualan hari Kamis lebih dari rata-rata penjualan."
+        },
+        {
+          "id": "c",
+          "text": "Jumlah roti terjual selama lima hari 100 buah."
+        },
+        {
+          "id": "d",
+          "text": "Penjualan paling sedikit terjadi pada hari Senin."
+        },
+        {
+          "id": "e",
+          "text": "Penjualan hari Selasa sama dengan hari Kamis."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Jumat 30 = 2 × 15; Kamis 25 > rata-rata 20; jumlahnya 100. Paling sedikit hari Rabu (10), dan Selasa 20 ≠ Kamis 25."
+    }
+  ]
+}

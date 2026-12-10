@@ -1,0 +1,230 @@
+{
+  "batch": "mtk1-aljabar-01",
+  "note": "Matematika semester 1: aljabar (teka-teki, variabel, kalimat matematika, pola bilangan)",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "amq6-mtk-0018",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menalar",
+      "difficulty": "sedang",
+      "type": "isian",
+      "stem": "Perhatikan teka-teki berikut.\n\nA + A + A = 30\n\nA + B + B = 20\n\nBerapakah nilai A × B?",
+      "answer": {
+        "mode": "number",
+        "value": "50"
+      },
+      "explanation": "A = 30 : 3 = 10. 10 + B + B = 20, jadi B = 5. A × B = 10 × 5 = 50."
+    },
+    {
+      "id": "amq6-mtk-0019",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Jika 5x + 2x = 14, maka nilai x adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "2"
+      },
+      "explanation": "5x + 2x = 7x. 7x = 14, jadi x = 2."
+    },
+    {
+      "id": "amq6-mtk-0020",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Jika 10y − 6y = 20, maka nilai y adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "5"
+      },
+      "explanation": "10y − 6y = 4y. 4y = 20, jadi y = 5."
+    },
+    {
+      "id": "amq6-mtk-0021",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bentuk paling sederhana dari x + 2y + 3x − y − 2x adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2x + y"
+        },
+        {
+          "id": "b",
+          "text": "2x + 3y"
+        },
+        {
+          "id": "c",
+          "text": "6x + y"
+        },
+        {
+          "id": "d",
+          "text": "4x − y"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Suku x: x + 3x − 2x = 2x. Suku y: 2y − y = y. Hasilnya 2x + y."
+    },
+    {
+      "id": "amq6-mtk-0022",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "unit": "butir",
+      "stem": "Kelereng Rani 15 butir lebih banyak daripada kelereng Dodi. Dua kali banyak kelereng Dodi adalah 50 butir. Berapa jumlah kelereng Rani dan Dodi?",
+      "answer": {
+        "mode": "number",
+        "value": "65"
+      },
+      "explanation": "Dodi: 50 : 2 = 25. Rani: 25 + 15 = 40. Jumlah: 25 + 40 = 65."
+    },
+    {
+      "id": "amq6-mtk-0023",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tentukan bilangan berikutnya dari pola: 4, 12, 36, 108, ....",
+      "answer": {
+        "mode": "number",
+        "value": "324"
+      },
+      "explanation": "Setiap bilangan dikali 3: 108 × 3 = 324."
+    },
+    {
+      "id": "amq6-mtk-0024",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Tentukan bilangan berikutnya dari pola: 192, 96, 48, ....",
+      "answer": {
+        "mode": "number",
+        "value": "24"
+      },
+      "explanation": "Setiap bilangan dibagi 2: 48 : 2 = 24."
+    },
+    {
+      "id": "amq6-mtk-0025",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menalar",
+      "difficulty": "sulit",
+      "type": "isian",
+      "stem": "Perhatikan pola bilangan 5, 9, 13, 17, .... Bilangan ke-10 dari pola tersebut adalah ....",
+      "answer": {
+        "mode": "number",
+        "value": "41"
+      },
+      "explanation": "Polanya ditambah 4. Bilangan ke-10 = 5 + 9 × 4 = 41."
+    },
+    {
+      "id": "amq6-mtk-0026",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "\"Sebuah bilangan dikali 4, lalu ditambah 6, hasilnya 30.\" Kalimat matematika yang tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 × n + 6 = 30"
+        },
+        {
+          "id": "b",
+          "text": "4 + n × 6 = 30"
+        },
+        {
+          "id": "c",
+          "text": "(n + 6) × 4 = 30"
+        },
+        {
+          "id": "d",
+          "text": "n × 6 + 4 = 30"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bilangan (n) dikali 4 dulu, baru ditambah 6: 4 × n + 6 = 30, sehingga n = 6."
+    },
+    {
+      "id": "amq6-mtk-0027",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "menerapkan",
+      "difficulty": "mudah",
+      "type": "isian",
+      "stem": "Jika n + 250 = 1.000, maka n = ....",
+      "answer": {
+        "mode": "number",
+        "value": "750"
+      },
+      "explanation": "n = 1.000 − 250 = 750."
+    },
+    {
+      "id": "amq6-mtk-0028",
+      "subject": "matematika_smt1",
+      "domain": "aljabar",
+      "competency": "memahami",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan aturan yang membentuk setiap pola bilangan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "3, 6, 12, 24, ..."
+        },
+        {
+          "id": "s2",
+          "text": "50, 45, 40, 35, ..."
+        },
+        {
+          "id": "s3",
+          "text": "2, 5, 8, 11, ..."
+        },
+        {
+          "id": "s4",
+          "text": "81, 27, 9, 3, ..."
+        }
+      ],
+      "categories": [
+        {
+          "id": "kali",
+          "label": "Dikali"
+        },
+        {
+          "id": "tambah",
+          "label": "Ditambah"
+        },
+        {
+          "id": "kurang",
+          "label": "Dikurangi"
+        },
+        {
+          "id": "bagi",
+          "label": "Dibagi"
+        }
+      ],
+      "answer": {
+        "s1": "kali",
+        "s2": "kurang",
+        "s3": "tambah",
+        "s4": "bagi"
+      },
+      "explanation": "3 → 6 → 12 dikali 2; 50 → 45 dikurangi 5; 2 → 5 ditambah 3; 81 → 27 dibagi 3."
+    }
+  ]
+}

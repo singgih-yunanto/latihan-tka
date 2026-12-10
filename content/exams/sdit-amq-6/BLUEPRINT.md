@@ -22,6 +22,8 @@ practising for; the ranking board covers the whole year.
 | `ipas_smt1` | IPAS · Semester 1 (provisional) | `organ_tubuh` (15), `energi` (12), `tata_surya` (12), `sejarah_kemerdekaan` (11) |
 | `english_smt1` | English · Semester 1 | `unit1_environment` … `unit5_vacation` (10 each) |
 | `pjok_smt1` | PJOK · Semester 1 | `bola_voli` (17), `bola_basket` (16), `kasti` (17) |
+| `matematika_smt1` | Matematika · Semester 1 | `bilangan` (8), `uang` (6), `aljabar` (8), `waktu` (7), `keliling_luas` (8), `analisis_data` (7), `denah` (6) |
+| `pkn_smt1` | PKN · Semester 1 | `sejarah_pancasila` Bab 1 (25), `norma_hak` Bab 2 (25) |
 | `bahasa_indonesia_smt1` | Bahasa Indonesia · Semester 1 | `surat` (6), `cerpen` (7), `wawancara` (6), `fakta_opini` (6), `sinonim_antonim` (7, with ungkapan and peribahasa), `kalimat_langsung` (6), `majas` (6), `pidato` (6) |
 
 A real SAS paper is about **25 items in 60 minutes** per subject (144 s per
@@ -44,6 +46,8 @@ in your own wording; never copy an exercise.
 
 | English | The class coursebook (Units 1–9; its scope-and-sequence pages list each unit's vocabulary, structures and reading) | Unit 1 Our Environment (too much / too many / not enough, could), Unit 2 The Future (will), Unit 3 Great Ideas from the Past (past passive), Unit 4 A School Competition (present perfect: have you ever / never), Unit 5 What a Vacation! (more + adjective, as … as) |
 | PJOK | *Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas VI* | Bab 2 Permainan Net (bola voli), Bab 3 Permainan Lapangan (kasti). Bola basket is not in this book; at the user's request its items follow standard SD material (dribbling, chest/bounce/overhead pass, shooting, lay-up, pivot, traveling, double dribble, scoring). Voli and kasti items add the standard basic rules (players per team, touches per side). |
+| Matematika | *Kumpulan Materi Matematika* (the school's own module; its footer still says Kelas 5) | Bab 1 Bilangan (asli, cacah, prima; nilai tempat to millions; operasi campuran; uang), Bab 2 Aljabar (picture puzzles, variables, pola bilangan), Bab 3 Denah (arah mata angin, koordinat Kartesius), Bab 4 Keliling & Luas, Bab 5 Waktu (abad, windu, dasawarsa, lustrum, durations), Bab 7 Analisis Data (mean, median, modus, piktogram, diagram). Bab 6 Bangun Ruang is not in the kisi-kisi. |
+| PKN | The school's PKN module | Bab 1 Lahirnya Pancasila (BPUPKI, the Yamin / Soepomo / Soekarno proposals, Panitia Sembilan, Piagam Jakarta, PPKI 18 Agustus, nilai sila, sikap perumus), Bab 2 Norma, Hak, dan Kewajiban (four norms and their sanctions, 10 hak anak and Keppres 36/1990, hak and kewajiban in UUD 1945 Pasal 27–29) |
 
 **IPAS** has no class book yet. Its items follow standard grade-6 material for
 the four kisi-kisi topics (pernapasan, pencernaan, peredaran darah and their
@@ -66,10 +70,16 @@ though "bagai" makes it a perumpamaan.
 
 - **Ids:** `amq6-sun-0001…` for Basa Sunda, `amq6-pai-0001…` for PAI,
   `amq6-bi-0001…` for Bahasa Indonesia, `amq6-arb-0001…` for Bahasa Arab,
-  `amq6-eng-0001…` for English, `amq6-pjk-0001…` for PJOK;
+  `amq6-eng-0001…` for English, `amq6-pjk-0001…` for PJOK,
+  `amq6-ipa-0001…` for IPAS, `amq6-mtk-0001…` for Matematika,
+  `amq6-pkn-0001…` for PKN;
   stimuli `amq6-stim-001…`. Ids are unique across every exam in the app.
 - **Batch files:** `sunda1-<strand>-NN.json`, `pai1-<strand>-NN.json`,
-  `bi1-<strand>-NN.json`, `arab1-<strand>-NN.json`.
+  `bi1-<strand>-NN.json`, `arab1-<strand>-NN.json`, and so on (`mtk1-`, `pkn1-`).
+- **Matematika** uses `isian` for most computed answers: a number with its
+  `unit` (`cm`, `cm²`, `rupiah`, `menit`) or a `time`. Decimals in keys use the
+  Indonesian comma (`"33,8"`). Numbers and stories are new; the module's worked
+  examples only set the style.
 - **Bahasa Arab** items are asked in Indonesian, with the Arabic (fully
   vowelled for numbers and times) in a paragraph of its own. Month names are
   written without harakat, as the loanwords vary.
