@@ -1,0 +1,614 @@
+{
+  "batch": "mtk-bilangan-06",
+  "note": "Matematika - Bilangan: place value, factors, integers, fractions, ratio, profit",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-bil-0100",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Nilai angka $7$ pada bilangan $4.725.318$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7.000"
+        },
+        {
+          "id": "b",
+          "text": "700.000"
+        },
+        {
+          "id": "c",
+          "text": "70.000"
+        },
+        {
+          "id": "d",
+          "text": "7.000.000"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Dari kiri, angka pada $4.725.318$ menempati jutaan ($4$), ratus ribuan ($7$), puluh ribuan ($2$), dan seterusnya. Jadi, nilai angka $7$ adalah $7 \\times 100.000 = 700.000$."
+    },
+    {
+      "id": "mtk-bil-0101",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Lambang bilangan \"tiga juta empat ratus lima ribu enam puluh\" adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3.405.600"
+        },
+        {
+          "id": "b",
+          "text": "3.405.060"
+        },
+        {
+          "id": "c",
+          "text": "3.045.060"
+        },
+        {
+          "id": "d",
+          "text": "3.450.060"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Tiga juta $= 3.000.000$, empat ratus lima ribu $= 405.000$, dan enam puluh $= 60$. Jumlahnya $3.405.060$. Angka $0$ pada ratusan tetap harus ditulis."
+    },
+    {
+      "id": "mtk-bil-0102",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Persegi besar berikut dibagi menjadi 100 kotak sama besar. Pecahan paling sederhana yang menyatakan bagian yang diarsir adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 180 168\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"14\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"28\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"42\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"56\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"70\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"84\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"98\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"112\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"126\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"20\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"34\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"48\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"62\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"76\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"90\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"104\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"118\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"132\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"146\" y=\"140\" width=\"14\" height=\"14\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"0.8\"/></svg>",
+        "alt": "Persegi besar terdiri atas 10 baris dan 10 kolom kotak kecil; 3 baris penuh dan 5 kotak pada baris keempat diarsir"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{5}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{7}{20}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{13}{20}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{7}{10}$"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Kotak yang diarsir ada $3$ baris penuh ($30$) ditambah $5$, yaitu $35$ dari $100$. $\\frac{35}{100}$ disederhanakan dengan membagi $5$ menjadi $\\frac{7}{20}$. Pecahan $\\frac{13}{20}$ menyatakan bagian yang tidak diarsir."
+    },
+    {
+      "id": "mtk-bil-0103",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Faktorisasi prima dari 84 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$2^2 \\times 21$"
+        },
+        {
+          "id": "b",
+          "text": "$4 \\times 3 \\times 7$"
+        },
+        {
+          "id": "c",
+          "text": "$2^2 \\times 3 \\times 7$"
+        },
+        {
+          "id": "d",
+          "text": "$2 \\times 3^2 \\times 7$"
+        }
+      ],
+      "answer": "c",
+      "explanation": "$84 : 2 = 42$, $42 : 2 = 21$, $21 : 3 = 7$. Jadi $84 = 2^2 \\times 3 \\times 7$. Bentuk $4 \\times 3 \\times 7$ dan $2^2 \\times 21$ juga bernilai $84$, tetapi $4$ dan $21$ bukan bilangan prima."
+    },
+    {
+      "id": "mtk-bil-0104",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "FPB dari 54, 72, dan 90 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "360"
+        }
+      ],
+      "answer": "c",
+      "explanation": "$54 = 2 \\times 3^3$, $72 = 2^3 \\times 3^2$, dan $90 = 2 \\times 3^2 \\times 5$. FPB diambil dari faktor prima yang sama dengan pangkat terkecil: $2 \\times 3^2 = 18$. Bilangan $6$ dan $9$ memang faktor persekutuan, tetapi bukan yang terbesar."
+    },
+    {
+      "id": "mtk-bil-0105",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Pak Amir ronda setiap 4 hari, Pak Beni setiap 6 hari, dan Pak Cahyo setiap 10 hari. Mereka ronda bersama pada hari Senin. Mereka akan ronda bersama lagi pada hari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jumat"
+        },
+        {
+          "id": "b",
+          "text": "Senin"
+        },
+        {
+          "id": "c",
+          "text": "Sabtu"
+        },
+        {
+          "id": "d",
+          "text": "Kamis"
+        }
+      ],
+      "answer": "a",
+      "explanation": "KPK dari $4$, $6$, dan $10$ adalah $60$, jadi mereka ronda bersama lagi $60$ hari kemudian. $60 : 7 = 8$ sisa $4$. Empat hari setelah Senin adalah Jumat."
+    },
+    {
+      "id": "mtk-bil-0106",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Nilai $n$ yang membuat kalimat $n \\times 6 - 18 = 84$ benar adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "102"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Kerjakan dari belakang. Sebelum dikurangi $18$, nilainya $84 + 18 = 102$. Sebelum dikalikan $6$, nilainya $102 : 6 = 17$. Jika $18$ justru dikurangkan ($66 : 6$), hasilnya $11$ dan itu keliru."
+    },
+    {
+      "id": "mtk-bil-0107",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hasil dari $\\frac{5}{6} - \\frac{3}{8}$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{29}{24}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{11}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2}{24}$"
+        }
+      ],
+      "answer": "c",
+      "explanation": "KPK dari $6$ dan $8$ adalah $24$. $\\frac{5}{6} = \\frac{20}{24}$ dan $\\frac{3}{8} = \\frac{9}{24}$, jadi selisihnya $\\frac{11}{24}$. Pembilang harus disesuaikan dahulu, tidak boleh langsung $5 - 3$."
+    },
+    {
+      "id": "mtk-bil-0108",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bu Yuni mempunyai kain sepanjang $7\\frac{1}{2}$ m. Satu baju anak memerlukan $1\\frac{1}{4}$ m kain. Banyak baju yang dapat dibuat dari kain tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 baju"
+        },
+        {
+          "id": "b",
+          "text": "7 baju"
+        },
+        {
+          "id": "c",
+          "text": "5 baju"
+        },
+        {
+          "id": "d",
+          "text": "9 baju"
+        }
+      ],
+      "answer": "a",
+      "explanation": "$7\\frac{1}{2} : 1\\frac{1}{4} = \\frac{15}{2} : \\frac{5}{4} = \\frac{15}{2} \\times \\frac{4}{5} = \\frac{60}{10} = 6$. Jadi, kain itu cukup untuk tepat $6$ baju."
+    },
+    {
+      "id": "mtk-bil-0109",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Suhu udara di puncak gunung pada dini hari $-3^\\circ$C, sedangkan di kaki gunung $19^\\circ$C. Selisih suhu kedua tempat itu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$22^\\circ$C"
+        },
+        {
+          "id": "b",
+          "text": "$-22^\\circ$C"
+        },
+        {
+          "id": "c",
+          "text": "$19^\\circ$C"
+        },
+        {
+          "id": "d",
+          "text": "$16^\\circ$C"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Selisih suhu $= 19 - (-3) = 19 + 3 = 22^\\circ$C. Dari $-3$ ke $0$ ada $3$ derajat, lalu dari $0$ ke $19$ ada $19$ derajat."
+    },
+    {
+      "id": "mtk-bil-0110",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Urutan bilangan $3$, $-7$, $0$, $-2$ dari yang terkecil adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$-2,\\ -7,\\ 0,\\ 3$"
+        },
+        {
+          "id": "b",
+          "text": "$-7,\\ -2,\\ 0,\\ 3$"
+        },
+        {
+          "id": "c",
+          "text": "$0,\\ -2,\\ 3,\\ -7$"
+        },
+        {
+          "id": "d",
+          "text": "$3,\\ 0,\\ -2,\\ -7$"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pada garis bilangan, makin ke kiri nilainya makin kecil. $-7$ terletak di sebelah kiri $-2$, jadi $-7$ lebih kecil. Urutannya $-7, -2, 0, 3$."
+    },
+    {
+      "id": "mtk-bil-0111",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Operasi hitung yang ditunjukkan oleh garis bilangan berikut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 115\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"75\" x2=\"40\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−6</text><line x1=\"60\" y1=\"75\" x2=\"60\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−5</text><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−4</text><line x1=\"100\" y1=\"75\" x2=\"100\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"100\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−3</text><line x1=\"120\" y1=\"75\" x2=\"120\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−2</text><line x1=\"140\" y1=\"75\" x2=\"140\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">−1</text><line x1=\"160\" y1=\"75\" x2=\"160\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><line x1=\"180\" y1=\"75\" x2=\"180\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"180\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"200\" y1=\"75\" x2=\"200\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"220\" y1=\"75\" x2=\"220\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><line x1=\"240\" y1=\"75\" x2=\"240\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"260\" y1=\"75\" x2=\"260\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"260\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"280\" y1=\"75\" x2=\"280\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"280\" y=\"101\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><path d=\"M 160 70 L 160 52 L 240 52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 240 46 L 240 28 L 60 28 L 60 66\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"240,52 231,47 231,57\" fill=\"currentColor\"/><polygon points=\"60,72 55,62 65,62\" fill=\"currentColor\"/><text x=\"200\" y=\"47\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"140\" y=\"22\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9 ke kiri</text></svg>",
+        "alt": "Garis bilangan dari −6 sampai 6: panah pertama dari 0 ke 4, panah kedua dari 4 ke kiri sejauh 9 satuan dan berhenti di −5"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$4 + 9 = 13$"
+        },
+        {
+          "id": "b",
+          "text": "$-5 + 9 = 4$"
+        },
+        {
+          "id": "c",
+          "text": "$-9 - 4 = -13$"
+        },
+        {
+          "id": "d",
+          "text": "$4 + (-9) = -5$"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Panah pertama bergerak dari $0$ ke kanan sejauh $4$. Panah kedua bergerak ke kiri sejauh $9$, artinya ditambah $-9$. Panah berakhir di $-5$, jadi $4 + (-9) = -5$."
+    },
+    {
+      "id": "mtk-bil-0112",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sebuah kapal selam berada 45 m di bawah permukaan laut. Kapal itu naik 18 m, lalu turun lagi 30 m. Posisi kapal selam sekarang adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 m di atas permukaan laut"
+        },
+        {
+          "id": "b",
+          "text": "57 m di bawah permukaan laut"
+        },
+        {
+          "id": "c",
+          "text": "33 m di bawah permukaan laut"
+        },
+        {
+          "id": "d",
+          "text": "93 m di bawah permukaan laut"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Posisi di bawah permukaan laut ditulis dengan bilangan negatif: $-45 + 18 - 30 = -27 - 30 = -57$. Jadi, kapal berada $57$ m di bawah permukaan laut."
+    },
+    {
+      "id": "mtk-bil-0113",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Cat hijau dibuat dengan mencampur cat biru dan cat kuning dengan perbandingan $2 : 3$. Untuk membuat 20 liter cat hijau, cat biru yang diperlukan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 liter"
+        },
+        {
+          "id": "b",
+          "text": "4 liter"
+        },
+        {
+          "id": "c",
+          "text": "12 liter"
+        },
+        {
+          "id": "d",
+          "text": "8 liter"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Jumlah bagian $2 + 3 = 5$. Satu bagian $= 20 : 5 = 4$ liter. Cat biru $2$ bagian $= 8$ liter. Jawaban $12$ liter adalah banyak cat kuning."
+    },
+    {
+      "id": "mtk-bil-0114",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jarak sebenarnya dua kota adalah 75 km. Jika digambar pada peta berskala $1 : 250.000$, jarak kedua kota tersebut pada peta adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 cm"
+        },
+        {
+          "id": "b",
+          "text": "30 cm"
+        },
+        {
+          "id": "c",
+          "text": "300 cm"
+        },
+        {
+          "id": "d",
+          "text": "18,75 cm"
+        }
+      ],
+      "answer": "b",
+      "explanation": "$75$ km $= 7.500.000$ cm. Jarak pada peta $= 7.500.000 : 250.000 = 30$ cm. Ubah dahulu km menjadi cm sebelum membagi."
+    },
+    {
+      "id": "mtk-bil-0115",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Perbandingan umur ayah dan anak sekarang adalah $4 : 1$. Enam tahun lagi jumlah umur mereka 62 tahun. Umur ayah sekarang adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48 tahun"
+        },
+        {
+          "id": "b",
+          "text": "50 tahun"
+        },
+        {
+          "id": "c",
+          "text": "46 tahun"
+        },
+        {
+          "id": "d",
+          "text": "40 tahun"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Enam tahun lagi, umur keduanya masing-masing bertambah $6$, jadi jumlahnya bertambah $12$. Jumlah umur sekarang $62 - 12 = 50$ tahun. Umur ayah $= \\frac{4}{5} \\times 50 = 40$ tahun."
+    },
+    {
+      "id": "mtk-bil-0116",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Seorang pedagang membeli 50 kg apel seharga Rp1.000.000,00. Sebanyak 5 kg busuk dan dibuang. Sisanya dijual Rp26.000,00 per kg. Persentase keuntungan pedagang tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26%"
+        },
+        {
+          "id": "b",
+          "text": "17%"
+        },
+        {
+          "id": "c",
+          "text": "30%"
+        },
+        {
+          "id": "d",
+          "text": "13%"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Apel yang dijual $50 - 5 = 45$ kg. Hasil penjualan $45 \\times 26.000 =$ Rp1.170.000,00. Untungnya Rp170.000,00. Persentase $= \\frac{170.000}{1.000.000} \\times 100\\% = 17\\%$. Jika lupa mengurangi apel busuk, hasilnya keliru menjadi $30\\%$."
+    },
+    {
+      "id": "mtk-bil-0117",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Sepatu yang sama dijual di dua toko dengan harga awal Rp150.000,00. Toko A memberi diskon 20%. Toko B memberi potongan Rp25.000,00. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Harga sepatu di Toko B lebih murah daripada di Toko A."
+        },
+        {
+          "id": "s2",
+          "text": "Harga sepatu di Toko A menjadi Rp120.000,00."
+        },
+        {
+          "id": "s3",
+          "text": "Potongan harga di Toko A adalah Rp30.000,00."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "salah",
+        "s2": "benar",
+        "s3": "benar"
+      },
+      "explanation": "Potongan Toko A $= 20\\% \\times 150.000 =$ Rp30.000,00, jadi harganya Rp120.000,00. Harga di Toko B $= 150.000 - 25.000 =$ Rp125.000,00, lebih mahal Rp5.000,00 daripada di Toko A."
+    },
+    {
+      "id": "mtk-bil-0118",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Sebuah bilangan habis dibagi 6 jika habis dibagi 2 dan habis dibagi 3. Pilihlah semua bilangan yang habis dibagi 6.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "152"
+        },
+        {
+          "id": "b",
+          "text": "234"
+        },
+        {
+          "id": "c",
+          "text": "126"
+        },
+        {
+          "id": "d",
+          "text": "412"
+        },
+        {
+          "id": "e",
+          "text": "345"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "$126$ genap dan jumlah angkanya $9$; $234$ genap dan jumlah angkanya $9$, jadi keduanya habis dibagi $6$. $152$ dan $412$ genap, tetapi jumlah angkanya ($8$ dan $7$) tidak habis dibagi $3$. $345$ habis dibagi $3$, tetapi ganjil."
+    },
+    {
+      "id": "mtk-bil-0119",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hasil dari $2{,}5 \\times 0{,}48$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0,12"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "1,02"
+        },
+        {
+          "id": "d",
+          "text": "1,2"
+        }
+      ],
+      "answer": "d",
+      "explanation": "$25 \\times 48 = 1.200$. Ada tiga angka di belakang koma (satu pada $2{,}5$ dan dua pada $0{,}48$), jadi hasilnya $1{,}200 = 1{,}2$. Sebagai pemeriksaan, $2{,}5 \\times 0{,}5 = 1{,}25$, jadi hasil sekitar $1$ masuk akal."
+    }
+  ]
+}

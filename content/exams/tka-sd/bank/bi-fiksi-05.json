@@ -1,0 +1,667 @@
+{
+  "batch": "bi-fiksi-05",
+  "note": "Bahasa Indonesia - Teks fiksi: realistic story, fable, legend, poem",
+  "stimuli": [
+    {
+      "id": "bi-stim-0082",
+      "subject": "bahasa_indonesia",
+      "title": "Layang-Layang Koran",
+      "textType": "teks_fiksi",
+      "body": "Semua anak di Gang Mawar sudah memiliki layang-layang dari plastik berwarna-warni. Hanya layang-layang Seno yang terbuat dari koran bekas. Benangnya pun sambungan dari sisa benang jahit Ibu.\n\n\"Itu layang-layang atau bungkus gorengan?\" ejek Galih. Anak-anak lain tertawa. Seno ikut tersenyum, tetapi telinganya memerah. Ia menggulung benangnya pelan-pelan dan pulang lewat jalan belakang.\n\nDi rumah, Kakek sedang meraut bambu. Ia melihat layang-layang itu, lalu menimbangnya di ujung jari. \"Kerangkanya berat sebelah,\" kata Kakek. \"Angin tidak pernah bertanya layang-layangmu dibuat dari apa. Angin hanya tahu mana yang seimbang.\"\n\nSore itu mereka bekerja tanpa banyak bicara. Seno meraut bambu sedikit demi sedikit, menimbangnya, lalu merautnya lagi. Jarinya tergores dua kali. Menjelang magrib, kerangka itu akhirnya diam mendatar di ujung telunjuknya.\n\nHari Minggu, angin bertiup kencang. Layang-layang plastik milik anak-anak berputar-putar, lalu menukik satu demi satu. Layang-layang koran Seno naik dengan tenang, makin lama makin kecil di langit.\n\nGalih mendekat sambil membawa layang-layangnya yang sobek. Ia berdiri lama sebelum berkata, \"Sen, kerangka punyaku berat sebelah tidak, ya?\" Seno menggeser duduknya, memberi tempat. \"Sini,\" katanya. \"Kita timbang dulu.\""
+    },
+    {
+      "id": "bi-stim-0083",
+      "subject": "bahasa_indonesia",
+      "title": "Enggang dan Biji Ara",
+      "textType": "teks_fiksi",
+      "body": "Di tengah hutan berdiri pohon ara yang sangat tua. Setiap hari, burung-burung datang memakan buahnya. Enggang, burung berparuh besar, selalu membawa beberapa buah terbang jauh, lalu menjatuhkan bijinya di mana-mana.\n\n\"Kamu ini boros,\" cicit Beo. \"Biji itu kamu buang percuma. Lihat aku, semua kusimpan di lubang batu. Kalau musim paceklik tiba, akulah yang akan kenyang.\"\n\nEnggang hanya menjawab, \"Hutan juga perlu makan, Beo.\"\n\nTahun demi tahun berlalu. Pada suatu malam, badai besar datang. Petir menyambar pohon ara tua hingga tumbang. Pagi harinya, burung-burung berkumpul dengan wajah muram. Beo berlari ke lubang batunya. Biji-biji yang ia simpan sudah membusuk karena lembap.\n\n\"Habislah kita,\" keluh Beo. Suaranya bergetar.\n\n\"Ikuti aku,\" kata Enggang. Ia membawa kawan-kawannya terbang melewati bukit dan sungai. Di balik bukit, tampak puluhan pohon ara muda berbuah lebat. Pohon-pohon itu tumbuh dari biji yang dahulu dijatuhkan Enggang.\n\nBeo menunduk. Sejak hari itu, setiap kali makan buah ara, ia membawa satu biji terbang dan menjatuhkannya di tanah yang kosong."
+    },
+    {
+      "id": "bi-stim-0084",
+      "subject": "bahasa_indonesia",
+      "title": "Putri Mandalika",
+      "textType": "teks_fiksi",
+      "body": "Dahulu kala, di selatan Pulau Lombok, hiduplah seorang putri bernama Mandalika. Ia cantik, santun, dan suka menolong. Rakyat mencintainya seperti keluarga sendiri.\n\nKetika Putri Mandalika dewasa, para pangeran dari berbagai kerajaan datang melamar. Tidak seorang pun mau mengalah. Mereka mulai saling mengancam. Prajurit disiapkan, dan tombak-tombak diasah. Rakyat di perbatasan ketakutan karena perang dapat pecah kapan saja.\n\nSang Putri tidak bisa tidur. Jika ia memilih satu pangeran, pangeran lain akan menyerang. Rakyatlah yang akan menderita. Selama beberapa malam ia merenung, memandangi laut dari jendela istana.\n\nAkhirnya, ia mengundang semua pangeran dan rakyat ke Pantai Seger pada pagi buta. Di atas bukit batu, dengan angin yang mengibarkan gaunnya, ia berkata, \"Aku tidak ingin menjadi milik satu orang dan menyebabkan kesedihan bagi yang lain. Aku ingin menjadi milik kalian semua.\"\n\nSelesai berkata, ia terjun ke laut. Orang-orang berlari mencarinya, tetapi sang Putri tidak ditemukan. Yang muncul justru ribuan cacing laut berwarna-warni. Rakyat percaya, itulah jelmaan Putri Mandalika yang menepati janjinya. Hingga kini, setiap tahun masyarakat Lombok berkumpul di pantai untuk menangkap cacing itu dalam upacara *Bau Nyale*."
+    },
+    {
+      "id": "bi-stim-0085",
+      "subject": "bahasa_indonesia",
+      "title": "Sungai di Belakang Sekolah",
+      "textType": "teks_fiksi",
+      "body": "Dulu kau bernyanyi di sela batu\nmembawa daun, membawa perahu kertasku\nIkan-ikan kecil menggelitik kaki\ndan kami tertawa sampai sore hari\n\nKini suaramu serak dan berat\ntersangkut plastik, tersendat karat\nBusa putih menari di punggungmu\nbukan buih, melainkan sabun pabrik itu\n\nMaafkan kami, Sungai,\nyang datang hanya untuk membuang\nlalu menutup hidung\nseakan-akan bukan kami yang bersalah\n\nBesok pagi kami akan kembali\nbukan membawa sampah, melainkan karung dan sapu lidi\nPelan-pelan, satu demi satu,\nkami ingin mendengarmu bernyanyi lagi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-fik-0070",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0082",
+      "stem": "Layang-layang Seno dibuat dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "koran bekas"
+        },
+        {
+          "id": "b",
+          "text": "kain sisa jahitan"
+        },
+        {
+          "id": "c",
+          "text": "bungkus gorengan"
+        },
+        {
+          "id": "d",
+          "text": "plastik berwarna"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Paragraf pertama menyebut layang-layang Seno terbuat dari koran bekas. \"Bungkus gorengan\" hanyalah ejekan Galih, sedangkan plastik adalah bahan layang-layang anak lain."
+    },
+    {
+      "id": "bi-fik-0071",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0082",
+      "stem": "Kalimat \"Seno ikut tersenyum, tetapi telinganya memerah\" menggambarkan bahwa Seno ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "merasa malu, tetapi berusaha menutupinya"
+        },
+        {
+          "id": "b",
+          "text": "merasa senang karena leluconnya lucu"
+        },
+        {
+          "id": "c",
+          "text": "merasa kepanasan karena bermain di luar"
+        },
+        {
+          "id": "d",
+          "text": "merasa bangga dengan layang-layangnya"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Telinga yang memerah setelah diejek menandakan rasa malu. Senyumnya hanya untuk menutupi perasaan itu. Buktinya, ia lalu pulang lewat jalan belakang agar tidak dilihat teman-temannya."
+    },
+    {
+      "id": "bi-fik-0072",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0082",
+      "stem": "Makna perkataan Kakek, \"Angin hanya tahu mana yang seimbang\", adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "layang-layang koran selalu lebih baik"
+        },
+        {
+          "id": "b",
+          "text": "bahan yang mahal pasti lebih seimbang"
+        },
+        {
+          "id": "c",
+          "text": "mutu lebih penting daripada penampilan"
+        },
+        {
+          "id": "d",
+          "text": "angin dapat memilih pemilik layang-layang"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Kakek menjelaskan bahwa layang-layang terbang karena dibuat dengan baik, bukan karena bahannya bagus atau mahal. Artinya, yang menentukan adalah mutu, bukan penampilan luar."
+    },
+    {
+      "id": "bi-fik-0073",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0082",
+      "stem": "Watak Seno apa saja yang tampak dalam cerita? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pemaaf"
+        },
+        {
+          "id": "b",
+          "text": "Mudah putus asa"
+        },
+        {
+          "id": "c",
+          "text": "Tekun"
+        },
+        {
+          "id": "d",
+          "text": "Sombong"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "explanation": "Seno meraut dan menimbang bambu berulang-ulang walaupun jarinya tergores, jadi ia tekun. Ia mau membantu Galih yang pernah mengejeknya, jadi ia pemaaf. Ia tidak membanggakan diri dan tidak menyerah."
+    },
+    {
+      "id": "bi-fik-0074",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0082",
+      "stem": "Sikap Seno pada akhir cerita patut dicontoh karena ia ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyimpan rahasia layang-layangnya sendiri"
+        },
+        {
+          "id": "b",
+          "text": "meminta Galih mengganti layang-layangnya"
+        },
+        {
+          "id": "c",
+          "text": "membalas ejekan dengan ejekan yang sama"
+        },
+        {
+          "id": "d",
+          "text": "membantu orang yang pernah mengejeknya"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Seno bisa saja membalas Galih, tetapi ia malah memberi tempat dan mengajaknya menimbang kerangka bersama. Ia tidak menyimpan dendam dan mau berbagi ilmu."
+    },
+    {
+      "id": "bi-fik-0075",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0083",
+      "stem": "Biji ara yang disimpan Beo tidak dapat dimakan karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hanyut terbawa badai"
+        },
+        {
+          "id": "b",
+          "text": "membusuk karena lembap"
+        },
+        {
+          "id": "c",
+          "text": "tumbuh menjadi pohon"
+        },
+        {
+          "id": "d",
+          "text": "dimakan burung lain"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Cerita menyebut biji-biji di lubang batu sudah membusuk karena lembap. Yang tumbuh menjadi pohon adalah biji yang dijatuhkan Enggang."
+    },
+    {
+      "id": "bi-fik-0076",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0083",
+      "stem": "Maksud perkataan Enggang, \"Hutan juga perlu makan\", adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pohon-pohon di hutan memakan buah ara"
+        },
+        {
+          "id": "b",
+          "text": "Beo sebaiknya berhenti memakan buah ara"
+        },
+        {
+          "id": "c",
+          "text": "burung lain harus diberi makan setiap hari"
+        },
+        {
+          "id": "d",
+          "text": "biji yang dijatuhkan akan menumbuhkan pohon baru"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Enggang tidak bermaksud bahwa hutan benar-benar makan. Dengan menjatuhkan biji, ia \"memberi\" sesuatu kepada hutan agar pohon baru tumbuh. Hal itu terbukti pada akhir cerita."
+    },
+    {
+      "id": "bi-fik-0077",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0083",
+      "stem": "Kelompokkan tindakan berikut berdasarkan tokoh yang melakukannya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Menjatuhkan biji di banyak tempat"
+        },
+        {
+          "id": "s2",
+          "text": "Mengeluh setelah pohon ara tumbang"
+        },
+        {
+          "id": "s3",
+          "text": "Menyimpan biji di lubang batu"
+        },
+        {
+          "id": "s4",
+          "text": "Mengajak burung lain terbang melewati bukit"
+        }
+      ],
+      "categories": [
+        {
+          "id": "enggang",
+          "label": "Enggang"
+        },
+        {
+          "id": "beo",
+          "label": "Beo"
+        }
+      ],
+      "answer": {
+        "s1": "enggang",
+        "s2": "beo",
+        "s3": "beo",
+        "s4": "enggang"
+      },
+      "explanation": "Enggang menyebarkan biji dan memimpin kawan-kawannya ke pohon ara muda. Beo menyimpan biji untuk dirinya sendiri dan mengeluh ketika persediaannya membusuk."
+    },
+    {
+      "id": "bi-fik-0078",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0083",
+      "stem": "Amanat yang paling sesuai dengan cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Simpanlah makanan sebanyak-banyaknya untuk diri sendiri."
+        },
+        {
+          "id": "b",
+          "text": "Badai selalu datang kepada mereka yang malas bekerja."
+        },
+        {
+          "id": "c",
+          "text": "Jangan berteman dengan orang yang berbeda pendapat."
+        },
+        {
+          "id": "d",
+          "text": "Kebaikan yang dibagikan akan kembali bermanfaat bagi kita."
+        }
+      ],
+      "answer": "d",
+      "explanation": "Biji yang disebarkan Enggang akhirnya menyelamatkan semua burung, sedangkan biji yang disimpan Beo membusuk. Cerita ini mengajarkan bahwa berbagi membawa manfaat bagi semua, termasuk diri sendiri."
+    },
+    {
+      "id": "bi-fik-0079",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0083",
+      "stem": "Perubahan sikap Beo di akhir cerita ditunjukkan ketika ia ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyimpan biji ara di tempat yang lebih kering"
+        },
+        {
+          "id": "b",
+          "text": "menjatuhkan biji ara di tanah yang kosong"
+        },
+        {
+          "id": "c",
+          "text": "berhenti memakan buah ara untuk selamanya"
+        },
+        {
+          "id": "d",
+          "text": "meminta Enggang mencarikan makanan untuknya"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pada awal cerita, Beo menganggap menjatuhkan biji itu boros. Pada akhir cerita, ia melakukannya sendiri. Tindakan itu menunjukkan bahwa ia sudah memahami maksud Enggang."
+    },
+    {
+      "id": "bi-fik-0080",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0084",
+      "stem": "Putri Mandalika mengumpulkan para pangeran dan rakyat di ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "perbatasan kerajaan"
+        },
+        {
+          "id": "b",
+          "text": "halaman istana"
+        },
+        {
+          "id": "c",
+          "text": "bukit di Pulau Bali"
+        },
+        {
+          "id": "d",
+          "text": "Pantai Seger"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Paragraf keempat menyebut sang Putri mengundang semua pangeran dan rakyat ke Pantai Seger pada pagi buta."
+    },
+    {
+      "id": "bi-fik-0081",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0084",
+      "stem": "Masalah utama yang dihadapi Putri Mandalika adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pilihan apa pun dapat menyebabkan perang"
+        },
+        {
+          "id": "b",
+          "text": "ia tidak diizinkan keluar dari istana"
+        },
+        {
+          "id": "c",
+          "text": "tidak ada pangeran yang mau melamarnya"
+        },
+        {
+          "id": "d",
+          "text": "rakyat tidak menyukai sifat sang Putri"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jika Putri memilih satu pangeran, pangeran lain akan menyerang dan rakyat menderita. Itulah yang membuatnya tidak bisa tidur. Ia justru sangat dicintai rakyat dan dilamar banyak pangeran."
+    },
+    {
+      "id": "bi-fik-0082",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0084",
+      "stem": "Bagian cerita mana yang termasuk ciri legenda? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sang Putri memandangi laut dari jendela."
+        },
+        {
+          "id": "b",
+          "text": "Tombak-tombak prajurit diasah."
+        },
+        {
+          "id": "c",
+          "text": "Cerita itu menjelaskan asal mula upacara *Bau Nyale*."
+        },
+        {
+          "id": "d",
+          "text": "Sang Putri menjelma menjadi ribuan cacing laut."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Legenda adalah cerita rakyat yang menjelaskan asal-usul suatu tempat atau kebiasaan, sering dengan peristiwa ajaib. Penjelmaan menjadi cacing laut dan asal mula *Bau Nyale* menunjukkan ciri itu. Mengasah tombak dan memandang laut adalah kejadian biasa."
+    },
+    {
+      "id": "bi-fik-0083",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0084",
+      "stem": "Sifat Putri Mandalika yang paling menonjol dalam cerita adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mementingkan keselamatan rakyatnya"
+        },
+        {
+          "id": "b",
+          "text": "ingin terkenal di seluruh kerajaan"
+        },
+        {
+          "id": "c",
+          "text": "ragu-ragu sampai akhir cerita"
+        },
+        {
+          "id": "d",
+          "text": "takut kepada semua pangeran"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Semua pertimbangan Putri berpusat pada rakyat: ia tidak ingin mereka menderita karena perang. Ia memang merenung beberapa malam, tetapi akhirnya mengambil keputusan dengan tegas."
+    },
+    {
+      "id": "bi-fik-0084",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0084",
+      "stem": "Cara lain yang lebih baik untuk menyelesaikan masalah para pangeran tanpa mengorbankan siapa pun adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menerima lamaran yang datang paling akhir"
+        },
+        {
+          "id": "b",
+          "text": "membiarkan pangeran yang terkuat menang perang"
+        },
+        {
+          "id": "c",
+          "text": "mengajak mereka bermusyawarah dan berjanji damai"
+        },
+        {
+          "id": "d",
+          "text": "meminta rakyat ikut mengangkat senjata"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Masalahnya adalah para pangeran tidak mau mengalah. Musyawarah memberi jalan agar mereka menerima keputusan bersama secara damai. Perang, atau memilih satu pangeran begitu saja, justru menimbulkan penderitaan yang ingin dihindari sang Putri."
+    },
+    {
+      "id": "bi-fik-0085",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0085",
+      "stem": "Tokoh *kau* yang diajak bicara dalam puisi tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "perahu kertas"
+        },
+        {
+          "id": "b",
+          "text": "teman sekelas"
+        },
+        {
+          "id": "c",
+          "text": "sungai"
+        },
+        {
+          "id": "d",
+          "text": "ikan kecil"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Pada bait ketiga, penyair menyebutnya langsung: \"Maafkan kami, Sungai\". Ikan dan perahu kertas hanya bagian dari kenangan di sungai itu."
+    },
+    {
+      "id": "bi-fik-0086",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0085",
+      "stem": "Larik \"Kini suaramu serak dan berat\" bermakna ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "air sungai mengalir makin deras"
+        },
+        {
+          "id": "b",
+          "text": "aliran sungai tidak lagi lancar"
+        },
+        {
+          "id": "c",
+          "text": "penyair sedang sakit tenggorokan"
+        },
+        {
+          "id": "d",
+          "text": "sungai terdengar merdu di sore hari"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Larik sesudahnya menjelaskan: \"tersangkut plastik, tersendat karat\". Suara sungai berubah karena alirannya terhambat sampah, berbeda dengan dahulu ketika sungai \"bernyanyi di sela batu\"."
+    },
+    {
+      "id": "bi-fik-0087",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0085",
+      "stem": "Perasaan penyair pada bait ketiga adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "takut"
+        },
+        {
+          "id": "b",
+          "text": "bangga"
+        },
+        {
+          "id": "c",
+          "text": "menyesal"
+        },
+        {
+          "id": "d",
+          "text": "gembira"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Kata \"Maafkan kami\" dan pengakuan \"seakan-akan bukan kami yang bersalah\" menunjukkan rasa menyesal karena telah mengotori sungai."
+    },
+    {
+      "id": "bi-fik-0088",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0085",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang puisi tersebut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Bait pertama menggambarkan sungai yang masih bersih."
+        },
+        {
+          "id": "s2",
+          "text": "Bait terakhir menggambarkan penyair yang putus asa."
+        },
+        {
+          "id": "s3",
+          "text": "Sungai digambarkan seperti manusia yang dapat bernyanyi."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar"
+      },
+      "explanation": "Sungai \"bernyanyi\" adalah majas personifikasi. Bait pertama berisi kenangan saat ikan masih ada dan anak-anak bermain di sungai. Bait terakhir justru berisi tekad untuk membersihkan sungai, jadi bukan putus asa."
+    },
+    {
+      "id": "bi-fik-0089",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0085",
+      "stem": "Kalimat yang paling tepat menggambarkan perubahan sikap *kami* dari bait ketiga ke bait keempat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dari siap membantu menjadi tidak peduli"
+        },
+        {
+          "id": "b",
+          "text": "dari merasa bersalah menjadi siap bertindak"
+        },
+        {
+          "id": "c",
+          "text": "dari merasa marah menjadi merasa takut"
+        },
+        {
+          "id": "d",
+          "text": "dari merasa senang menjadi merasa kecewa"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pada bait ketiga, *kami* mengakui kesalahan dan meminta maaf. Pada bait keempat, *kami* berjanji datang membawa karung dan sapu lidi. Penyesalan itu diwujudkan dalam tindakan."
+    }
+  ]
+}

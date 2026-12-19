@@ -1,0 +1,962 @@
+{
+  "batch": "ipas-sosial-03",
+  "note": "IPAS - Manusia, tempat & lingkungan; waktu & perubahan; sosial-budaya & ekonomi",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "ipas-geo-0030",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Garis khayal yang membagi bumi menjadi belahan utara dan selatan serta melewati Kota Pontianak adalah garis ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "khatulistiwa"
+        },
+        {
+          "id": "b",
+          "text": "bujur"
+        },
+        {
+          "id": "c",
+          "text": "kontur"
+        },
+        {
+          "id": "d",
+          "text": "pantai"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Garis khatulistiwa adalah garis lintang nol derajat. Garis ini melewati Pontianak, yang ditandai dengan Tugu Khatulistiwa. Garis bujur membentang dari kutub utara ke kutub selatan."
+    },
+    {
+      "id": "ipas-geo-0031",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pada peta, letak ibu kota provinsi dapat dikenali dengan melihat gambar-gambar kecil dan artinya pada bagian ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "judul peta"
+        },
+        {
+          "id": "b",
+          "text": "garis tepi"
+        },
+        {
+          "id": "c",
+          "text": "legenda"
+        },
+        {
+          "id": "d",
+          "text": "skala"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Legenda berisi arti simbol pada peta, misalnya simbol ibu kota, gunung, dan bandara. Skala menunjukkan perbandingan jarak, sedangkan judul menyebut isi peta."
+    },
+    {
+      "id": "ipas-geo-0032",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan daerah berikut menurut pulau tempatnya berada.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Manado"
+        },
+        {
+          "id": "s2",
+          "text": "Palembang"
+        },
+        {
+          "id": "s3",
+          "text": "Toraja"
+        },
+        {
+          "id": "s4",
+          "text": "Banda Aceh"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sumatra",
+          "label": "Sumatra"
+        },
+        {
+          "id": "sulawesi",
+          "label": "Sulawesi"
+        }
+      ],
+      "answer": {
+        "s1": "sulawesi",
+        "s2": "sumatra",
+        "s3": "sulawesi",
+        "s4": "sumatra"
+      },
+      "explanation": "Palembang di Sumatra Selatan dan Banda Aceh di Aceh, keduanya di Pulau Sumatra. Toraja di Sulawesi Selatan dan Manado di Sulawesi Utara, keduanya di Pulau Sulawesi."
+    },
+    {
+      "id": "ipas-geo-0033",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut memuat data tiga daerah. Daerah yang paling sesuai untuk dijadikan kebun teh adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 400 144\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"375.4\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"375.4\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"43.2\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Daerah</text><line x1=\"74.4\" y1=\"12\" x2=\"74.4\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.4\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Ketinggian</text><line x1=\"166.4\" y1=\"12\" x2=\"166.4\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"227.2\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Suhu rata-rata</text><line x1=\"288\" y1=\"12\" x2=\"288\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"337.7\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Curah hujan</text><text x=\"43.2\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"120.4\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5 m</text><text x=\"227.2\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30 °C</text><text x=\"337.7\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">sedang</text><line x1=\"12\" y1=\"72\" x2=\"387.4\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"43.2\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"120.4\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1.200 m</text><text x=\"227.2\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 °C</text><text x=\"337.7\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">tinggi</text><line x1=\"12\" y1=\"102\" x2=\"387.4\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"43.2\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"120.4\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">90 m</text><text x=\"227.2\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">32 °C</text><text x=\"337.7\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">rendah</text></svg>",
+        "alt": "Tabel daerah: A ketinggian 5 m suhu 30 derajat hujan sedang, B 1.200 m 20 derajat hujan tinggi, C 90 m 32 derajat hujan rendah"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Daerah B, karena tinggi dan sejuk"
+        },
+        {
+          "id": "b",
+          "text": "Daerah C, karena suhunya paling tinggi"
+        },
+        {
+          "id": "c",
+          "text": "Daerah A, karena hujannya paling sedikit"
+        },
+        {
+          "id": "d",
+          "text": "Daerah A, karena dekat dengan laut"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Teh tumbuh baik di dataran tinggi yang sejuk dan cukup hujan. Daerah B terletak 1.200 m di atas permukaan laut dengan suhu 20 °C dan curah hujan tinggi. Daerah A dan C terlalu rendah dan panas untuk teh."
+    },
+    {
+      "id": "ipas-geo-0034",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Sebuah desa di tepi pantai ingin mengembangkan mata pencaharian warganya tanpa merusak lingkungan. Pilihlah semua usaha yang sesuai.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Membuat ikan asin dan kerupuk ikan."
+        },
+        {
+          "id": "b",
+          "text": "Membuka wisata hutan bakau."
+        },
+        {
+          "id": "c",
+          "text": "Menambang terumbu karang untuk dijual."
+        },
+        {
+          "id": "d",
+          "text": "Menangkap ikan dengan bahan peledak."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Mengolah hasil laut dan wisata bakau memanfaatkan kekayaan pantai sambil menjaganya. Bahan peledak dan penambangan karang merusak tempat hidup ikan, sehingga akhirnya nelayan sendiri yang rugi."
+    },
+    {
+      "id": "ipas-geo-0035",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Angin yang bertiup dari laut ke darat pada siang hari disebut angin ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "darat"
+        },
+        {
+          "id": "b",
+          "text": "lembah"
+        },
+        {
+          "id": "c",
+          "text": "gunung"
+        },
+        {
+          "id": "d",
+          "text": "laut"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Angin diberi nama menurut asalnya. Angin laut bertiup dari laut ke darat pada siang hari karena daratan lebih cepat panas. Pada malam hari, angin darat bertiup ke laut dan dimanfaatkan nelayan untuk berangkat melaut."
+    },
+    {
+      "id": "ipas-geo-0036",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan denah berikut. Letak masjid terhadap taman adalah di sebelah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 325 185\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"260\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"95\" x2=\"280\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"5\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"5\"/><rect x=\"40\" y=\"40\" width=\"70\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Masjid</text><rect x=\"190\" y=\"40\" width=\"70\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"225\" y=\"62\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Sekolah</text><rect x=\"40\" y=\"118\" width=\"70\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Pasar</text><rect x=\"190\" y=\"118\" width=\"70\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"225\" y=\"140\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Taman</text><line x1=\"305\" y1=\"75\" x2=\"305\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"305,38 301.5,45.2 308.5,45.2\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"305\" y=\"30\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">U</text></svg>",
+        "alt": "Denah dengan utara di atas: masjid di kiri atas, sekolah di kanan atas, pasar di kiri bawah, taman di kanan bawah"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "tenggara"
+        },
+        {
+          "id": "b",
+          "text": "barat daya"
+        },
+        {
+          "id": "c",
+          "text": "barat laut"
+        },
+        {
+          "id": "d",
+          "text": "timur laut"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Bayangkan berdiri di taman. Masjid berada di kiri atas pada denah, yaitu antara barat dan utara, jadi di sebelah barat laut. Jika ditanya letak taman terhadap masjid, jawabannya kebalikannya: tenggara."
+    },
+    {
+      "id": "ipas-geo-0037",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Petani di lereng bukit membuat sawah bertingkat-tingkat seperti tangga. Tujuan utamanya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mempercepat aliran air ke sungai"
+        },
+        {
+          "id": "b",
+          "text": "mengurangi jumlah pupuk yang dipakai"
+        },
+        {
+          "id": "c",
+          "text": "membuat pemandangan menjadi indah"
+        },
+        {
+          "id": "d",
+          "text": "mencegah tanah hanyut terbawa air"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Sawah berundak (terasering) memperlambat aliran air di lereng sehingga tanah subur tidak hanyut dan air sempat meresap. Pemandangan indah hanyalah manfaat tambahan."
+    },
+    {
+      "id": "ipas-geo-0038",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua fauna Indonesia yang termasuk kelompok timur (tipe Australia).",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Badak bercula satu"
+        },
+        {
+          "id": "b",
+          "text": "Cenderawasih"
+        },
+        {
+          "id": "c",
+          "text": "Gajah"
+        },
+        {
+          "id": "d",
+          "text": "Kanguru pohon"
+        },
+        {
+          "id": "e",
+          "text": "Kasuari"
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Cenderawasih, kanguru pohon, dan kasuari hidup di Papua dan sekitarnya. Gajah dan badak bercula satu termasuk fauna kelompok barat (tipe Asia), yang hidup di Sumatra dan Jawa."
+    },
+    {
+      "id": "ipas-geo-0039",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Diagram berikut menunjukkan luas hutan di sebuah kabupaten. Jika penurunan ini dibiarkan, dampak yang paling mungkin dirasakan warga adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 264 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"132\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Luas Hutan Kabupaten X</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"150\" x2=\"254\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"154\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"124\" x2=\"254\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"128\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"98\" x2=\"254\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"102\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"72\" x2=\"254\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"76\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"46\" x2=\"254\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">100</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">ribu hektare</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"256\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"59\" y=\"72\" width=\"28\" height=\"104\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"73\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">80</text><text x=\"73\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2005</text><rect x=\"109\" y=\"87.6\" width=\"28\" height=\"88.4\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"123\" y=\"82.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">68</text><text x=\"123\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2010</text><rect x=\"159\" y=\"111\" width=\"28\" height=\"65\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"173\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50</text><text x=\"173\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2015</text><rect x=\"209\" y=\"130.5\" width=\"28\" height=\"45.5\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"223\" y=\"125.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">35</text><text x=\"223\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2020</text></svg>",
+        "alt": "Diagram batang luas hutan dalam ribu hektare: 2005 80, 2010 68, 2015 50, 2020 35"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "udara menjadi lebih sejuk dan bersih"
+        },
+        {
+          "id": "b",
+          "text": "jumlah hewan liar di hutan bertambah"
+        },
+        {
+          "id": "c",
+          "text": "sungai menjadi lebih jernih dan dalam"
+        },
+        {
+          "id": "d",
+          "text": "lebih sering terjadi banjir dan kekeringan"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Luas hutan turun dari 80 menjadi 35 ribu hektare dalam lima belas tahun. Hutan menyerap dan menyimpan air hujan. Tanpa hutan, air langsung mengalir saat musim hujan dan tidak tersimpan untuk musim kemarau."
+    },
+    {
+      "id": "ipas-geo-0040",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Benua tempat negara Indonesia berada adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Australia"
+        },
+        {
+          "id": "b",
+          "text": "Eropa"
+        },
+        {
+          "id": "c",
+          "text": "Asia"
+        },
+        {
+          "id": "d",
+          "text": "Afrika"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Indonesia termasuk benua Asia, tepatnya Asia Tenggara. Indonesia memang berbatasan dengan benua Australia di sebelah tenggara, tetapi tidak termasuk benua itu."
+    },
+    {
+      "id": "ipas-geo-0041",
+      "subject": "ipas",
+      "domain": "geografi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Banyak kota besar di Indonesia, seperti Jakarta, Surabaya, dan Makassar, tumbuh di tepi pantai. Alasan yang paling masuk akal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "udara pantai lebih dingin daripada pegunungan"
+        },
+        {
+          "id": "b",
+          "text": "daerah pantai selalu bebas dari banjir"
+        },
+        {
+          "id": "c",
+          "text": "tanah di tepi pantai paling subur untuk padi"
+        },
+        {
+          "id": "d",
+          "text": "pelabuhan memudahkan perdagangan dengan daerah lain"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Sejak dahulu, kapal menjadi alat angkut utama antarpulau. Kota pelabuhan menjadi tempat pertemuan pedagang sehingga berkembang pesat. Udara pantai justru lebih panas, dan daerah pantai dapat dilanda banjir."
+    },
+    {
+      "id": "ipas-sej-0030",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Kerajaan Hindu tertua di Indonesia yang meninggalkan prasasti Yupa di Kalimantan Timur adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kutai"
+        },
+        {
+          "id": "b",
+          "text": "Majapahit"
+        },
+        {
+          "id": "c",
+          "text": "Demak"
+        },
+        {
+          "id": "d",
+          "text": "Sriwijaya"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tujuh Yupa, yaitu tiang batu bertulis, ditemukan di Muara Kaman, Kalimantan Timur, peninggalan Kerajaan Kutai dari kira-kira abad ke-4 atau ke-5. Raja Kutai yang terkenal adalah Mulawarman."
+    },
+    {
+      "id": "ipas-sej-0031",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tokoh yang mengetik naskah Proklamasi Kemerdekaan Indonesia adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Latief Hendraningrat"
+        },
+        {
+          "id": "b",
+          "text": "Fatmawati"
+        },
+        {
+          "id": "c",
+          "text": "Sutan Sjahrir"
+        },
+        {
+          "id": "d",
+          "text": "Sayuti Melik"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Naskah tulisan tangan Soekarno diketik oleh Sayuti Melik. Fatmawati menjahit bendera Merah Putih, dan Latief Hendraningrat ikut mengibarkannya pada 17 Agustus 1945."
+    },
+    {
+      "id": "ipas-sej-0032",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan peninggalan sejarah berikut menurut coraknya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Candi Borobudur"
+        },
+        {
+          "id": "s2",
+          "text": "Candi Dieng"
+        },
+        {
+          "id": "s3",
+          "text": "Candi Prambanan"
+        },
+        {
+          "id": "s4",
+          "text": "Masjid Agung Demak"
+        }
+      ],
+      "categories": [
+        {
+          "id": "hindu",
+          "label": "Hindu"
+        },
+        {
+          "id": "buddha",
+          "label": "Buddha"
+        },
+        {
+          "id": "islam",
+          "label": "Islam"
+        }
+      ],
+      "answer": {
+        "s1": "buddha",
+        "s2": "hindu",
+        "s3": "hindu",
+        "s4": "islam"
+      },
+      "explanation": "Candi Prambanan dan candi-candi di Dieng dibangun untuk pemujaan dewa-dewa Hindu. Candi Borobudur bercorak Buddha. Masjid Agung Demak adalah peninggalan Kerajaan Demak yang bercorak Islam."
+    },
+    {
+      "id": "ipas-sej-0033",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Urutan peristiwa berikut yang benar dari yang paling awal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Budi Utomo, Sumpah Pemuda, Proklamasi"
+        },
+        {
+          "id": "b",
+          "text": "Proklamasi, Sumpah Pemuda, Budi Utomo"
+        },
+        {
+          "id": "c",
+          "text": "Sumpah Pemuda, Budi Utomo, Proklamasi"
+        },
+        {
+          "id": "d",
+          "text": "Budi Utomo, Proklamasi, Sumpah Pemuda"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Budi Utomo berdiri pada tahun 1908, Sumpah Pemuda diikrarkan pada tahun 1928, dan Proklamasi dibacakan pada tahun 1945. Kesadaran bersatu tumbuh lebih dahulu sebelum kemerdekaan tercapai."
+    },
+    {
+      "id": "ipas-sej-0034",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bangsa Eropa datang ke Nusantara pada abad ke-16 terutama untuk mencari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rempah-rempah"
+        },
+        {
+          "id": "b",
+          "text": "batu bara"
+        },
+        {
+          "id": "c",
+          "text": "kain batik"
+        },
+        {
+          "id": "d",
+          "text": "minyak bumi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Rempah-rempah seperti cengkih dan pala sangat mahal di Eropa karena dipakai untuk bumbu, obat, dan pengawet makanan. Maluku menjadi tujuan utama karena merupakan penghasil cengkih dan pala."
+    },
+    {
+      "id": "ipas-sej-0035",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pahlawan yang memimpin perang gerilya melawan Belanda di Jawa Tengah dan Yogyakarta pada tahun 1825 sampai 1830 adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kapitan Pattimura"
+        },
+        {
+          "id": "b",
+          "text": "Tuanku Imam Bonjol"
+        },
+        {
+          "id": "c",
+          "text": "Pangeran Diponegoro"
+        },
+        {
+          "id": "d",
+          "text": "Sultan Hasanuddin"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Pangeran Diponegoro memimpin perang di Jawa Tengah dan Yogyakarta dengan siasat gerilya. Imam Bonjol berjuang di Sumatra Barat, Pattimura di Maluku, dan Sultan Hasanuddin di Makassar."
+    },
+    {
+      "id": "ipas-sej-0036",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Seorang siswa ingin mengetahui kehidupan desanya pada tahun 1970. Sumber yang paling dapat dipercaya untuk itu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "foto lama dan cerita warga yang hidup pada masa itu"
+        },
+        {
+          "id": "b",
+          "text": "tebakan teman sekelas yang lahir setelah tahun 2010"
+        },
+        {
+          "id": "c",
+          "text": "dongeng tentang asal-usul nama desa tersebut"
+        },
+        {
+          "id": "d",
+          "text": "film khayalan tentang desa yang dibuat tahun ini"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Foto dari masa itu dan keterangan saksi yang mengalaminya adalah bukti langsung. Keduanya juga dapat dibandingkan untuk memeriksa kebenarannya. Film khayalan, tebakan, dan dongeng bukan bukti sejarah."
+    },
+    {
+      "id": "ipas-sej-0037",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua sikap yang menunjukkan penghargaan terhadap peninggalan sejarah.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mengambil pecahan batu candi sebagai oleh-oleh."
+        },
+        {
+          "id": "b",
+          "text": "Tidak mencoret-coret dinding candi."
+        },
+        {
+          "id": "c",
+          "text": "Mempelajari cerita di balik benda di museum."
+        },
+        {
+          "id": "d",
+          "text": "Memanjat arca agar dapat berfoto."
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "Peninggalan sejarah tidak dapat dibuat ulang, jadi harus dijaga dan dipelajari. Mengambil pecahan batu dan memanjat arca dapat merusak peninggalan itu, sekalipun hanya dilakukan oleh satu orang."
+    },
+    {
+      "id": "ipas-sej-0038",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada masa penjajahan Jepang, banyak rakyat dipaksa bekerja membangun jalan dan benteng tanpa upah yang layak. Pekerja paksa pada masa itu disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "transmigran"
+        },
+        {
+          "id": "b",
+          "text": "romusa"
+        },
+        {
+          "id": "c",
+          "text": "laskar"
+        },
+        {
+          "id": "d",
+          "text": "kompeni"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Romusa adalah sebutan bagi rakyat yang dipaksa bekerja pada masa pendudukan Jepang (1942 sampai 1945). Banyak yang menderita karena kurang makan dan sakit. Kompeni adalah sebutan rakyat untuk VOC."
+    },
+    {
+      "id": "ipas-sej-0039",
+      "subject": "ipas",
+      "domain": "sejarah",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Raden Ajeng Kartini dikenang karena memperjuangkan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pembangunan armada laut"
+        },
+        {
+          "id": "b",
+          "text": "penghapusan tanam paksa"
+        },
+        {
+          "id": "c",
+          "text": "pendidikan bagi kaum perempuan"
+        },
+        {
+          "id": "d",
+          "text": "berdirinya kerajaan di Jepara"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Melalui surat-suratnya, Kartini menyuarakan agar perempuan mendapat kesempatan bersekolah seperti laki-laki. Hari lahirnya, 21 April, diperingati sebagai Hari Kartini."
+    },
+    {
+      "id": "ipas-sos-0030",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan kegiatan berikut ke dalam kegiatan ekonomi yang tepat.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Dina membeli dan meminum susu."
+        },
+        {
+          "id": "s2",
+          "text": "Bu Sri mengantar sayur dari petani ke toko."
+        },
+        {
+          "id": "s3",
+          "text": "Pak Tono membuat kursi dari rotan."
+        }
+      ],
+      "categories": [
+        {
+          "id": "produksi",
+          "label": "Produksi"
+        },
+        {
+          "id": "distribusi",
+          "label": "Distribusi"
+        },
+        {
+          "id": "konsumsi",
+          "label": "Konsumsi"
+        }
+      ],
+      "answer": {
+        "s1": "konsumsi",
+        "s2": "distribusi",
+        "s3": "produksi"
+      },
+      "explanation": "Produksi adalah kegiatan menghasilkan barang, distribusi adalah kegiatan menyalurkan barang, dan konsumsi adalah kegiatan memakai atau menghabiskan barang."
+    },
+    {
+      "id": "ipas-sos-0031",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pedagang menjual payung seharga Rp30.000,00. Saat musim hujan, pembeli payung bertambah banyak, tetapi jumlah payung di toko terbatas. Yang paling mungkin terjadi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pembeli payung berkurang tajam"
+        },
+        {
+          "id": "b",
+          "text": "harga payung naik"
+        },
+        {
+          "id": "c",
+          "text": "harga payung turun"
+        },
+        {
+          "id": "d",
+          "text": "payung tidak lagi diperlukan"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jika barang terbatas sedangkan yang membutuhkan bertambah banyak, harga cenderung naik. Sebaliknya, jika barang melimpah dan peminatnya sedikit, harga cenderung turun."
+    },
+    {
+      "id": "ipas-sos-0032",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Rumah Gadang merupakan rumah adat masyarakat ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dayak"
+        },
+        {
+          "id": "b",
+          "text": "Minangkabau"
+        },
+        {
+          "id": "c",
+          "text": "Betawi"
+        },
+        {
+          "id": "d",
+          "text": "Toraja"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Rumah Gadang dengan atap melengkung seperti tanduk kerbau adalah rumah adat Minangkabau di Sumatra Barat. Rumah adat Toraja disebut Tongkonan, dan rumah adat Dayak disebut Rumah Panjang atau Rumah Betang."
+    },
+    {
+      "id": "ipas-sos-0033",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rudi mempunyai uang Rp50.000,00. Sepatunya sudah rusak dan perlu diperbaiki dengan biaya Rp40.000,00. Ia juga ingin membeli mainan seharga Rp35.000,00. Keputusan yang paling bijak adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memperbaiki sepatu lebih dahulu"
+        },
+        {
+          "id": "b",
+          "text": "membeli mainan lebih dahulu"
+        },
+        {
+          "id": "c",
+          "text": "membagi dua uang untuk sepatu dan mainan"
+        },
+        {
+          "id": "d",
+          "text": "meminjam uang agar dapat membeli keduanya"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sepatu diperlukan setiap hari untuk bersekolah, jadi termasuk kebutuhan. Mainan adalah keinginan yang dapat ditunda dan dibeli setelah Rudi menabung. Uang yang dibagi dua tidak cukup untuk keduanya."
+    },
+    {
+      "id": "ipas-sos-0034",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Di kelas Beni terdapat siswa dari berbagai suku dan agama. Pilihlah semua sikap yang menjaga kerukunan.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hanya bermain dengan teman sesuku."
+        },
+        {
+          "id": "b",
+          "text": "Menertawakan logat bicara teman."
+        },
+        {
+          "id": "c",
+          "text": "Mau belajar lagu daerah dari suku lain."
+        },
+        {
+          "id": "d",
+          "text": "Tidak mengganggu teman yang sedang beribadah."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Menghormati ibadah dan mau mengenal budaya lain membuat semua siswa merasa diterima. Menertawakan logat dan memilih teman hanya dari suku yang sama dapat memecah persatuan."
+    },
+    {
+      "id": "ipas-sos-0035",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut memuat catatan usaha minuman milik kelompok siswa. Agar keuntungan bertambah tanpa menaikkan harga jual, cara yang paling tepat berdasarkan tabel adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 238 144\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"213.6\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"213.6\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Catatan</text><line x1=\"141\" y1=\"12\" x2=\"141\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"183.3\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Jumlah</text><text x=\"76.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Bahan minuman</text><text x=\"183.3\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Rp50.000</text><line x1=\"12\" y1=\"72\" x2=\"225.6\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"76.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Gelas plastik</text><text x=\"183.3\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Rp20.000</text><line x1=\"12\" y1=\"102\" x2=\"225.6\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"76.5\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Hasil penjualan</text><text x=\"183.3\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Rp100.000</text></svg>",
+        "alt": "Tabel usaha minuman: biaya bahan Rp50.000, biaya gelas plastik Rp20.000, hasil penjualan Rp100.000"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "mengganti gelas plastik dengan botol minum yang dibawa pembeli"
+        },
+        {
+          "id": "b",
+          "text": "menambah banyak gula di dalam setiap gelas minuman"
+        },
+        {
+          "id": "c",
+          "text": "membeli bahan di toko lain yang harganya lebih mahal"
+        },
+        {
+          "id": "d",
+          "text": "mengurangi jumlah gelas yang dijual setiap hari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Keuntungan adalah hasil penjualan dikurangi biaya, yaitu 100.000 − 70.000 = Rp30.000,00. Jika harga tetap, biayanya yang harus dikurangi. Biaya gelas Rp20.000,00 dapat dihemat bila pembeli membawa botol sendiri, dan sampah plastik juga berkurang."
+    },
+    {
+      "id": "ipas-sos-0036",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Indonesia menjual kopi dan karet ke luar negeri. Kegiatan menjual barang ke luar negeri disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "distribusi lokal"
+        },
+        {
+          "id": "b",
+          "text": "impor"
+        },
+        {
+          "id": "c",
+          "text": "barter"
+        },
+        {
+          "id": "d",
+          "text": "ekspor"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Ekspor adalah menjual barang ke luar negeri, sedangkan impor adalah membeli barang dari luar negeri. Barter adalah tukar-menukar barang tanpa uang. Ekspor menambah pendapatan negara."
+    },
+    {
+      "id": "ipas-sos-0037",
+      "subject": "ipas",
+      "domain": "sosial_ekonomi",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Warga Kampung Damai berbeda pendapat tentang jadwal kerja bakti: sebagian ingin hari Sabtu, sebagian ingin hari Minggu. Cara terbaik untuk menyelesaikannya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "membiarkan setiap kelompok saling menyalahkan"
+        },
+        {
+          "id": "b",
+          "text": "mengikuti kemauan warga yang paling kaya"
+        },
+        {
+          "id": "c",
+          "text": "bermusyawarah sampai tercapai keputusan bersama"
+        },
+        {
+          "id": "d",
+          "text": "membatalkan kerja bakti untuk selamanya"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Musyawarah memberi kesempatan kepada semua warga untuk didengar, lalu mencari keputusan yang dapat diterima bersama. Cara itu sesuai dengan sila keempat Pancasila. Kekayaan bukan dasar yang adil untuk mengambil keputusan."
+    }
+  ]
+}

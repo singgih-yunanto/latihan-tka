@@ -1,0 +1,863 @@
+{
+  "batch": "ipas-sains-07",
+  "note": "IPAS - Zat & perubahannya; energi, gaya & gerak",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "ipas-zat-0030",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perubahan wujud dari gas menjadi cair disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menguap"
+        },
+        {
+          "id": "b",
+          "text": "mengembun"
+        },
+        {
+          "id": "c",
+          "text": "mencair"
+        },
+        {
+          "id": "d",
+          "text": "membeku"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Mengembun adalah perubahan gas menjadi cair, misalnya embun di pagi hari. Menguap adalah kebalikannya, yaitu cair menjadi gas."
+    },
+    {
+      "id": "ipas-zat-0031",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tiga gelas berisi air yang sama banyak dengan suhu berbeda. Ke dalam setiap gelas dimasukkan satu sendok gula, lalu diaduk dengan kecepatan yang sama. Berdasarkan tabel hasil percobaan berikut, simpulan yang tepat adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 256 144\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"231.6\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"231.6\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"39.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Gelas</text><line x1=\"67\" y1=\"12\" x2=\"67\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"105.6\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Suhu air</text><line x1=\"144.2\" y1=\"12\" x2=\"144.2\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"193.9\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Waktu larut</text><text x=\"39.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"105.6\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10 °C</text><text x=\"193.9\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">90 detik</text><line x1=\"12\" y1=\"72\" x2=\"243.6\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"39.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"105.6\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30 °C</text><text x=\"193.9\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">55 detik</text><line x1=\"12\" y1=\"102\" x2=\"243.6\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"39.5\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"105.6\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">70 °C</text><text x=\"193.9\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 detik</text></svg>",
+        "alt": "Tabel percobaan: gelas A 10 derajat 90 detik, gelas B 30 derajat 55 detik, gelas C 70 derajat 20 detik"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "makin tinggi suhu air, makin lambat gula larut"
+        },
+        {
+          "id": "b",
+          "text": "suhu air tidak memengaruhi kecepatan gula larut"
+        },
+        {
+          "id": "c",
+          "text": "gula hanya dapat larut di dalam air panas"
+        },
+        {
+          "id": "d",
+          "text": "makin tinggi suhu air, makin cepat gula larut"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Pada suhu 10 °C gula larut dalam 90 detik, sedangkan pada 70 °C hanya 20 detik. Jadi, air yang lebih panas melarutkan gula lebih cepat. Gula tetap larut di air dingin, hanya lebih lama."
+    },
+    {
+      "id": "ipas-zat-0032",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan benda berikut menurut wujudnya pada suhu ruang.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Batu bata"
+        },
+        {
+          "id": "s2",
+          "text": "Pasir"
+        },
+        {
+          "id": "s3",
+          "text": "Minyak goreng"
+        },
+        {
+          "id": "s4",
+          "text": "Udara di dalam balon"
+        }
+      ],
+      "categories": [
+        {
+          "id": "padat",
+          "label": "Padat"
+        },
+        {
+          "id": "cair",
+          "label": "Cair"
+        },
+        {
+          "id": "gas",
+          "label": "Gas"
+        }
+      ],
+      "answer": {
+        "s1": "padat",
+        "s2": "padat",
+        "s3": "cair",
+        "s4": "gas"
+      },
+      "explanation": "Minyak goreng mengikuti bentuk wadah dan dapat mengalir, jadi berwujud cair. Batu bata padat. Pasir juga padat karena setiap butirnya mempunyai bentuk tetap. Udara mengisi seluruh ruang balon, jadi berwujud gas."
+    },
+    {
+      "id": "ipas-zat-0033",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Garam dapat diperoleh kembali dari air garam dengan cara ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyaringnya dengan kain"
+        },
+        {
+          "id": "b",
+          "text": "menambahkan air lebih banyak"
+        },
+        {
+          "id": "c",
+          "text": "mendiamkannya di tempat gelap"
+        },
+        {
+          "id": "d",
+          "text": "menguapkan airnya"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Garam yang sudah larut tidak dapat disaring karena ukurannya sangat kecil. Jika airnya diuapkan, garam akan tertinggal. Cara ini dipakai petani garam di tambak."
+    },
+    {
+      "id": "ipas-zat-0034",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tutup botol kaca yang terbuat dari logam sulit dibuka. Setelah disiram air hangat, tutup itu lebih mudah dibuka karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kaca menyusut ketika terkena panas"
+        },
+        {
+          "id": "b",
+          "text": "logam mencair di bagian dalamnya"
+        },
+        {
+          "id": "c",
+          "text": "logam memuai lebih cepat daripada kaca"
+        },
+        {
+          "id": "d",
+          "text": "air hangat membuat tutup menjadi licin"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Benda padat memuai ketika dipanaskan, dan logam memuai lebih besar daripada kaca. Tutup menjadi sedikit lebih longgar sehingga mudah diputar. Air hangat tidak cukup panas untuk mencairkan logam."
+    },
+    {
+      "id": "ipas-zat-0035",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua peristiwa yang dapat dikembalikan ke wujud semula.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lilin padat meleleh karena dipanaskan."
+        },
+        {
+          "id": "b",
+          "text": "Kertas terbakar menjadi abu."
+        },
+        {
+          "id": "c",
+          "text": "Nasi berubah menjadi basi."
+        },
+        {
+          "id": "d",
+          "text": "Es batu mencair menjadi air."
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "explanation": "Air dapat dibekukan lagi menjadi es, dan lelehan lilin kembali padat setelah dingin. Keduanya perubahan fisika. Abu tidak dapat kembali menjadi kertas dan nasi basi tidak dapat kembali segar, jadi keduanya perubahan kimia."
+    },
+    {
+      "id": "ipas-zat-0036",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dua potong es yang sama besar dibungkus. Es pertama dibungkus kain wol tebal, sedangkan es kedua dibungkus kertas aluminium. Setelah 30 menit, es dalam kain wol lebih sedikit mencair. Penjelasan yang tepat adalah kain wol ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menghantarkan panas lebih cepat daripada aluminium"
+        },
+        {
+          "id": "b",
+          "text": "menghambat panas dari luar masuk ke es"
+        },
+        {
+          "id": "c",
+          "text": "menghasilkan udara dingin untuk es"
+        },
+        {
+          "id": "d",
+          "text": "menyerap dingin yang keluar dari es"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Es mencair karena menerima panas dari udara di sekitarnya. Wol adalah penghantar panas yang buruk (isolator), jadi panas lambat masuk. Aluminium adalah konduktor. Wol tidak menghasilkan dingin."
+    },
+    {
+      "id": "ipas-zat-0037",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Saat hujan, jas hujan dipakai agar tubuh tidak basah. Sifat bahan jas hujan yang dimanfaatkan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak menyerap air"
+        },
+        {
+          "id": "b",
+          "text": "mudah menyerap air"
+        },
+        {
+          "id": "c",
+          "text": "mudah menghantarkan listrik"
+        },
+        {
+          "id": "d",
+          "text": "mudah patah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jas hujan terbuat dari bahan seperti plastik yang kedap air. Bahan yang mudah menyerap air cocok untuk handuk atau kain pel."
+    },
+    {
+      "id": "ipas-zat-0038",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sebuah paku dimasukkan ke dalam gelas berisi air, paku lain ke dalam gelas berisi minyak. Setelah seminggu, hanya paku di dalam air yang berkarat. Hal ini terjadi karena minyak ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mencegah paku terkena air dan udara"
+        },
+        {
+          "id": "b",
+          "text": "melarutkan karat yang ada di paku"
+        },
+        {
+          "id": "c",
+          "text": "membuat paku menjadi lebih dingin"
+        },
+        {
+          "id": "d",
+          "text": "mengubah paku besi menjadi plastik"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Besi berkarat jika terkena air dan oksigen. Minyak melapisi paku sehingga air dan udara tidak menyentuhnya. Karena itu rantai sepeda diberi pelumas supaya tidak cepat berkarat."
+    },
+    {
+      "id": "ipas-zat-0039",
+      "subject": "ipas",
+      "domain": "zat_perubahan",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua benda yang sebaiknya dibuat dari bahan penghantar panas yang baik (konduktor).",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pegangan wajan"
+        },
+        {
+          "id": "b",
+          "text": "Permukaan setrika"
+        },
+        {
+          "id": "c",
+          "text": "Dasar panci"
+        },
+        {
+          "id": "d",
+          "text": "Termos penyimpan air panas"
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "Dasar panci dan permukaan setrika harus meneruskan panas ke makanan atau pakaian. Pegangan wajan dan termos justru memerlukan isolator, agar tangan tidak terbakar dan air tetap panas."
+    },
+    {
+      "id": "ipas-ene-0040",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Alat yang mengubah energi listrik menjadi energi panas adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setrika"
+        },
+        {
+          "id": "b",
+          "text": "kipas angin"
+        },
+        {
+          "id": "c",
+          "text": "lampu senter"
+        },
+        {
+          "id": "d",
+          "text": "radio"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Setrika mengubah energi listrik menjadi panas untuk melicinkan pakaian. Radio menghasilkan bunyi, kipas angin menghasilkan gerak, dan lampu senter terutama menghasilkan cahaya."
+    },
+    {
+      "id": "ipas-ene-0041",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada pembangkit listrik tenaga air, urutan perubahan energinya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "energi gerak air, energi gerak turbin, energi listrik"
+        },
+        {
+          "id": "b",
+          "text": "energi listrik, energi gerak air, energi gerak turbin"
+        },
+        {
+          "id": "c",
+          "text": "energi panas air, energi kimia, energi listrik"
+        },
+        {
+          "id": "d",
+          "text": "energi gerak turbin, energi cahaya, energi listrik"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Air yang mengalir deras memutar turbin. Putaran turbin menggerakkan generator yang menghasilkan listrik. Jadi, energi gerak diubah menjadi energi listrik."
+    },
+    {
+      "id": "ipas-ene-0042",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Perhatikan dua rangkaian listrik berikut. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 330 160\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"80\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Rangkaian 1</text><line x1=\"25\" y1=\"50\" x2=\"45\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"67\" y1=\"50\" x2=\"93\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"115\" y1=\"50\" x2=\"135\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"25\" y1=\"50\" x2=\"25\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"135\" y1=\"50\" x2=\"135\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"25\" y1=\"125\" x2=\"76\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"84\" y1=\"125\" x2=\"135\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"50\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"49\" y1=\"43\" x2=\"63\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"49\" y1=\"57\" x2=\"63\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"56\" y=\"36\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">P</text><circle cx=\"104\" cy=\"50\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"97\" y1=\"43\" x2=\"111\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"97\" y1=\"57\" x2=\"111\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"104\" y=\"36\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Q</text><line x1=\"76\" y1=\"114\" x2=\"76\" y2=\"136\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"84\" y1=\"119\" x2=\"84\" y2=\"131\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"250\" y=\"20\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Rangkaian 2</text><line x1=\"190\" y1=\"50\" x2=\"239\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"261\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"88\" x2=\"239\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"261\" y1=\"88\" x2=\"310\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"50\" x2=\"190\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"310\" y1=\"50\" x2=\"310\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"135\" x2=\"246\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"254\" y1=\"135\" x2=\"310\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"50\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"243\" y1=\"43\" x2=\"257\" y2=\"57\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"243\" y1=\"57\" x2=\"257\" y2=\"43\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"36\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">R</text><circle cx=\"250\" cy=\"88\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"243\" y1=\"81\" x2=\"257\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"243\" y1=\"95\" x2=\"257\" y2=\"81\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"72\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">S</text><line x1=\"246\" y1=\"124\" x2=\"246\" y2=\"146\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"254\" y1=\"129\" x2=\"254\" y2=\"141\" stroke=\"currentColor\" stroke-width=\"4\"/></svg>",
+        "alt": "Rangkaian 1: lampu P dan Q berderet pada satu jalur dengan baterai. Rangkaian 2: lampu R dan S masing-masing pada cabang sendiri yang terhubung ke baterai"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Jika lampu P putus, lampu Q tetap menyala."
+        },
+        {
+          "id": "s2",
+          "text": "Lampu P dan Q dirangkai seri."
+        },
+        {
+          "id": "s3",
+          "text": "Jika lampu R putus, lampu S tetap menyala."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "salah",
+        "s2": "benar",
+        "s3": "benar"
+      },
+      "explanation": "Pada rangkaian 1, arus hanya mempunyai satu jalan (seri), jadi jika P putus, Q ikut padam. Pada rangkaian 2, setiap lampu mempunyai jalan sendiri (paralel), jadi S tetap menyala walaupun R putus. Lampu di rumah dirangkai paralel."
+    },
+    {
+      "id": "ipas-ene-0043",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bunyi gitar dihasilkan oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kulit yang dipukul"
+        },
+        {
+          "id": "b",
+          "text": "senar yang bergetar"
+        },
+        {
+          "id": "c",
+          "text": "udara yang ditiup"
+        },
+        {
+          "id": "d",
+          "text": "kayu yang digesek"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Setiap bunyi berasal dari benda yang bergetar. Pada gitar, yang bergetar adalah senar yang dipetik. Suling menghasilkan bunyi dari udara yang ditiup, dan gendang dari kulit yang dipukul."
+    },
+    {
+      "id": "ipas-ene-0044",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tiga gelas sama diisi air dengan ketinggian berbeda, lalu dipukul perlahan dengan sendok. Gelas yang airnya paling sedikit menghasilkan bunyi paling tinggi. Agar bunyi sebuah gelas menjadi lebih rendah, yang harus dilakukan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memukul gelas dengan lebih keras"
+        },
+        {
+          "id": "b",
+          "text": "menambah air ke dalam gelas"
+        },
+        {
+          "id": "c",
+          "text": "memindahkan gelas ke tempat gelap"
+        },
+        {
+          "id": "d",
+          "text": "mengurangi air di dalam gelas"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Data menunjukkan air yang sedikit menghasilkan bunyi tinggi, jadi air yang lebih banyak menghasilkan bunyi lebih rendah. Memukul lebih keras hanya membuat bunyi lebih kuat, bukan lebih rendah."
+    },
+    {
+      "id": "ipas-ene-0045",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua sifat cahaya yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cahaya dapat dipantulkan."
+        },
+        {
+          "id": "b",
+          "text": "Cahaya merambat lurus."
+        },
+        {
+          "id": "c",
+          "text": "Cahaya dapat dibiaskan."
+        },
+        {
+          "id": "d",
+          "text": "Cahaya dapat menembus semua benda."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Cahaya merambat lurus, dipantulkan oleh cermin, dan dibiaskan ketika melewati dua zat yang berbeda. Cahaya hanya menembus benda bening. Benda gelap seperti kayu menahannya sehingga terbentuk bayangan."
+    },
+    {
+      "id": "ipas-ene-0046",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kaca spion mobil menggunakan cermin cembung karena cermin ini ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menyerap cahaya yang menyilaukan"
+        },
+        {
+          "id": "b",
+          "text": "menghasilkan bayangan terbalik"
+        },
+        {
+          "id": "c",
+          "text": "memperluas daerah yang dapat dilihat"
+        },
+        {
+          "id": "d",
+          "text": "memperbesar bayangan kendaraan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Cermin cembung menghasilkan bayangan tegak dan diperkecil, sehingga daerah yang terlihat di belakang mobil lebih luas. Cermin cekunglah yang dapat memperbesar bayangan benda yang dekat."
+    },
+    {
+      "id": "ipas-ene-0047",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Alat berikut yang termasuk pengungkit adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tangga"
+        },
+        {
+          "id": "b",
+          "text": "sekrup"
+        },
+        {
+          "id": "c",
+          "text": "gunting"
+        },
+        {
+          "id": "d",
+          "text": "kerekan bendera"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Gunting mempunyai titik tumpu di tengah, tempat gaya di satu sisi dan beban di sisi lain, jadi termasuk pengungkit. Tangga dan sekrup adalah bidang miring, sedangkan kerekan bendera adalah katrol."
+    },
+    {
+      "id": "ipas-ene-0048",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Gaya gesek kadang menguntungkan dan kadang merugikan. Kelompokkan contoh berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Roda gigi mesin menjadi cepat aus."
+        },
+        {
+          "id": "s2",
+          "text": "Lemari berat sulit digeser di lantai kasar."
+        },
+        {
+          "id": "s3",
+          "text": "Rem menghentikan laju sepeda."
+        },
+        {
+          "id": "s4",
+          "text": "Alas sepatu yang bergerigi mencegah kita terpeleset."
+        }
+      ],
+      "categories": [
+        {
+          "id": "menguntungkan",
+          "label": "Menguntungkan"
+        },
+        {
+          "id": "merugikan",
+          "label": "Merugikan"
+        }
+      ],
+      "answer": {
+        "s1": "merugikan",
+        "s2": "merugikan",
+        "s3": "menguntungkan",
+        "s4": "menguntungkan"
+      },
+      "explanation": "Gesekan menguntungkan ketika membantu kita, misalnya alas sepatu dan rem. Gesekan merugikan ketika membuat benda aus atau pekerjaan menjadi berat. Gesekan mesin dikurangi dengan pelumas."
+    },
+    {
+      "id": "ipas-ene-0049",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Berdasarkan diagram jumlah paku yang dapat ditarik empat elektromagnet berikut, jumlah lilitan diperkirakan memengaruhi kekuatan magnet. Jika pola pada diagram berlanjut, elektromagnet dengan 50 lilitan akan menarik paku sebanyak ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 264 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"132\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Paku Tertarik (menurut lilitan)</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"150\" x2=\"254\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"154\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">3</text><line x1=\"48\" y1=\"124\" x2=\"254\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"128\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">6</text><line x1=\"48\" y1=\"98\" x2=\"254\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"102\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">9</text><line x1=\"48\" y1=\"72\" x2=\"254\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"76\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">12</text><line x1=\"48\" y1=\"46\" x2=\"254\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">15</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">paku</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"256\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"59\" y=\"150\" width=\"28\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"73\" y=\"145\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"73\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><rect x=\"109\" y=\"124\" width=\"28\" height=\"52\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"123\" y=\"119\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"123\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><rect x=\"159\" y=\"98\" width=\"28\" height=\"78\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"173\" y=\"93\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9</text><text x=\"173\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><rect x=\"209\" y=\"72\" width=\"28\" height=\"104\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"223\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"223\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text></svg>",
+        "alt": "Diagram batang: 10 lilitan menarik 3 paku, 20 lilitan 6 paku, 30 lilitan 9 paku, 40 lilitan 12 paku"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 paku"
+        },
+        {
+          "id": "b",
+          "text": "15 paku"
+        },
+        {
+          "id": "c",
+          "text": "50 paku"
+        },
+        {
+          "id": "d",
+          "text": "20 paku"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Setiap bertambah 10 lilitan, paku yang tertarik bertambah 3 buah: 3, 6, 9, 12. Jadi, 50 lilitan diperkirakan menarik 12 + 3 = 15 paku. Makin banyak lilitan, makin kuat elektromagnetnya."
+    },
+    {
+      "id": "ipas-ene-0050",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Untuk membuat sebuah obeng besi menjadi magnet sementara tanpa listrik, cara yang dapat dilakukan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memanaskan obeng di atas api sampai membara"
+        },
+        {
+          "id": "b",
+          "text": "menggosokkan magnet pada obeng bolak-balik berulang kali"
+        },
+        {
+          "id": "c",
+          "text": "memukul obeng berkali-kali dengan palu"
+        },
+        {
+          "id": "d",
+          "text": "menggosokkan magnet pada obeng searah berulang kali"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Besi dapat menjadi magnet jika digosok dengan magnet secara searah dan berulang. Gosokan bolak-balik tidak menghasilkan magnet yang baik. Pemanasan dan pemukulan justru menghilangkan sifat magnet."
+    },
+    {
+      "id": "ipas-ene-0051",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Panas merambat dari ujung sendok logam yang terkena air panas sampai ke pegangannya. Perpindahan panas seperti ini disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "konduksi"
+        },
+        {
+          "id": "b",
+          "text": "penguapan"
+        },
+        {
+          "id": "c",
+          "text": "konveksi"
+        },
+        {
+          "id": "d",
+          "text": "radiasi"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Konduksi adalah perpindahan panas melalui zat padat tanpa perpindahan zatnya. Konveksi terjadi pada air atau udara yang mengalir, sedangkan radiasi tidak memerlukan zat perantara."
+    },
+    {
+      "id": "ipas-ene-0052",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ketika air dipanaskan dalam panci, air di bagian bawah bergerak naik dan air di bagian atas bergerak turun. Penyebab air bagian bawah naik adalah air yang panas ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ditarik oleh api"
+        },
+        {
+          "id": "b",
+          "text": "menjadi lebih berat"
+        },
+        {
+          "id": "c",
+          "text": "berubah menjadi es"
+        },
+        {
+          "id": "d",
+          "text": "menjadi lebih ringan"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Air yang dipanaskan memuai sehingga menjadi lebih ringan daripada air dingin dengan ukuran yang sama. Air panas naik, air dingin turun menggantikannya. Aliran ini disebut konveksi."
+    },
+    {
+      "id": "ipas-ene-0053",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Dua anak bermain tarik tambang. Tim merah menarik ke kiri dengan gaya 300 newton dan tim biru menarik ke kanan dengan gaya 250 newton. Yang akan terjadi pada tambang adalah tambang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bergerak ke kiri"
+        },
+        {
+          "id": "b",
+          "text": "bergerak ke kanan"
+        },
+        {
+          "id": "c",
+          "text": "bergerak ke atas"
+        },
+        {
+          "id": "d",
+          "text": "diam di tempat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kedua gaya berlawanan arah, jadi pengaruhnya saling mengurangi: 300 − 250 = 50 newton ke kiri. Benda bergerak ke arah gaya yang lebih besar, yaitu ke arah tim merah. Tambang akan diam hanya jika kedua gayanya sama besar."
+    },
+    {
+      "id": "ipas-ene-0054",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Plastisin yang ditekan dengan jari menjadi pipih. Peristiwa ini menunjukkan bahwa gaya dapat mengubah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "suhu benda"
+        },
+        {
+          "id": "b",
+          "text": "warna benda"
+        },
+        {
+          "id": "c",
+          "text": "jenis benda"
+        },
+        {
+          "id": "d",
+          "text": "bentuk benda"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Tekanan jari adalah gaya dorong yang membuat plastisin berubah bentuk. Bahannya tetap plastisin dan warnanya tidak berubah."
+    },
+    {
+      "id": "ipas-ene-0055",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Di sebuah desa yang berangin kencang, dekat sungai deras, dan banyak mendapat sinar matahari, warga ingin memakai energi terbarukan. Pilihlah semua alat yang sesuai.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kincir angin"
+        },
+        {
+          "id": "b",
+          "text": "Generator berbahan bakar solar"
+        },
+        {
+          "id": "c",
+          "text": "Kincir air"
+        },
+        {
+          "id": "d",
+          "text": "Panel surya"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Angin, aliran sungai, dan sinar matahari tidak akan habis, jadi kincir angin, kincir air, dan panel surya cocok. Bahan bakar solar berasal dari minyak bumi yang tidak terbarukan. Jangan tertukar: *solar* di sini bukan tenaga surya."
+    },
+    {
+      "id": "ipas-ene-0056",
+      "subject": "ipas",
+      "domain": "energi_gaya",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bayangan tiang bendera pada pukul 07.00 panjang dan mengarah ke barat. Pada pukul 16.00, bayangan tiang itu akan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak terbentuk sama sekali"
+        },
+        {
+          "id": "b",
+          "text": "tepat di bawah tiang"
+        },
+        {
+          "id": "c",
+          "text": "mengarah ke barat"
+        },
+        {
+          "id": "d",
+          "text": "mengarah ke timur"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Bayangan selalu terbentuk di sisi yang berlawanan dengan sumber cahaya. Pagi hari matahari di timur, jadi bayangan ke barat. Sore hari matahari di barat, jadi bayangan mengarah ke timur."
+    }
+  ]
+}

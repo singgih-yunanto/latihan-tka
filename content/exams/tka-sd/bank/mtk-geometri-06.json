@@ -1,0 +1,598 @@
+{
+  "batch": "mtk-geometri-06",
+  "note": "Matematika - Geometri & Pengukuran: plane figures, angles, coordinates, scale",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-geo-0110",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan gambar segi enam beraturan berikut. Banyak sumbu simetri lipatnya adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 220 160\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"172,80 141,133.7 79,133.7 48,80 79,26.3 141,26.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+        "alt": "Segi enam beraturan dengan keenam sisi sama panjang"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Segi enam beraturan mempunyai $3$ sumbu simetri yang melalui titik-titik sudut berhadapan dan $3$ sumbu simetri yang melalui titik tengah sisi-sisi berhadapan. Jumlahnya $6$, sama dengan banyak sisinya."
+    },
+    {
+      "id": "mtk-geo-0111",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Perhatikan gambar limas segi empat T.ABCD berikut. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 230 145\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"40,120 150,120 190,90 80,90\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"115\" y1=\"20\" x2=\"40\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"115\" y1=\"20\" x2=\"150\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"115\" y1=\"20\" x2=\"190\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"115\" y1=\"20\" x2=\"80\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"115\" y=\"14\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">T</text><text x=\"32\" y=\"130\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"158\" y=\"132\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"199\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"93\" y=\"104\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">D</text></svg>",
+        "alt": "Limas segi empat dengan alas ABCD dan titik puncak T"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Limas tersebut mempunyai 4 titik sudut."
+        },
+        {
+          "id": "s2",
+          "text": "Limas tersebut mempunyai 8 rusuk."
+        },
+        {
+          "id": "s3",
+          "text": "Semua sisi tegaknya berbentuk segitiga."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "salah",
+        "s2": "benar",
+        "s3": "benar"
+      },
+      "explanation": "Rusuk alas ada $4$ dan rusuk tegak ada $4$, jadi seluruhnya $8$. Titik sudutnya $5$, yaitu A, B, C, D, dan puncak T. Puncak sering lupa dihitung. Keempat sisi tegak berbentuk segitiga yang bertemu di T."
+    },
+    {
+      "id": "mtk-geo-0112",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan gambar lingkaran berpusat di O berikut. Ruas garis CD disebut ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 220 170\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"110\" cy=\"85\" r=\"65\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"85\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"45\" y1=\"85\" x2=\"175\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"60.2\" y1=\"43.2\" x2=\"151.8\" y2=\"35.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"110\" y1=\"85\" x2=\"142.5\" y2=\"141.3\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"36\" y=\"89\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"184\" y=\"89\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"53.2\" y=\"38.2\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"159.8\" y=\"31.2\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">D</text><text x=\"150.5\" y=\"153.3\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">E</text><text x=\"106\" y=\"102\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">O</text></svg>",
+        "alt": "Lingkaran berpusat O dengan garis AB melalui O, garis CD tidak melalui O, dan garis OE dari pusat ke lingkaran"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "diameter"
+        },
+        {
+          "id": "b",
+          "text": "tali busur"
+        },
+        {
+          "id": "c",
+          "text": "jari-jari"
+        },
+        {
+          "id": "d",
+          "text": "juring"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Tali busur adalah ruas garis yang menghubungkan dua titik pada lingkaran. CD tidak melalui pusat O, jadi bukan diameter. AB adalah diameter, sedangkan OE adalah jari-jari."
+    },
+    {
+      "id": "mtk-geo-0113",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Luas jajargenjang berikut 96 cm². Tinggi jajargenjang tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 230 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,110 160,110 200,35 70,35\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><path d=\"M 79 110 L 79 101 L 70 101\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"95\" y=\"128\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12 cm</text><text x=\"84\" y=\"78\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">t</text></svg>",
+        "alt": "Jajargenjang dengan alas 12 cm, luas 96 cm persegi, dan tinggi t"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "36 cm"
+        },
+        {
+          "id": "b",
+          "text": "84 cm"
+        },
+        {
+          "id": "c",
+          "text": "8 cm"
+        },
+        {
+          "id": "d",
+          "text": "16 cm"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Luas jajargenjang $=$ alas $\\times$ tinggi, jadi tinggi $= 96 : 12 = 8$ cm. Jawaban $16$ cm didapat jika memakai rumus luas segitiga."
+    },
+    {
+      "id": "mtk-geo-0114",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Keliling kebun berbentuk persegi panjang berikut 54 m. Luas kebun tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 230 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"25\" width=\"160\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"110\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">p</text><text x=\"208\" y=\"70\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">9 m</text></svg>",
+        "alt": "Persegi panjang dengan lebar 9 m dan panjang p yang belum diketahui, kelilingnya 54 m"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "486 m²"
+        },
+        {
+          "id": "b",
+          "text": "405 m²"
+        },
+        {
+          "id": "c",
+          "text": "162 m²"
+        },
+        {
+          "id": "d",
+          "text": "243 m²"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Panjang $+$ lebar $= 54 : 2 = 27$ m, jadi panjangnya $27 - 9 = 18$ m. Luasnya $18 \\times 9 = 162$ m². Jawaban $405$ m² didapat jika keliling tidak dibagi dua lebih dahulu."
+    },
+    {
+      "id": "mtk-geo-0115",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan gambar lantai berikut. Semua sudutnya siku-siku. Keliling lantai tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 240 180\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,25 126,25 126,81 198,81 198,151 30,151\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"114\" y=\"168\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">14 m</text><text x=\"16\" y=\"86\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"16\" y=\"100\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">m</text><text x=\"162\" y=\"74\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6 m</text><text x=\"112\" y=\"57\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\"></text><text x=\"142\" y=\"56\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text></svg>",
+        "alt": "Lantai berbentuk huruf L dengan sisi bawah 14 m, sisi kiri 10 m, dan potongan sudut kanan atas berukuran 6 m kali 4 m"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "48 m"
+        },
+        {
+          "id": "b",
+          "text": "44 m"
+        },
+        {
+          "id": "c",
+          "text": "116 m"
+        },
+        {
+          "id": "d",
+          "text": "34 m"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dua sisi belum diketahui: mendatar $14 - 6 = 8$ m dan tegak $10 - 4 = 6$ m. Keliling $= 14 + 10 + 6 + 4 + 8 + 6 = 48$ m. Hasilnya sama dengan keliling persegi panjang $14$ m $\\times$ $10$ m. Jawaban $34$ m muncul jika dua sisi itu tidak dihitung."
+    },
+    {
+      "id": "mtk-geo-0116",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Persegi berikut mempunyai sisi 14 cm. Di dalamnya terdapat dua setengah lingkaran yang bersinggungan. Luas daerah yang diarsir adalah .... (gunakan $\\pi = \\frac{22}{7}$)",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 35 20 A 65 65 0 0 1 35 150 L 165 150 A 65 65 0 0 1 165 20 Z\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"20\" width=\"130\" height=\"130\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100\" y=\"168\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">14 cm</text></svg>",
+        "alt": "Persegi bersisi 14 cm dengan dua setengah lingkaran berdiameter 14 cm di sisi kiri dan kanan; daerah di luar kedua setengah lingkaran diarsir"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "154 cm²"
+        },
+        {
+          "id": "b",
+          "text": "119 cm²"
+        },
+        {
+          "id": "c",
+          "text": "42 cm²"
+        },
+        {
+          "id": "d",
+          "text": "196 cm²"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Dua setengah lingkaran dengan diameter $14$ cm membentuk satu lingkaran berjari-jari $7$ cm, luasnya $\\frac{22}{7} \\times 7 \\times 7 = 154$ cm². Luas persegi $14 \\times 14 = 196$ cm². Daerah yang diarsir $196 - 154 = 42$ cm²."
+    },
+    {
+      "id": "mtk-geo-0117",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Lintasan lari berikut terdiri atas dua bagian lurus dan dua setengah lingkaran. Deni berlari mengelilingi lintasan itu 3 kali. Jarak yang ditempuh Deni adalah .... (gunakan $\\pi = \\frac{22}{7}$)",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 290 150\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 85 25 L 205 25 A 42 42 0 0 1 205 109 L 85 109 A 42 42 0 0 1 85 25 Z\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"85\" y1=\"25\" x2=\"85\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"25\" x2=\"205\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"145\" y=\"128\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">50 m</text><text x=\"108\" y=\"72\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">35 m</text></svg>",
+        "alt": "Lintasan lari dengan dua bagian lurus 50 m dan dua setengah lingkaran berdiameter 35 m di kedua ujungnya"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "960 m"
+        },
+        {
+          "id": "b",
+          "text": "465 m"
+        },
+        {
+          "id": "c",
+          "text": "630 m"
+        },
+        {
+          "id": "d",
+          "text": "210 m"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Dua setengah lingkaran membentuk satu lingkaran berdiameter $35$ m, kelilingnya $\\frac{22}{7} \\times 35 = 110$ m. Dua bagian lurus $2 \\times 50 = 100$ m. Satu putaran $210$ m, jadi tiga putaran $630$ m."
+    },
+    {
+      "id": "mtk-geo-0118",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Perhatikan jam yang menunjukkan pukul 10.30 berikut. Besar sudut terkecil yang dibentuk kedua jarum jam adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 190 180\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"95\" cy=\"90\" r=\"68\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"122.5\" y=\"46.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"142.6\" y=\"66.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"150\" y=\"94\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"142.6\" y=\"121.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"122.5\" y=\"141.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"95\" y=\"149\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"67.5\" y=\"141.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"47.4\" y=\"121.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"40\" y=\"94\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">9</text><text x=\"47.4\" y=\"66.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"67.5\" y=\"46.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">11</text><text x=\"95\" y=\"39\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><line x1=\"95\" y1=\"90\" x2=\"73.8\" y2=\"68.8\" stroke=\"currentColor\" stroke-width=\"5\"/><line x1=\"95\" y1=\"90\" x2=\"95\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"95\" cy=\"90\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+        "alt": "Jam menunjukkan pukul 10.30: jarum panjang di angka 6, jarum pendek di antara angka 10 dan 11"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$135^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$150^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$120^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$105^\\circ$"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jarak dua angka berurutan pada jam $= 360^\\circ : 12 = 30^\\circ$. Jarum panjang di angka $6$. Jarum pendek berada di tengah antara angka $10$ dan $11$. Dari $6$ ke $10$ ada $4 \\times 30^\\circ = 120^\\circ$, ditambah setengah jarak $15^\\circ$, jadi $135^\\circ$. Jawaban $120^\\circ$ muncul jika jarum pendek dianggap tepat di angka $10$."
+    },
+    {
+      "id": "mtk-geo-0119",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pada gambar berikut, titik A, O, dan B terletak pada satu garis lurus. Perbandingan besar sudut BOC dan sudut AOC adalah $3 : 2$. Besar sudut BOC adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 240 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"120\" y1=\"120\" x2=\"92.2\" y2=\"34.4\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"120\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"16\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"224\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"120\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">O</text><text x=\"88.2\" y=\"26.4\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text></svg>",
+        "alt": "Garis lurus AOB dengan garis OC yang membagi sudut lurus menjadi sudut AOC dan sudut BOC"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$108^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$120^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$60^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$72^\\circ$"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Sudut pada garis lurus berjumlah $180^\\circ$. Jumlah bagian $3 + 2 = 5$, jadi satu bagian $36^\\circ$. Sudut BOC $= 3 \\times 36^\\circ = 108^\\circ$, sedangkan sudut AOC $= 72^\\circ$."
+    },
+    {
+      "id": "mtk-geo-0120",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan segi empat PQRS berikut. Besar sudut S adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 240 200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"40,175 180,175 187.4,90.3 65,33.2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"30\" y=\"187\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">P</text><text x=\"190\" y=\"187\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Q</text><text x=\"197.4\" y=\"90.3\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">R</text><text x=\"57\" y=\"27.2\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">S</text><text x=\"62\" y=\"167\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">80°</text><text x=\"162\" y=\"167\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">95°</text><text x=\"169.4\" y=\"106.3\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">110°</text><text x=\"77\" y=\"59.2\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">?</text></svg>",
+        "alt": "Segi empat PQRS dengan sudut P 80 derajat, sudut Q 95 derajat, sudut R 110 derajat, dan sudut S belum diketahui"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$85^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$75^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$65^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$105^\\circ$"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jumlah sudut sebuah segi empat $360^\\circ$ karena dapat dibagi menjadi dua segitiga. Sudut S $= 360^\\circ - 80^\\circ - 95^\\circ - 110^\\circ = 75^\\circ$."
+    },
+    {
+      "id": "mtk-geo-0121",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan gambar segitiga ABC berikut. Sisi AB diperpanjang sampai ke titik D. Besar sudut CBD adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 260 165\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"40,140 170,140 130.7,31.9\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"30\" y=\"154\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"170\" y=\"157\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"130.7\" y=\"24.9\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"244\" y=\"157\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">D</text><text x=\"64\" y=\"133\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50°</text><text x=\"129.7\" y=\"75.9\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60°</text><text x=\"186\" y=\"128\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">?</text></svg>",
+        "alt": "Segitiga ABC dengan sudut A 50 derajat dan sudut C 60 derajat; sisi AB diperpanjang ke D"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$70^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$120^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$130^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$110^\\circ$"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Sudut ABC $= 180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. Sudut CBD dan sudut ABC membentuk garis lurus, jadi sudut CBD $= 180^\\circ - 70^\\circ = 110^\\circ$. Besarnya sama dengan $50^\\circ + 60^\\circ$."
+    },
+    {
+      "id": "mtk-geo-0122",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Titik A, B, dan C pada bidang koordinat berikut merupakan tiga titik sudut sebuah persegi panjang ABCD. Koordinat titik D adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 228 176\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"22\" x2=\"44\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"44\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"66\" y1=\"22\" x2=\"66\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"66\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"88\" y1=\"22\" x2=\"88\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"88\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">3</text><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"110\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"132\" y1=\"22\" x2=\"132\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"132\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"154\" y1=\"22\" x2=\"154\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"154\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">6</text><line x1=\"176\" y1=\"22\" x2=\"176\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"176\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">7</text><line x1=\"198\" y1=\"22\" x2=\"198\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"198\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">8</text><line x1=\"22\" y1=\"154\" x2=\"198\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"22\" y1=\"132\" x2=\"198\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"136\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">1</text><line x1=\"22\" y1=\"110\" x2=\"198\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"114\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">2</text><line x1=\"22\" y1=\"88\" x2=\"198\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"92\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">3</text><line x1=\"22\" y1=\"66\" x2=\"198\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"70\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"22\" y1=\"44\" x2=\"198\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"48\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">5</text><line x1=\"22\" y1=\"22\" x2=\"198\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"26\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">6</text><line x1=\"22\" y1=\"154\" x2=\"206\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"22\" y1=\"154\" x2=\"22\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"212\" y=\"158\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"22\" y=\"11\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">y</text><line x1=\"66\" y1=\"132\" x2=\"176\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"176\" y1=\"132\" x2=\"176\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"132\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"75\" y=\"125\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"176\" cy=\"132\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"185\" y=\"125\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">B</text><circle cx=\"176\" cy=\"44\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"185\" y=\"37\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">C</text></svg>",
+        "alt": "Bidang koordinat dengan titik A(2,1), B(7,1), dan C(7,5); sisi AB dan BC sudah digambar"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "(1, 5)"
+        },
+        {
+          "id": "b",
+          "text": "(2, 5)"
+        },
+        {
+          "id": "c",
+          "text": "(5, 2)"
+        },
+        {
+          "id": "d",
+          "text": "(2, 7)"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Sisi AB mendatar dan BC tegak. Titik D harus tepat di atas A (nilai $x = 2$) dan sejajar dengan C (nilai $y = 5$), jadi D$(2, 5)$. Angka pertama selalu nilai $x$, jadi $(5, 2)$ terbalik."
+    },
+    {
+      "id": "mtk-geo-0123",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Titik K pada bidang koordinat berikut dicerminkan terhadap sumbu y. Koordinat bayangan titik K adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 252 204\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"22\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">−5</text><line x1=\"42\" y1=\"22\" x2=\"42\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"42\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">−4</text><line x1=\"62\" y1=\"22\" x2=\"62\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"62\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">−3</text><line x1=\"82\" y1=\"22\" x2=\"82\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"82\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">−2</text><line x1=\"102\" y1=\"22\" x2=\"102\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"102\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">−1</text><line x1=\"122\" y1=\"22\" x2=\"122\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"142\" y1=\"22\" x2=\"142\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"142\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"162\" y1=\"22\" x2=\"162\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"162\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"182\" y1=\"22\" x2=\"182\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"182\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">3</text><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"202\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"222\" y1=\"22\" x2=\"222\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"222\" y=\"116\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"22\" y1=\"182\" x2=\"222\" y2=\"182\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"186\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">−4</text><line x1=\"22\" y1=\"162\" x2=\"222\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"166\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">−3</text><line x1=\"22\" y1=\"142\" x2=\"222\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"146\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">−2</text><line x1=\"22\" y1=\"122\" x2=\"222\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"126\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">−1</text><line x1=\"22\" y1=\"102\" x2=\"222\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"22\" y1=\"82\" x2=\"222\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"86\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">1</text><line x1=\"22\" y1=\"62\" x2=\"222\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"66\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">2</text><line x1=\"22\" y1=\"42\" x2=\"222\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"46\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">3</text><line x1=\"22\" y1=\"22\" x2=\"222\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"116\" y=\"26\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"22\" y1=\"102\" x2=\"230\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"122\" y1=\"182\" x2=\"122\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"236\" y=\"106\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"122\" y=\"11\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">y</text><circle cx=\"182\" cy=\"62\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"191\" y=\"55\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">K</text></svg>",
+        "alt": "Bidang koordinat empat kuadran dengan titik K di (3, 2)"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$(-3, -2)$"
+        },
+        {
+          "id": "b",
+          "text": "$(2, 3)$"
+        },
+        {
+          "id": "c",
+          "text": "$(3, -2)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-3, 2)$"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Titik K terletak di $(3, 2)$. Sumbu y menjadi cermin, jadi jaraknya ke sumbu y tetap $3$ satuan tetapi pindah ke sebelah kiri. Tingginya tidak berubah. Bayangannya $(-3, 2)$. Jawaban $(3, -2)$ adalah hasil pencerminan terhadap sumbu x."
+    },
+    {
+      "id": "mtk-geo-0124",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Denah letak bangunan berikut digambar pada bidang koordinat. Setiap satuan mewakili 100 m. Pilihlah semua pernyataan yang benar.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 250 176\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"22\" x2=\"44\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"44\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"66\" y1=\"22\" x2=\"66\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"66\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"88\" y1=\"22\" x2=\"88\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"88\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">3</text><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"110\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"132\" y1=\"22\" x2=\"132\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"132\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"154\" y1=\"22\" x2=\"154\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"154\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">6</text><line x1=\"176\" y1=\"22\" x2=\"176\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"176\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">7</text><line x1=\"198\" y1=\"22\" x2=\"198\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"198\" y=\"168\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\">8</text><line x1=\"22\" y1=\"154\" x2=\"198\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"22\" y1=\"132\" x2=\"198\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"136\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">1</text><line x1=\"22\" y1=\"110\" x2=\"198\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"114\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">2</text><line x1=\"22\" y1=\"88\" x2=\"198\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"92\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">3</text><line x1=\"22\" y1=\"66\" x2=\"198\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"70\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"22\" y1=\"44\" x2=\"198\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"48\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">5</text><line x1=\"22\" y1=\"22\" x2=\"198\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"16\" y=\"26\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">6</text><line x1=\"22\" y1=\"154\" x2=\"206\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"22\" y1=\"154\" x2=\"22\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"212\" y=\"158\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">x</text><text x=\"22\" y=\"11\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">y</text><circle cx=\"66\" cy=\"66\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"75\" y=\"59\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">S</text><circle cx=\"176\" cy=\"66\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"185\" y=\"59\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">P</text><circle cx=\"176\" cy=\"132\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"185\" y=\"125\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">M</text><line x1=\"222\" y1=\"80\" x2=\"222\" y2=\"49\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"222,45 218.5,52.2 225.5,52.2\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"222\" y=\"40\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">U</text></svg>",
+        "alt": "Bidang koordinat dengan sekolah S di (2,4), puskesmas P di (7,4), dan pasar M di (7,1); arah utara ke atas"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Jarak sekolah ke puskesmas (P) adalah 500 m."
+        },
+        {
+          "id": "b",
+          "text": "Sekolah (S) terletak di (2, 4)."
+        },
+        {
+          "id": "c",
+          "text": "Pasar terletak tepat di selatan sekolah."
+        },
+        {
+          "id": "d",
+          "text": "Pasar (M) terletak di (1, 7)."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Sekolah di $(2, 4)$ dan puskesmas di $(7, 4)$, jadi jaraknya $5$ satuan $= 500$ m. Pasar di $(7, 1)$, bukan $(1, 7)$. Pasar berada tepat di selatan puskesmas, bukan sekolah, karena nilai $x$ keduanya sama-sama $7$."
+    },
+    {
+      "id": "mtk-geo-0125",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Denah sebuah ruang kelas berikut digambar dengan skala $1 : 150$. Luas ruang kelas yang sebenarnya adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 230 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"20\" width=\"150\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"105\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6 cm</text><text x=\"200\" y=\"74\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 cm</text><text x=\"105\" y=\"74\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Ruang kelas</text></svg>",
+        "alt": "Denah ruang kelas berbentuk persegi panjang 6 cm kali 4 cm dengan skala 1 banding 150"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "24 m²"
+        },
+        {
+          "id": "b",
+          "text": "30 m²"
+        },
+        {
+          "id": "c",
+          "text": "36 m²"
+        },
+        {
+          "id": "d",
+          "text": "54 m²"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Panjang sebenarnya $6 \\times 150 = 900$ cm $= 9$ m. Lebar sebenarnya $4 \\times 150 = 600$ cm $= 6$ m. Luasnya $9 \\times 6 = 54$ m². Luas pada denah ($24$ cm²) tidak boleh langsung dikalikan $150$ karena panjang dan lebar masing-masing diperbesar."
+    },
+    {
+      "id": "mtk-geo-0126",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dinding berikut akan dicat, kecuali pintu dan jendelanya. Luas bagian dinding yang dicat adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 290 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"20\" width=\"200\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"60\" width=\"40\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"150\" y=\"50\" width=\"60\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"145\" y=\"160\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5 m</text><text x=\"262\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3 m</text><text x=\"90\" y=\"56\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1 m</text><text x=\"90\" y=\"104\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">2 m</text><text x=\"180\" y=\"45\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1,5 m</text><text x=\"180\" y=\"74\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1 m</text></svg>",
+        "alt": "Dinding 5 m kali 3 m dengan pintu selebar 1 m setinggi 2 m dan jendela 1,5 m kali 1 m"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "13,5 m²"
+        },
+        {
+          "id": "b",
+          "text": "11,5 m²"
+        },
+        {
+          "id": "c",
+          "text": "15 m²"
+        },
+        {
+          "id": "d",
+          "text": "13 m²"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Luas dinding $5 \\times 3 = 15$ m². Luas pintu $1 \\times 2 = 2$ m² dan luas jendela $1{,}5 \\times 1 = 1{,}5$ m². Bagian yang dicat $15 - 2 - 1{,}5 = 11{,}5$ m²."
+    }
+  ]
+}

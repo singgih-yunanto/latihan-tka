@@ -1,0 +1,410 @@
+{
+  "batch": "ipas-sains-08",
+  "note": "IPAS - Bumi & antariksa",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "ipas-bum-0030",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Planet terbesar di tata surya adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Saturnus"
+        },
+        {
+          "id": "b",
+          "text": "Jupiter"
+        },
+        {
+          "id": "c",
+          "text": "Mars"
+        },
+        {
+          "id": "d",
+          "text": "Bumi"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jupiter adalah planet terbesar di tata surya. Saturnus, planet bercincin yang paling jelas terlihat, berada di urutan kedua."
+    },
+    {
+      "id": "ipas-bum-0031",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Waktu yang diperlukan bumi untuk mengelilingi matahari satu kali adalah kira-kira ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24 jam"
+        },
+        {
+          "id": "b",
+          "text": "30 hari"
+        },
+        {
+          "id": "c",
+          "text": "12 jam"
+        },
+        {
+          "id": "d",
+          "text": "365 hari"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Gerak bumi mengelilingi matahari disebut revolusi dan lamanya kira-kira 365 hari atau satu tahun. Waktu 24 jam adalah lamanya satu kali rotasi."
+    },
+    {
+      "id": "ipas-bum-0032",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan peristiwa berikut menurut gerak bumi yang menyebabkannya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Pergantian empat musim di Jepang"
+        },
+        {
+          "id": "s2",
+          "text": "Lamanya satu tahun"
+        },
+        {
+          "id": "s3",
+          "text": "Terjadinya siang dan malam"
+        },
+        {
+          "id": "s4",
+          "text": "Matahari tampak terbit di timur"
+        }
+      ],
+      "categories": [
+        {
+          "id": "rotasi",
+          "label": "Rotasi"
+        },
+        {
+          "id": "revolusi",
+          "label": "Revolusi"
+        }
+      ],
+      "answer": {
+        "s1": "revolusi",
+        "s2": "revolusi",
+        "s3": "rotasi",
+        "s4": "rotasi"
+      },
+      "explanation": "Rotasi adalah perputaran bumi pada porosnya dan menyebabkan siang, malam, serta matahari tampak bergerak dari timur ke barat. Revolusi adalah gerak bumi mengelilingi matahari; bersama poros bumi yang miring, revolusi menyebabkan pergantian musim."
+    },
+    {
+      "id": "ipas-bum-0033",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut memuat data empat planet. Berdasarkan tabel, hubungan antara jarak planet dari matahari dan lama revolusinya adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 367 174\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"342.6\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"342.6\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"54.3\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Planet</text><line x1=\"96.6\" y1=\"12\" x2=\"96.6\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"161.1\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Jarak (juta km)</text><line x1=\"225.6\" y1=\"12\" x2=\"225.6\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"290.1\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Revolusi (hari)</text><text x=\"54.3\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Merkurius</text><text x=\"161.1\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">58</text><text x=\"290.1\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">88</text><line x1=\"12\" y1=\"72\" x2=\"354.6\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54.3\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Venus</text><text x=\"161.1\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">108</text><text x=\"290.1\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">225</text><line x1=\"12\" y1=\"102\" x2=\"354.6\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54.3\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Bumi</text><text x=\"161.1\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">150</text><text x=\"290.1\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">365</text><line x1=\"12\" y1=\"132\" x2=\"354.6\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54.3\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Mars</text><text x=\"161.1\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">228</text><text x=\"290.1\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">687</text></svg>",
+        "alt": "Tabel planet: Merkurius 58 juta km 88 hari, Venus 108 juta km 225 hari, Bumi 150 juta km 365 hari, Mars 228 juta km 687 hari"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "makin jauh dari matahari, makin singkat revolusinya"
+        },
+        {
+          "id": "b",
+          "text": "planet yang paling dekat mempunyai revolusi paling lama"
+        },
+        {
+          "id": "c",
+          "text": "jarak dari matahari tidak berhubungan dengan lama revolusi"
+        },
+        {
+          "id": "d",
+          "text": "makin jauh dari matahari, makin lama revolusinya"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Dari Merkurius sampai Mars, jaraknya makin jauh dan lama revolusinya makin panjang: 88, 225, 365, lalu 687 hari. Planet yang jauh menempuh lintasan lebih panjang dan bergerak lebih lambat."
+    },
+    {
+      "id": "ipas-bum-0034",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pukul 10.00 WIB, Ayah di Medan menelepon Paman di Makassar. Waktu di Makassar saat itu menunjukkan pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "09.00 WITA"
+        },
+        {
+          "id": "b",
+          "text": "12.00 WITA"
+        },
+        {
+          "id": "c",
+          "text": "11.00 WITA"
+        },
+        {
+          "id": "d",
+          "text": "10.00 WITA"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Medan berada di daerah WIB dan Makassar di daerah WITA. WITA lebih cepat satu jam daripada WIB, jadi pukul 10.00 WIB sama dengan 11.00 WITA."
+    },
+    {
+      "id": "ipas-bum-0035",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua tindakan yang dapat menjaga persediaan air tanah.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Menanam pohon di daerah perbukitan."
+        },
+        {
+          "id": "b",
+          "text": "Menutup seluruh halaman dengan semen."
+        },
+        {
+          "id": "c",
+          "text": "Membuang minyak bekas ke tanah."
+        },
+        {
+          "id": "d",
+          "text": "Membuat lubang resapan di halaman."
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "explanation": "Lubang resapan dan akar pohon membantu air hujan meresap ke dalam tanah. Halaman yang seluruhnya disemen membuat air langsung mengalir ke selokan, sedangkan minyak bekas mencemari tanah dan airnya."
+    },
+    {
+      "id": "ipas-bum-0036",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Awan tebal dan gelap membawa banyak titik air. Pada daur air, peristiwa turunnya titik-titik air itu sebagai hujan disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "infiltrasi"
+        },
+        {
+          "id": "b",
+          "text": "presipitasi"
+        },
+        {
+          "id": "c",
+          "text": "evaporasi"
+        },
+        {
+          "id": "d",
+          "text": "kondensasi"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Presipitasi adalah turunnya air dari awan ke permukaan bumi. Evaporasi adalah penguapan, kondensasi adalah pengembunan uap air menjadi awan, dan infiltrasi adalah peresapan air ke dalam tanah."
+    },
+    {
+      "id": "ipas-bum-0037",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Siswa menuangkan air yang sama banyak ke dua nampan miring. Nampan A berisi tanah yang ditumbuhi rumput, nampan B berisi tanah gundul. Air yang keluar dari nampan B lebih keruh. Percobaan itu menunjukkan bahwa tumbuhan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menahan tanah agar tidak terkikis"
+        },
+        {
+          "id": "b",
+          "text": "membuat air menjadi lebih banyak"
+        },
+        {
+          "id": "c",
+          "text": "mengubah tanah menjadi batu"
+        },
+        {
+          "id": "d",
+          "text": "mempercepat aliran air di permukaan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Air dari nampan B keruh karena membawa butiran tanah. Pada nampan A, akar dan batang rumput menahan tanah. Itulah sebabnya lereng yang gundul mudah mengalami erosi."
+    },
+    {
+      "id": "ipas-bum-0038",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bulan purnama terlihat dari bumi ketika ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "sisi yang menghadap bumi seluruhnya terang"
+        },
+        {
+          "id": "b",
+          "text": "bumi menutupi seluruh permukaan bulan"
+        },
+        {
+          "id": "c",
+          "text": "bulan menghasilkan cahaya paling terang"
+        },
+        {
+          "id": "d",
+          "text": "bulan berada di antara bumi dan matahari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bulan tidak menghasilkan cahaya, tetapi memantulkan cahaya matahari. Saat purnama, sisi yang menghadap bumi terkena cahaya seluruhnya. Jika bulan berada di antara bumi dan matahari, yang terjadi adalah bulan baru."
+    },
+    {
+      "id": "ipas-bum-0039",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Lapisan gas yang menyelimuti bumi disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hidrosfer"
+        },
+        {
+          "id": "b",
+          "text": "litosfer"
+        },
+        {
+          "id": "c",
+          "text": "atmosfer"
+        },
+        {
+          "id": "d",
+          "text": "biosfer"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Atmosfer adalah lapisan udara yang menyelimuti bumi. Litosfer adalah lapisan batuan, hidrosfer adalah lapisan air, dan biosfer adalah tempat hidup makhluk hidup."
+    },
+    {
+      "id": "ipas-bum-0040",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Suhu malam hari di bulan dapat turun jauh di bawah suhu malam hari di bumi. Penyebab utama perbedaan itu adalah bulan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hampir tidak mempunyai atmosfer yang menahan panas"
+        },
+        {
+          "id": "b",
+          "text": "letaknya jauh lebih dekat ke matahari"
+        },
+        {
+          "id": "c",
+          "text": "seluruh permukaannya tertutup lapisan es"
+        },
+        {
+          "id": "d",
+          "text": "tidak pernah terkena cahaya matahari"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Atmosfer bumi seperti selimut yang menahan sebagian panas pada malam hari. Bulan hampir tidak mempunyai atmosfer, jadi panasnya cepat lepas. Pada siang hari, bulan tetap terkena cahaya matahari."
+    },
+    {
+      "id": "ipas-bum-0041",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Warga yang tinggal di lereng gunung berapi mendapat pengumuman bahwa status gunung naik menjadi Awas. Tindakan yang paling tepat adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "segera mengungsi sesuai arahan petugas"
+        },
+        {
+          "id": "b",
+          "text": "menonton letusan dari jarak dekat"
+        },
+        {
+          "id": "c",
+          "text": "tetap bekerja di ladang di lereng"
+        },
+        {
+          "id": "d",
+          "text": "menunggu sampai lava mencapai desa"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Awas adalah tingkat bahaya tertinggi pada status gunung api, artinya letusan dapat segera terjadi atau sedang berlangsung. Warga harus mengikuti arahan petugas untuk mengungsi demi keselamatan."
+    },
+    {
+      "id": "ipas-bum-0042",
+      "subject": "ipas",
+      "domain": "bumi_antariksa",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua peristiwa alam yang disebabkan oleh tenaga dari dalam bumi.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Angin puting beliung"
+        },
+        {
+          "id": "b",
+          "text": "Banjir karena hujan lebat"
+        },
+        {
+          "id": "c",
+          "text": "Gempa tektonik"
+        },
+        {
+          "id": "d",
+          "text": "Letusan gunung berapi"
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Gempa tektonik terjadi karena pergeseran lempeng, dan gunung meletus karena dorongan magma. Keduanya berasal dari dalam bumi. Puting beliung dan banjir berkaitan dengan cuaca."
+    }
+  ]
+}

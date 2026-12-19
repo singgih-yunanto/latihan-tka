@@ -1,0 +1,982 @@
+{
+  "batch": "ipas-sains-06",
+  "note": "IPAS - Makhluk hidup & ekosistem; tubuh manusia & kesehatan",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "ipas-mhl-0030",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bagian bunga yang menghasilkan serbuk sari adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "putik"
+        },
+        {
+          "id": "b",
+          "text": "benang sari"
+        },
+        {
+          "id": "c",
+          "text": "kelopak"
+        },
+        {
+          "id": "d",
+          "text": "mahkota"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Serbuk sari dihasilkan oleh kepala sari pada benang sari, yaitu alat kelamin jantan bunga. Putik adalah alat kelamin betina, sedangkan mahkota yang berwarna cerah berguna menarik serangga."
+    },
+    {
+      "id": "ipas-mhl-0031",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Bunga jagung tidak berwarna cerah dan tidak berbau harum, tetapi serbuk sarinya sangat banyak dan ringan. Penyerbukan bunga jagung paling mungkin dibantu oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kupu-kupu"
+        },
+        {
+          "id": "b",
+          "text": "lebah"
+        },
+        {
+          "id": "c",
+          "text": "burung"
+        },
+        {
+          "id": "d",
+          "text": "angin"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Serbuk sari yang ringan dan banyak mudah terbawa angin. Bunga yang dibantu hewan biasanya berwarna cerah, harum, atau mempunyai nektar agar hewan tertarik datang."
+    },
+    {
+      "id": "ipas-mhl-0032",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan hewan berikut menurut jenis makanannya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Harimau"
+        },
+        {
+          "id": "s2",
+          "text": "Kelinci"
+        },
+        {
+          "id": "s3",
+          "text": "Kambing"
+        },
+        {
+          "id": "s4",
+          "text": "Ayam"
+        }
+      ],
+      "categories": [
+        {
+          "id": "herbivora",
+          "label": "Herbivora"
+        },
+        {
+          "id": "karnivora",
+          "label": "Karnivora"
+        },
+        {
+          "id": "omnivora",
+          "label": "Omnivora"
+        }
+      ],
+      "answer": {
+        "s1": "karnivora",
+        "s2": "herbivora",
+        "s3": "herbivora",
+        "s4": "omnivora"
+      },
+      "explanation": "Herbivora memakan tumbuhan, misalnya kambing dan kelinci. Karnivora memakan daging, misalnya harimau. Omnivora memakan tumbuhan dan hewan; ayam memakan biji-bijian dan juga cacing."
+    },
+    {
+      "id": "ipas-mhl-0033",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua hewan yang mengalami metamorfosis sempurna.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Lalat"
+        },
+        {
+          "id": "b",
+          "text": "Kecoak"
+        },
+        {
+          "id": "c",
+          "text": "Belalang"
+        },
+        {
+          "id": "d",
+          "text": "Kupu-kupu"
+        },
+        {
+          "id": "e",
+          "text": "Nyamuk"
+        }
+      ],
+      "answer": [
+        "a",
+        "d",
+        "e"
+      ],
+      "explanation": "Metamorfosis sempurna melewati empat tahap: telur, larva, pupa, dan dewasa. Kupu-kupu, nyamuk, dan lalat mempunyai tahap pupa. Belalang dan kecoak mengalami metamorfosis tidak sempurna: telur, nimfa, lalu dewasa."
+    },
+    {
+      "id": "ipas-mhl-0034",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Andi meneliti pertumbuhan kacang hijau. Pot A disiram air setiap hari dan diletakkan di tempat terang. Pot B disiram air setiap hari dan diletakkan di dalam kardus tertutup. Hal yang sedang diteliti Andi adalah pengaruh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "air terhadap pertumbuhan"
+        },
+        {
+          "id": "b",
+          "text": "jenis biji terhadap pertumbuhan"
+        },
+        {
+          "id": "c",
+          "text": "cahaya terhadap pertumbuhan"
+        },
+        {
+          "id": "d",
+          "text": "jenis tanah terhadap pertumbuhan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Dalam percobaan yang adil, hanya satu hal yang dibuat berbeda. Kedua pot disiram sama banyak, sedangkan yang berbeda hanyalah cahayanya. Jadi, Andi meneliti pengaruh cahaya."
+    },
+    {
+      "id": "ipas-mhl-0035",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut menunjukkan hasil pengamatan jumlah katak, belalang, dan padi yang rusak di suatu sawah. Simpulan yang paling sesuai dengan data tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 304 144\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"279.2\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"279.2\" height=\"120\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"39.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Bulan</text><line x1=\"67\" y1=\"12\" x2=\"67\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"94.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Katak</text><line x1=\"122\" y1=\"12\" x2=\"122\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"160.6\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Belalang</text><line x1=\"199.2\" y1=\"12\" x2=\"199.2\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"245.2\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Padi rusak</text><text x=\"39.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"94.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">60</text><text x=\"160.6\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">100</text><text x=\"245.2\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5%</text><line x1=\"12\" y1=\"72\" x2=\"291.2\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"39.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2</text><text x=\"94.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">35</text><text x=\"160.6\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">230</text><text x=\"245.2\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">14%</text><line x1=\"12\" y1=\"102\" x2=\"291.2\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"39.5\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"94.5\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"160.6\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">420</text><text x=\"245.2\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30%</text></svg>",
+        "alt": "Tabel pengamatan sawah: bulan 1 katak 60, belalang 100, padi rusak 5 persen; bulan 2 katak 35, belalang 230, padi rusak 14 persen; bulan 3 katak 15, belalang 420, padi rusak 30 persen"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "ketika katak berkurang, belalang ikut berkurang"
+        },
+        {
+          "id": "b",
+          "text": "jumlah belalang tidak berhubungan dengan kerusakan padi"
+        },
+        {
+          "id": "c",
+          "text": "padi yang rusak menyebabkan jumlah katak bertambah"
+        },
+        {
+          "id": "d",
+          "text": "ketika katak berkurang, belalang dan kerusakan padi bertambah"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Dari bulan ke bulan, katak berkurang dari 60 menjadi 15, sedangkan belalang naik dari 100 menjadi 420 dan padi rusak naik dari 5% menjadi 30%. Katak memakan belalang, jadi berkurangnya katak membuat belalang lebih leluasa memakan padi."
+    },
+    {
+      "id": "ipas-mhl-0036",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan jaring-jaring makanan berikut. Hewan yang berperan sebagai konsumen tingkat pertama adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 195\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"22\" y=\"151\" width=\"76\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"170\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Rumput</text><rect x=\"22\" y=\"81\" width=\"76\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Belalang</text><rect x=\"142\" y=\"81\" width=\"76\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"180\" y=\"100\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Tikus</text><rect x=\"22\" y=\"16\" width=\"76\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"35\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Katak</text><rect x=\"202\" y=\"16\" width=\"76\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"240\" y=\"35\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Ular</text><line x1=\"60\" y1=\"151\" x2=\"60\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,109 56.5,116.2 63.5,116.2\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"98\" y1=\"155\" x2=\"156.8\" y2=\"111.4\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160,109 152.1,110.5 156.3,116.1\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"60\" y1=\"81\" x2=\"60\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,44 56.5,51.2 63.5,51.2\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"81\" x2=\"227.1\" y2=\"46.7\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"230,44 222.3,46.3 227.1,51.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"98\" y1=\"30\" x2=\"198\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"202,30 194.8,26.5 194.8,33.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>",
+        "alt": "Jaring-jaring makanan: rumput dimakan belalang dan tikus, belalang dimakan katak, tikus dimakan ular, katak dimakan ular"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "tikus dan ular"
+        },
+        {
+          "id": "b",
+          "text": "belalang dan tikus"
+        },
+        {
+          "id": "c",
+          "text": "katak dan ular"
+        },
+        {
+          "id": "d",
+          "text": "rumput dan belalang"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Konsumen tingkat pertama memakan produsen secara langsung. Pada gambar, rumput adalah produsen dan dimakan oleh belalang serta tikus. Katak memakan belalang, dan ular memakan tikus atau katak."
+    },
+    {
+      "id": "ipas-mhl-0037",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Orang utan terancam punah. Pilihlah semua tindakan yang tepat untuk melindunginya.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Menjaga hutan tempat orang utan hidup."
+        },
+        {
+          "id": "b",
+          "text": "Melarang perburuan dan perdagangan orang utan."
+        },
+        {
+          "id": "c",
+          "text": "Memelihara orang utan di rumah agar aman."
+        },
+        {
+          "id": "d",
+          "text": "Memindahkan semua orang utan ke kota."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "explanation": "Orang utan memerlukan hutan untuk mencari makan dan bersarang, dan perburuan mengurangi jumlahnya. Memelihara hewan yang dilindungi di rumah melanggar hukum dan membuatnya tidak dapat hidup secara alami."
+    },
+    {
+      "id": "ipas-mhl-0038",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Bebek mempunyai selaput di antara jari-jari kakinya. Selaput itu berguna untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mendayung saat berenang"
+        },
+        {
+          "id": "b",
+          "text": "menggali tanah yang keras"
+        },
+        {
+          "id": "c",
+          "text": "memanjat batang pohon"
+        },
+        {
+          "id": "d",
+          "text": "mencengkeram mangsa"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Selaput membuat telapak kaki bebek lebar seperti dayung sehingga ia mudah berenang. Kaki untuk mencengkeram mangsa berkuku tajam, misalnya kaki elang."
+    },
+    {
+      "id": "ipas-mhl-0039",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pada proses fotosintesis, gas yang dilepaskan tumbuhan ke udara adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "nitrogen"
+        },
+        {
+          "id": "b",
+          "text": "karbon dioksida"
+        },
+        {
+          "id": "c",
+          "text": "oksigen"
+        },
+        {
+          "id": "d",
+          "text": "uap bensin"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Fotosintesis memakai air dan karbon dioksida dengan bantuan cahaya, lalu menghasilkan zat makanan dan oksigen. Oksigen inilah yang kita hirup untuk bernapas."
+    },
+    {
+      "id": "ipas-mhl-0040",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Petani memperbanyak tanaman dengan berbagai cara. Tentukan apakah setiap cara berikut termasuk perkembangbiakan **alami** atau **buatan**.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Tunas pisang yang tumbuh di samping induknya"
+        },
+        {
+          "id": "s2",
+          "text": "Menempelkan mata tunas mawar pada batang mawar lain"
+        },
+        {
+          "id": "s3",
+          "text": "Umbi lapis bawang merah yang bertunas"
+        },
+        {
+          "id": "s4",
+          "text": "Mencangkok dahan pohon jambu"
+        }
+      ],
+      "categories": [
+        {
+          "id": "alami",
+          "label": "Alami"
+        },
+        {
+          "id": "buatan",
+          "label": "Buatan"
+        }
+      ],
+      "answer": {
+        "s1": "alami",
+        "s2": "buatan",
+        "s3": "alami",
+        "s4": "buatan"
+      },
+      "explanation": "Tunas pisang dan umbi lapis bawang tumbuh sendiri tanpa bantuan manusia. Mencangkok dan menempel (okulasi) memerlukan campur tangan manusia, jadi termasuk buatan."
+    },
+    {
+      "id": "ipas-mhl-0041",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Teratai hidup di kolam dan mempunyai daun yang lebar serta tipis. Bentuk daun seperti itu membantu teratai untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mempercepat penguapan air"
+        },
+        {
+          "id": "b",
+          "text": "menyimpan cadangan air"
+        },
+        {
+          "id": "c",
+          "text": "mengurangi penguapan air"
+        },
+        {
+          "id": "d",
+          "text": "menangkap serangga kecil"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Teratai hidup di tempat yang banyak air, jadi kelebihan air harus dikeluarkan. Daun yang lebar mempercepat penguapan. Tumbuhan di tempat kering, seperti kaktus, justru harus mengurangi penguapan."
+    },
+    {
+      "id": "ipas-mhl-0042",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Di sebuah pulau kecil, ular dimasukkan untuk membasmi tikus. Beberapa tahun kemudian, burung yang bersarang di tanah ikut berkurang drastis. Penjelasan yang paling masuk akal adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "burung dan ular berebut biji-bijian"
+        },
+        {
+          "id": "b",
+          "text": "burung berubah menjadi pemakan tikus"
+        },
+        {
+          "id": "c",
+          "text": "ular juga memakan telur dan anak burung"
+        },
+        {
+          "id": "d",
+          "text": "tikus yang berkurang membuat burung kelaparan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Ular tidak hanya memakan tikus. Burung yang bersarang di tanah tidak terbiasa menghadapi ular, sehingga telur dan anaknya mudah dimangsa. Contoh ini menunjukkan bahwa memasukkan hewan baru dapat mengganggu keseimbangan ekosistem."
+    },
+    {
+      "id": "ipas-mhl-0043",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Makhluk hidup yang dapat membuat makanannya sendiri disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pengurai"
+        },
+        {
+          "id": "b",
+          "text": "produsen"
+        },
+        {
+          "id": "c",
+          "text": "konsumen"
+        },
+        {
+          "id": "d",
+          "text": "pemangsa"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Produsen, yaitu tumbuhan hijau, membuat makanan melalui fotosintesis. Konsumen memperoleh makanan dengan memakan makhluk hidup lain, sedangkan pengurai menguraikan sisa makhluk hidup."
+    },
+    {
+      "id": "ipas-mhl-0044",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Sebuah kolam berisi ikan, tanaman air, siput, air, batu, dan cahaya matahari. Pilihlah semua yang termasuk komponen tak hidup (abiotik) di kolam tersebut.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Air"
+        },
+        {
+          "id": "b",
+          "text": "Siput"
+        },
+        {
+          "id": "c",
+          "text": "Batu"
+        },
+        {
+          "id": "d",
+          "text": "Tanaman air"
+        },
+        {
+          "id": "e",
+          "text": "Cahaya matahari"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "e"
+      ],
+      "explanation": "Komponen abiotik adalah bagian ekosistem yang tidak hidup, seperti air, batu, dan cahaya matahari. Ikan, siput, dan tanaman air adalah komponen hidup (biotik)."
+    },
+    {
+      "id": "ipas-mhl-0045",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Anggrek menempel pada batang pohon mangga tanpa mengambil makanan dari pohon itu. Anggrek mendapat cahaya, sedangkan pohon mangga tidak dirugikan. Hubungan keduanya disebut simbiosis ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "parasitisme"
+        },
+        {
+          "id": "b",
+          "text": "komensalisme"
+        },
+        {
+          "id": "c",
+          "text": "mutualisme"
+        },
+        {
+          "id": "d",
+          "text": "persaingan"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pada komensalisme, satu pihak untung dan pihak lain tidak untung maupun rugi. Jika benalu yang menempel, pohon dirugikan karena makanannya diambil, sehingga disebut parasitisme."
+    },
+    {
+      "id": "ipas-mhl-0046",
+      "subject": "ipas",
+      "domain": "makhluk_hidup",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Siswa menaruh 10 kutu kayu di kotak yang separuhnya lembap dan separuhnya kering. Setelah 15 menit, 9 kutu berada di bagian lembap. Percobaan diulang tiga kali dan hasilnya hampir sama. Percobaan perlu diulang agar ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "waktunya menjadi lebih singkat"
+        },
+        {
+          "id": "b",
+          "text": "kotaknya menjadi lebih lembap"
+        },
+        {
+          "id": "c",
+          "text": "hasilnya lebih dapat dipercaya"
+        },
+        {
+          "id": "d",
+          "text": "kutu kayu menjadi terbiasa"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Hasil satu kali percobaan bisa saja kebetulan. Jika diulang dan hasilnya tetap sama, kita lebih yakin bahwa kutu kayu memang lebih menyukai tempat lembap."
+    },
+    {
+      "id": "ipas-tub-0030",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Urutan jalannya udara ketika kita menarik napas adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hidung, paru-paru, tenggorokan, batang tenggorokan"
+        },
+        {
+          "id": "b",
+          "text": "mulut, kerongkongan, lambung, paru-paru"
+        },
+        {
+          "id": "c",
+          "text": "hidung, tenggorokan, batang tenggorokan, paru-paru"
+        },
+        {
+          "id": "d",
+          "text": "hidung, kerongkongan, batang tenggorokan, paru-paru"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Udara masuk melalui hidung, melewati tenggorokan dan batang tenggorokan (trakea), lalu sampai ke paru-paru. Kerongkongan dan lambung adalah bagian dari saluran makanan, bukan saluran udara."
+    },
+    {
+      "id": "ipas-tub-0031",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "pemahaman_konsep",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Pencernaan makanan secara kimiawi di dalam mulut dibantu oleh ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "gusi"
+        },
+        {
+          "id": "b",
+          "text": "tulang rahang"
+        },
+        {
+          "id": "c",
+          "text": "gigi seri"
+        },
+        {
+          "id": "d",
+          "text": "air liur"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Air liur mengandung enzim yang mulai mengubah zat tepung menjadi gula. Gigi memotong dan menggiling makanan, dan itu termasuk pencernaan mekanis."
+    },
+    {
+      "id": "ipas-tub-0032",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Nasi yang dikunyah lama tanpa ditelan terasa sedikit manis. Hal itu terjadi karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lidah mengeluarkan gula ketika kita mengunyah"
+        },
+        {
+          "id": "b",
+          "text": "enzim pada air liur mengubah tepung menjadi gula"
+        },
+        {
+          "id": "c",
+          "text": "gigi geraham menghancurkan butiran gula di nasi"
+        },
+        {
+          "id": "d",
+          "text": "nasi yang hangat selalu mengandung banyak gula"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Air liur mengandung enzim amilase yang mengubah tepung dalam nasi menjadi gula sederhana. Makin lama dikunyah, makin banyak gula yang terbentuk sehingga terasa manis."
+    },
+    {
+      "id": "ipas-tub-0033",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Kelompokkan sendi berikut menurut arah geraknya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Sendi lutut"
+        },
+        {
+          "id": "s2",
+          "text": "Sendi bahu"
+        },
+        {
+          "id": "s3",
+          "text": "Sendi pangkal paha"
+        },
+        {
+          "id": "s4",
+          "text": "Sendi siku"
+        }
+      ],
+      "categories": [
+        {
+          "id": "sendi_engsel",
+          "label": "Sendi engsel"
+        },
+        {
+          "id": "sendi_peluru",
+          "label": "Sendi peluru"
+        }
+      ],
+      "answer": {
+        "s1": "sendi_engsel",
+        "s2": "sendi_peluru",
+        "s3": "sendi_peluru",
+        "s4": "sendi_engsel"
+      },
+      "explanation": "Sendi engsel hanya bergerak satu arah seperti engsel pintu, misalnya siku dan lutut. Sendi peluru bergerak ke segala arah, misalnya bahu dan pangkal paha."
+    },
+    {
+      "id": "ipas-tub-0034",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Grafik berikut menunjukkan denyut nadi Roni sebelum, selama, dan setelah berlari. Roni berhenti berlari pada menit ke-4. Simpulan yang tepat dari grafik tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 372 208\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"186\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Denyut Nadi Roni (menit ke-)</text><line x1=\"48\" y1=\"180\" x2=\"362\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"184\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"154\" x2=\"362\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"158\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"128\" x2=\"362\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"132\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">100</text><line x1=\"48\" y1=\"102\" x2=\"362\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"106\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">120</text><line x1=\"48\" y1=\"76\" x2=\"362\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">140</text><line x1=\"48\" y1=\"50\" x2=\"362\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"54\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">160</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">denyut</text><line x1=\"48\" y1=\"46\" x2=\"48\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"180\" x2=\"364\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"74,160.5 126,102 178,76 230,115 282,141 334,160.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"160.5\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"74\" y=\"151.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">75</text><text x=\"74\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">0</text><circle cx=\"126\" cy=\"102\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"126\" y=\"93\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120</text><text x=\"126\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><circle cx=\"178\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">140</text><text x=\"178\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><circle cx=\"230\" cy=\"115\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"230\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">110</text><text x=\"230\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><circle cx=\"282\" cy=\"141\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"282\" y=\"132\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">90</text><text x=\"282\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><circle cx=\"334\" cy=\"160.5\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"334\" y=\"151.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">75</text><text x=\"334\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text></svg>",
+        "alt": "Diagram garis denyut nadi per menit: menit 0 75, menit 2 120, menit 4 140, menit 6 110, menit 8 90, menit 10 75; berlari sampai menit ke-4"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "setelah berhenti berlari, denyut nadi kembali normal secara bertahap"
+        },
+        {
+          "id": "b",
+          "text": "berlari membuat denyut nadi Roni makin lambat"
+        },
+        {
+          "id": "c",
+          "text": "denyut nadi langsung normal begitu Roni berhenti berlari"
+        },
+        {
+          "id": "d",
+          "text": "denyut nadi Roni paling tinggi pada menit ke-0"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Roni berlari sampai menit ke-4, dengan denyut tertinggi 140. Sesudah itu denyutnya turun menjadi 110, lalu 90, dan akhirnya 75. Penurunannya bertahap, tidak langsung kembali ke semula."
+    },
+    {
+      "id": "ipas-tub-0035",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua kebiasaan yang menjaga kesehatan paru-paru.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tidur di kamar tanpa ventilasi."
+        },
+        {
+          "id": "b",
+          "text": "Memakai masker saat berada di tempat berdebu."
+        },
+        {
+          "id": "c",
+          "text": "Membakar sampah plastik di halaman."
+        },
+        {
+          "id": "d",
+          "text": "Berolahraga di tempat yang udaranya bersih."
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "explanation": "Udara bersih baik untuk paru-paru, dan masker menahan debu. Asap pembakaran plastik mengandung zat beracun, sedangkan kamar tanpa ventilasi membuat udara segar tidak dapat masuk."
+    },
+    {
+      "id": "ipas-tub-0036",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Ketika membungkuk terlalu lama saat membaca, tulang punggung dapat melengkung ke belakang. Kelainan tulang seperti ini disebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kifosis"
+        },
+        {
+          "id": "b",
+          "text": "lordosis"
+        },
+        {
+          "id": "c",
+          "text": "rakitis"
+        },
+        {
+          "id": "d",
+          "text": "skoliosis"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kifosis adalah tulang punggung yang melengkung ke belakang sehingga tampak bungkuk. Lordosis melengkung ke depan di daerah pinggang, skoliosis melengkung ke samping, sedangkan rakitis terjadi karena kekurangan vitamin D."
+    },
+    {
+      "id": "ipas-tub-0037",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "pemahaman_konsep",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Pembuluh darah yang membawa darah kaya oksigen dari jantung ke seluruh tubuh adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kapiler paru-paru"
+        },
+        {
+          "id": "b",
+          "text": "vena"
+        },
+        {
+          "id": "c",
+          "text": "saluran ginjal"
+        },
+        {
+          "id": "d",
+          "text": "arteri"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Arteri (pembuluh nadi) membawa darah keluar dari jantung. Vena (pembuluh balik) membawa darah kembali ke jantung. Denyut yang terasa di pergelangan tangan berasal dari arteri."
+    },
+    {
+      "id": "ipas-tub-0038",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Vitamin C membantu menjaga kesehatan gusi. Kelompok makanan yang paling banyak mengandung vitamin C adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "jeruk, jambu biji, dan tomat"
+        },
+        {
+          "id": "b",
+          "text": "mentega, santan, dan minyak"
+        },
+        {
+          "id": "c",
+          "text": "nasi, roti, dan singkong"
+        },
+        {
+          "id": "d",
+          "text": "tempe, telur, dan ikan"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Buah-buahan segar seperti jeruk dan jambu biji kaya vitamin C. Nasi dan roti adalah sumber karbohidrat, tempe dan telur sumber protein, sedangkan mentega dan santan sumber lemak."
+    },
+    {
+      "id": "ipas-tub-0039",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penalaran_inkuiri",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tabel berikut memuat kandungan gula dalam satu kemasan minuman. Anak dianjurkan mengonsumsi gula tambahan tidak lebih dari 25 gram sehari. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 231 174\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"206.2\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"206.2\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"65.4\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Minuman</text><line x1=\"118.8\" y1=\"12\" x2=\"118.8\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"168.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Gula (gram)</text><text x=\"65.4\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Teh manis</text><text x=\"168.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30</text><line x1=\"12\" y1=\"72\" x2=\"218.2\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"65.4\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Susu cokelat</text><text x=\"168.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">18</text><line x1=\"12\" y1=\"102\" x2=\"218.2\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"65.4\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Sari buah</text><text x=\"168.5\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">22</text><line x1=\"12\" y1=\"132\" x2=\"218.2\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"65.4\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Air putih</text><text x=\"168.5\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">0</text></svg>",
+        "alt": "Tabel gula per kemasan: teh manis 30 gram, susu cokelat 18 gram, sari buah 22 gram, air putih 0 gram"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Satu kemasan teh manis sudah melebihi anjuran sehari."
+        },
+        {
+          "id": "s2",
+          "text": "Air putih adalah pilihan yang tidak menambah gula."
+        },
+        {
+          "id": "s3",
+          "text": "Dua kemasan susu cokelat masih di bawah anjuran sehari."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Teh manis mengandung 30 gram, lebih dari 25 gram. Dua kemasan susu cokelat mengandung 2 × 18 = 36 gram, jadi sudah melebihi anjuran. Air putih tidak mengandung gula."
+    },
+    {
+      "id": "ipas-tub-0040",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Kulit berkeringat ketika udara panas. Manfaat keluarnya keringat bagi tubuh adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menambah cadangan air di tubuh"
+        },
+        {
+          "id": "b",
+          "text": "membantu mendinginkan tubuh"
+        },
+        {
+          "id": "c",
+          "text": "mengurangi kebutuhan minum"
+        },
+        {
+          "id": "d",
+          "text": "membuat kulit kedap air"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Ketika keringat menguap dari kulit, panas tubuh ikut terbawa sehingga suhu tubuh terjaga. Karena air keluar dari tubuh, kita justru harus minum lebih banyak."
+    },
+    {
+      "id": "ipas-tub-0041",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Saat memasuki masa pubertas, Sinta merasa mudah tersinggung dan suasana hatinya cepat berubah. Sikap yang paling tepat bagi Sinta adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menjauhi semua teman sampai perasaannya membaik"
+        },
+        {
+          "id": "b",
+          "text": "menganggap dirinya sakit dan tidak mau bersekolah"
+        },
+        {
+          "id": "c",
+          "text": "memarahi adiknya supaya perasaannya menjadi lega"
+        },
+        {
+          "id": "d",
+          "text": "menceritakan perasaannya kepada orang tua atau guru"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Perubahan hormon pada masa pubertas membuat perasaan mudah berubah, dan itu wajar. Berbagi cerita dengan orang dewasa yang dipercaya membantu Sinta memahami perubahan tersebut."
+    },
+    {
+      "id": "ipas-tub-0042",
+      "subject": "ipas",
+      "domain": "tubuh_manusia",
+      "competency": "penerapan",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Demam berdarah ditularkan oleh nyamuk yang bertelur di air bersih yang tergenang. Pilihlah semua tindakan yang tepat untuk mencegahnya.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mengubur barang bekas yang dapat menampung air."
+        },
+        {
+          "id": "b",
+          "text": "Menguras bak mandi secara teratur."
+        },
+        {
+          "id": "c",
+          "text": "Membiarkan ban bekas terbuka di halaman."
+        },
+        {
+          "id": "d",
+          "text": "Menutup rapat tempat penyimpanan air."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Nyamuk *Aedes aegypti* berkembang biak di genangan air bersih. Menguras, menutup, dan mengubur menghilangkan tempat bertelurnya. Ban bekas yang terbuka justru menampung air hujan."
+    }
+  ]
+}

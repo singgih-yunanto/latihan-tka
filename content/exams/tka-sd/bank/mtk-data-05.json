@@ -1,0 +1,900 @@
+{
+  "batch": "mtk-data-05",
+  "note": "Matematika - Data & Peluang: charts, mean/median/mode, pictograms, simple probability",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-dat-0060",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Diagram batang berikut menunjukkan banyak es krim yang terjual di kantin. Es krim yang terjual sebanyak 35 buah adalah rasa ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 324 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"161.6\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Es Krim Terjual</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"150\" x2=\"313.2\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"154\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"124\" x2=\"313.2\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"128\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"98\" x2=\"313.2\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"102\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"72\" x2=\"313.2\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"76\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"46\" x2=\"313.2\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">50</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"315.2\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"66.4\" y=\"59\" width=\"28\" height=\"117\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"80.4\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Cokelat</text><rect x=\"131.2\" y=\"124\" width=\"28\" height=\"52\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"145.2\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Vanila</text><rect x=\"196\" y=\"98\" width=\"28\" height=\"78\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"210\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Stroberi</text><rect x=\"260.8\" y=\"85\" width=\"28\" height=\"91\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"274.8\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Mangga</text></svg>",
+        "alt": "Diagram batang es krim terjual: cokelat 45, vanila 20, stroberi 30, mangga 35"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "mangga"
+        },
+        {
+          "id": "b",
+          "text": "stroberi"
+        },
+        {
+          "id": "c",
+          "text": "vanila"
+        },
+        {
+          "id": "d",
+          "text": "cokelat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Carilah batang yang puncaknya berada di $35$, yaitu di tengah antara garis $30$ dan $40$. Batang itu adalah rasa mangga."
+    },
+    {
+      "id": "mtk-dat-0061",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jumlah seluruh buku yang disumbangkan lima kelas pada diagram batang berikut adalah 150 buku. Banyak buku yang disumbangkan kelas 5 adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 355 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"177.5\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Sumbangan Buku</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"143.5\" x2=\"345\" y2=\"143.5\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"147.5\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"111\" x2=\"345\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"115\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"78.5\" x2=\"345\" y2=\"78.5\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"82.5\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"46\" x2=\"345\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"347\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"63.1\" y=\"72\" width=\"28\" height=\"104\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"77.1\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">32</text><text x=\"77.1\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kelas 2</text><rect x=\"121.3\" y=\"85\" width=\"28\" height=\"91\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"135.3\" y=\"80\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">28</text><text x=\"135.3\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kelas 3</text><rect x=\"179.5\" y=\"94.8\" width=\"28\" height=\"81.3\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"193.5\" y=\"89.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">25</text><text x=\"193.5\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kelas 4</text><text x=\"251.7\" y=\"168\" font-size=\"16\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"251.7\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kelas 5</text><rect x=\"295.9\" y=\"78.5\" width=\"28\" height=\"97.5\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"309.9\" y=\"73.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"309.9\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kelas 6</text></svg>",
+        "alt": "Diagram batang sumbangan buku: kelas 2 sebanyak 32, kelas 3 sebanyak 28, kelas 4 sebanyak 25, kelas 5 belum diketahui, kelas 6 sebanyak 30"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "35 buku"
+        },
+        {
+          "id": "b",
+          "text": "30 buku"
+        },
+        {
+          "id": "c",
+          "text": "45 buku"
+        },
+        {
+          "id": "d",
+          "text": "115 buku"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Jumlah buku empat kelas lainnya $= 32 + 28 + 25 + 30 = 115$. Buku kelas 5 $= 150 - 115 = 35$ buku."
+    },
+    {
+      "id": "mtk-dat-0062",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Diagram garis berikut menunjukkan banyak pengunjung sebuah museum. Rata-rata banyak pengunjung per hari adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 208\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"160\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Pengunjung Museum</text><line x1=\"48\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"184\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"154\" x2=\"310\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"158\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"128\" x2=\"310\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"132\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"102\" x2=\"310\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"106\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"76\" x2=\"310\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"80\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"54\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">50</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">orang</text><line x1=\"48\" y1=\"46\" x2=\"48\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"180\" x2=\"312\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"74,117.6 126,102 178,133.2 230,86.4 282,70.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"117.6\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"74\" y=\"108.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">24</text><text x=\"74\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Sen</text><circle cx=\"126\" cy=\"102\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"126\" y=\"93\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"126\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Sel</text><circle cx=\"178\" cy=\"133.2\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"124.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"178\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Rab</text><circle cx=\"230\" cy=\"86.4\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"230\" y=\"77.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">36</text><text x=\"230\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kam</text><circle cx=\"282\" cy=\"70.8\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"282\" y=\"61.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">42</text><text x=\"282\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Jum</text></svg>",
+        "alt": "Diagram garis pengunjung museum: Senin 24, Selasa 30, Rabu 18, Kamis 36, Jumat 42"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "24 orang"
+        },
+        {
+          "id": "b",
+          "text": "150 orang"
+        },
+        {
+          "id": "c",
+          "text": "30 orang"
+        },
+        {
+          "id": "d",
+          "text": "36 orang"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Jumlah pengunjung $= 24 + 30 + 18 + 36 + 42 = 150$ orang. Rata-ratanya $150 : 5 = 30$ orang per hari. Bilangan $150$ adalah jumlahnya, belum dibagi banyak hari."
+    },
+    {
+      "id": "mtk-dat-0063",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Diagram garis berikut menunjukkan tinggi kecambah yang diukur setiap dua hari. Pilihlah semua pernyataan yang benar.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 208\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"160\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Tinggi Kecambah (hari ke-)</text><line x1=\"48\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"184\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"161.4\" x2=\"310\" y2=\"161.4\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"165.4\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">2</text><line x1=\"48\" y1=\"142.9\" x2=\"310\" y2=\"142.9\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"146.9\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"48\" y1=\"124.3\" x2=\"310\" y2=\"124.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"128.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">6</text><line x1=\"48\" y1=\"105.7\" x2=\"310\" y2=\"105.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"109.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">8</text><line x1=\"48\" y1=\"87.1\" x2=\"310\" y2=\"87.1\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"91.1\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"68.6\" x2=\"310\" y2=\"68.6\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"72.6\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">12</text><line x1=\"48\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"54\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">14</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">cm</text><line x1=\"48\" y1=\"46\" x2=\"48\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"180\" x2=\"312\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"74,170.7 126,152.1 178,115 230,87.1 282,68.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"170.7\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"74\" y=\"161.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"74\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">2</text><circle cx=\"126\" cy=\"152.1\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"126\" y=\"143.1\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"126\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><circle cx=\"178\" cy=\"115\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"178\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">6</text><circle cx=\"230\" cy=\"87.1\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"230\" y=\"78.1\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"230\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8</text><circle cx=\"282\" cy=\"68.6\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"282\" y=\"59.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"282\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10</text></svg>",
+        "alt": "Diagram garis tinggi kecambah: hari ke-2 1 cm, hari ke-4 3 cm, hari ke-6 7 cm, hari ke-8 10 cm, hari ke-10 12 cm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pertambahan tinggi terbesar terjadi dari hari ke-4 ke hari ke-6."
+        },
+        {
+          "id": "b",
+          "text": "Pada hari ke-10, tinggi kecambah dua kali tinggi pada hari ke-6."
+        },
+        {
+          "id": "c",
+          "text": "Tinggi kecambah pada hari ke-6 adalah 7 cm."
+        },
+        {
+          "id": "d",
+          "text": "Tinggi kecambah bertambah sama banyak setiap dua hari."
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "explanation": "Pertambahannya: $1 \\to 3$ ($2$ cm), $3 \\to 7$ ($4$ cm), $7 \\to 10$ ($3$ cm), $10 \\to 12$ ($2$ cm). Jadi, pertambahan terbesar dari hari ke-4 ke hari ke-6, dan tidak selalu sama. Tinggi hari ke-10 adalah $12$ cm, sedangkan dua kali tinggi hari ke-6 adalah $14$ cm."
+    },
+    {
+      "id": "mtk-dat-0064",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Diagram lingkaran berikut menunjukkan cara 240 siswa berangkat ke sekolah. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 330 225\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"165\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Cara Berangkat ke Sekolah</text><path d=\"M 165 120 L 165 40 A 80 80 0 0 1 245 120 Z\" fill=\"currentColor\" fill-opacity=\"0.32\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200.1\" y=\"88.9\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">90°</text><text x=\"227.2\" y=\"58.2\" font-size=\"12\" fill=\"currentColor\">Sepeda</text><path d=\"M 165 120 L 245 120 A 80 80 0 0 1 125 189.3 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"189.8\" y=\"167\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120°</text><text x=\"209\" y=\"204.5\" font-size=\"12\" fill=\"currentColor\">Jalan kaki</text><path d=\"M 165 120 L 125 189.3 A 80 80 0 0 1 85 120 Z\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"122\" y=\"148.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60°</text><text x=\"88.8\" y=\"170.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Angkot</text><path d=\"M 165 120 L 85 120 A 80 80 0 0 1 165 40 Z\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"129.9\" y=\"88.9\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">90°</text><text x=\"102.8\" y=\"58.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Diantar</text></svg>",
+        "alt": "Diagram lingkaran: sepeda 90 derajat, jalan kaki 120 derajat, angkot 60 derajat, diantar 90 derajat"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Siswa yang naik angkot setengah dari siswa yang berjalan kaki."
+        },
+        {
+          "id": "s2",
+          "text": "Siswa yang berjalan kaki sebanyak 80 orang."
+        },
+        {
+          "id": "s3",
+          "text": "Siswa yang naik sepeda sebanyak 90 orang."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Banyak siswa $= \\frac{\\text{sudut}}{360^\\circ} \\times 240$. Jalan kaki $\\frac{120}{360} \\times 240 = 80$, sepeda $\\frac{90}{360} \\times 240 = 60$, dan angkot $\\frac{60}{360} \\times 240 = 40$. Angka $90$ adalah besar sudut, bukan banyak siswa."
+    },
+    {
+      "id": "mtk-dat-0065",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Data pada tabel berikut akan disajikan dalam diagram lingkaran. Besar sudut juring untuk warna biru adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 302 106\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150.7\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Warna Kesukaan Siswa</text><rect x=\"12\" y=\"34\" width=\"277.4\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"34\" width=\"277.4\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"39.5\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Warna</text><line x1=\"67\" y1=\"34\" x2=\"67\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"92\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Biru</text><line x1=\"117\" y1=\"34\" x2=\"117\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"144.5\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Merah</text><line x1=\"172\" y1=\"34\" x2=\"172\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"199.5\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Hijau</text><line x1=\"227\" y1=\"34\" x2=\"227\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"258.2\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Kuning</text><text x=\"39.5\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Siswa</text><text x=\"92\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"144.5\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"199.5\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"258.2\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text></svg>",
+        "alt": "Tabel warna kesukaan: biru 12 siswa, merah 10 siswa, hijau 8 siswa, kuning 10 siswa"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$30^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$108^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$12^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$120^\\circ$"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jumlah siswa $= 12 + 10 + 8 + 10 = 40$. Sudut untuk biru $= \\frac{12}{40} \\times 360^\\circ = 108^\\circ$. Bilangan $30$ adalah persentasenya ($30\\%$), bukan sudutnya."
+    },
+    {
+      "id": "mtk-dat-0066",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rata-rata banyak gol yang dicetak lima pemain pada tabel berikut adalah 8. Banyak gol yang dicetak Fikri adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 354 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"329.8\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"329.8\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"43.2\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Pemain</text><line x1=\"74.4\" y1=\"12\" x2=\"74.4\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"99.4\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Andi</text><line x1=\"124.4\" y1=\"12\" x2=\"124.4\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"149.4\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Bayu</text><line x1=\"174.4\" y1=\"12\" x2=\"174.4\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"205.6\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Candra</text><line x1=\"236.8\" y1=\"12\" x2=\"236.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"261.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Dedi</text><line x1=\"286.8\" y1=\"12\" x2=\"286.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"314.3\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Fikri</text><text x=\"43.2\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Gol</text><text x=\"99.4\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">9</text><text x=\"149.4\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"205.6\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"261.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7</text><text x=\"314.3\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">?</text></svg>",
+        "alt": "Tabel banyak gol: Andi 9, Bayu 6, Candra 10, Dedi 7, Fikri belum diketahui"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Jumlah gol seluruhnya $= 5 \\times 8 = 40$. Jumlah gol empat pemain lain $= 9 + 6 + 10 + 7 = 32$. Gol Fikri $= 40 - 32 = 8$."
+    },
+    {
+      "id": "mtk-dat-0067",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Median dari data nomor sepatu sembilan orang pada gambar berikut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 122\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Nomor Sepatu</text><rect x=\"35\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">38</text><rect x=\"83\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"102\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">42</text><rect x=\"131\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">35</text><rect x=\"179\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"198\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">40</text><rect x=\"227\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"246\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">38</text><rect x=\"35\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">45</text><rect x=\"83\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"102\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">36</text><rect x=\"131\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">41</text><rect x=\"179\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"198\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">39</text></svg>",
+        "alt": "Data nomor sepatu: 38, 42, 35, 40, 38, 45, 36, 41, 39"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Urutkan datanya: $35, 36, 38, 38, 39, 40, 41, 42, 45$. Ada $9$ data, jadi median adalah data ke-5, yaitu $39$. Data harus diurutkan lebih dahulu. Bilangan $38$ adalah modusnya."
+    },
+    {
+      "id": "mtk-dat-0068",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Median dari data nilai delapan siswa pada gambar berikut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 122\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Nilai Kuis</text><rect x=\"41\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"60\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6</text><rect x=\"101\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">9</text><rect x=\"161\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"180\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7</text><rect x=\"221\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"240\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5</text><rect x=\"41\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"60\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">8</text><rect x=\"101\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text><rect x=\"161\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"180\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7</text><rect x=\"221\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"240\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">9</text></svg>",
+        "alt": "Data nilai kuis: 6, 9, 7, 5, 8, 10, 7, 9"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6,5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7,5"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Urutkan datanya: $5, 6, 7, 7, 8, 9, 9, 10$. Ada $8$ data, jadi median adalah rata-rata data ke-4 dan ke-5: $\\frac{7 + 8}{2} = 7{,}5$. Jawaban $6{,}5$ muncul jika datanya tidak diurutkan."
+    },
+    {
+      "id": "mtk-dat-0069",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Gambar berikut menunjukkan banyak buku yang dipinjam sepuluh siswa. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 122\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Banyak Buku yang Dipinjam</text><rect x=\"35\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3</text><rect x=\"83\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"102\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5</text><rect x=\"131\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2</text><rect x=\"179\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"198\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5</text><rect x=\"227\" y=\"44\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"246\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4</text><rect x=\"35\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"54\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5</text><rect x=\"83\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"102\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">3</text><rect x=\"131\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"150\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">1</text><rect x=\"179\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"198\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2</text><rect x=\"227\" y=\"78\" width=\"38\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"246\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10</text></svg>",
+        "alt": "Data banyak buku: 3, 5, 2, 5, 4, 5, 3, 1, 2, 10"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Rata-rata data tersebut adalah 4."
+        },
+        {
+          "id": "s2",
+          "text": "Modus data tersebut adalah 5."
+        },
+        {
+          "id": "s3",
+          "text": "Median data tersebut adalah 4,5."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Bilangan $5$ muncul paling sering, yaitu tiga kali. Jumlah data $40$, jadi rata-ratanya $40 : 10 = 4$. Data terurut: $1, 2, 2, 3, 3, 4, 5, 5, 5, 10$, jadi mediannya $\\frac{3 + 4}{2} = 3{,}5$. Nilai $4{,}5$ didapat jika data tidak diurutkan."
+    },
+    {
+      "id": "mtk-dat-0070",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut menunjukkan rata-rata nilai siswa putra dan putri di satu kelas. Rata-rata nilai seluruh siswa di kelas itu adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 226 114\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"202\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"202\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"39.5\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Siswa</text><line x1=\"67\" y1=\"12\" x2=\"67\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"98.2\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Banyak</text><line x1=\"129.4\" y1=\"12\" x2=\"129.4\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"171.7\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Rata-rata</text><text x=\"39.5\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Putra</text><text x=\"98.2\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"171.7\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">75</text><line x1=\"12\" y1=\"72\" x2=\"214\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"39.5\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Putri</text><text x=\"98.2\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"171.7\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">80</text></svg>",
+        "alt": "Tabel: 12 siswa putra dengan rata-rata 75 dan 18 siswa putri dengan rata-rata 80"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "77"
+        },
+        {
+          "id": "b",
+          "text": "77,5"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        },
+        {
+          "id": "d",
+          "text": "78"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Jumlah nilai putra $= 12 \\times 75 = 900$ dan putri $= 18 \\times 80 = 1.440$. Rata-rata seluruhnya $= \\frac{900 + 1.440}{30} = 78$. Rata-rata tidak boleh dihitung $\\frac{75 + 80}{2} = 77{,}5$ karena banyak siswa putra dan putri berbeda."
+    },
+    {
+      "id": "mtk-dat-0071",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Berdasarkan piktogram berikut, selisih hasil panen Pak Ali dan Pak Cakra adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 158\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Panen Semangka</text><text x=\"14\" y=\"49\" font-size=\"13\" fill=\"currentColor\">Pak Ali</text><circle cx=\"98\" cy=\"45\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"124\" cy=\"45\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"150\" cy=\"45\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"176\" cy=\"45\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M 202 36 A 9 9 0 0 0 202 54 Z\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"14\" y=\"79\" font-size=\"13\" fill=\"currentColor\">Pak Budi</text><circle cx=\"98\" cy=\"75\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"124\" cy=\"75\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"150\" cy=\"75\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"14\" y=\"109\" font-size=\"13\" fill=\"currentColor\">Pak Cakra</text><circle cx=\"98\" cy=\"105\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"124\" cy=\"105\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M 150 96 A 9 9 0 0 0 150 114 Z\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"62\" cy=\"139\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"78\" y=\"143\" font-size=\"12\" fill=\"currentColor\">= 20 buah semangka</text></svg>",
+        "alt": "Piktogram panen semangka: Pak Ali empat setengah gambar, Pak Budi tiga gambar, Pak Cakra dua setengah gambar; satu gambar mewakili 20 buah"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "40 buah"
+        },
+        {
+          "id": "b",
+          "text": "50 buah"
+        },
+        {
+          "id": "c",
+          "text": "2 buah"
+        },
+        {
+          "id": "d",
+          "text": "30 buah"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pak Ali $4\\frac{1}{2}$ gambar $= 4\\frac{1}{2} \\times 20 = 90$ buah. Pak Cakra $2\\frac{1}{2}$ gambar $= 50$ buah. Selisihnya $90 - 50 = 40$ buah. Angka $2$ hanyalah selisih banyak gambar."
+    },
+    {
+      "id": "mtk-dat-0072",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sepuluh kartu huruf berikut dibalik dan dikocok, lalu diambil satu kartu secara acak. Peluang terambil kartu huruf A adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 326 86\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"27\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">M</text><rect x=\"44\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"57\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">A</text><rect x=\"74\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"87\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">T</text><rect x=\"104\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"117\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">E</text><rect x=\"134\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"147\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">M</text><rect x=\"164\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"177\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">A</text><rect x=\"194\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">T</text><rect x=\"224\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"237\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">I</text><rect x=\"254\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"267\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">K</text><rect x=\"284\" y=\"25\" width=\"26\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"297\" y=\"49\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\">A</text></svg>",
+        "alt": "Sepuluh kartu huruf: M, A, T, E, M, A, T, I, K, A"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{7}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2}{10}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{10}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{10}$"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Ada $10$ kartu dan huruf A muncul $3$ kali, jadi peluangnya $\\frac{3}{10}$. Jawaban $\\frac{3}{7}$ keliru karena membandingkan huruf A dengan huruf selain A, bukan dengan semua kartu."
+    },
+    {
+      "id": "mtk-dat-0073",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Dua kantong berikut berisi bola merah (gelap) dan bola putih (terang). Rara akan mengambil satu bola secara acak dan berharap mendapat bola merah. Sebaiknya Rara memilih ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 145\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 20 35 L 130 35 L 138 130 L 12 130 Z\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"24\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Kantong A</text><circle cx=\"35\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"55\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"75\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"115\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M 168 35 L 278 35 L 286 130 L 160 130 Z\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"24\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Kantong B</text><circle cx=\"183\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"203\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"223\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"243\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"263\" cy=\"80\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"183\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"203\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"223\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"243\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"263\" cy=\"108\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+        "alt": "Kantong A berisi 3 bola merah dan 2 bola putih; Kantong B berisi 5 bola merah dan 5 bola putih"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Kantong A, karena peluangnya lebih besar"
+        },
+        {
+          "id": "b",
+          "text": "Kantong B, karena bola merahnya lebih banyak"
+        },
+        {
+          "id": "c",
+          "text": "kantong mana saja, karena peluangnya sama"
+        },
+        {
+          "id": "d",
+          "text": "Kantong B, karena jumlah bolanya lebih banyak"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Peluang merah di Kantong A $= \\frac{3}{5} = \\frac{6}{10}$, sedangkan di Kantong B $= \\frac{5}{10}$. Walaupun bola merah di Kantong B lebih banyak, bola putihnya juga banyak. Jadi, peluang di Kantong A lebih besar."
+    },
+    {
+      "id": "mtk-dat-0074",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Sebuah dadu dengan enam sisi berikut dilempar satu kali. Pilihlah semua pernyataan yang benar.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 330 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"42\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"64\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"98\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"116\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"138\" cy=\"42\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"168\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"202\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"202\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"220\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"242\" cy=\"42\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"230\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"272\" y=\"20\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"306\" cy=\"30\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"282\" cy=\"42\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"306\" cy=\"42\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"282\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"306\" cy=\"54\" r=\"4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>",
+        "alt": "Enam sisi dadu dengan mata 1, 2, 3, 4, 5, dan 6"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Peluang muncul mata dadu 2 sama dengan peluang muncul mata dadu 6."
+        },
+        {
+          "id": "b",
+          "text": "Muncul mata dadu kurang dari 7 adalah kejadian yang pasti."
+        },
+        {
+          "id": "c",
+          "text": "Muncul mata dadu 7 adalah kejadian yang mustahil."
+        },
+        {
+          "id": "d",
+          "text": "Peluang muncul mata dadu 3 atau 5 adalah 1."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Dadu hanya mempunyai mata $1$ sampai $6$, jadi $7$ mustahil muncul dan setiap hasil pasti kurang dari $7$. Setiap mata dadu berpeluang sama, yaitu $\\frac{1}{6}$. Peluang muncul $3$ atau $5$ adalah $\\frac{2}{6}$, bukan $1$."
+    },
+    {
+      "id": "mtk-dat-0075",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sebuah kotak berisi 3 bola merah (gelap) dan 7 bola putih seperti gambar berikut. Agar peluang terambil bola merah menjadi setengah, banyak bola merah yang harus ditambahkan adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 260 130\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 30 30 L 230 30 L 240 115 L 20 115 Z\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"55\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"55\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"55\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"55\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"55\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"90\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"90\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"90\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"90\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"90\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.02\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+        "alt": "Kotak berisi 3 bola merah dan 7 bola putih"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 bola"
+        },
+        {
+          "id": "b",
+          "text": "7 bola"
+        },
+        {
+          "id": "c",
+          "text": "4 bola"
+        },
+        {
+          "id": "d",
+          "text": "2 bola"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Peluang setengah berarti bola merah sama banyak dengan bola putih. Bola putih ada $7$, jadi bola merah harus $7$ dan perlu ditambah $7 - 3 = 4$ bola. Periksa: $\\frac{7}{14} = \\frac{1}{2}$. Jika hanya ditambah $2$, peluangnya $\\frac{5}{12}$."
+    },
+    {
+      "id": "mtk-dat-0076",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Berdasarkan tabel penjualan jajanan berikut, jajanan yang penjualannya naik paling banyak dari minggu 1 ke minggu 2 adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 249 174\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"224.2\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"224.2\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"46.9\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Jajanan</text><line x1=\"81.8\" y1=\"12\" x2=\"81.8\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"120.4\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Minggu 1</text><line x1=\"159\" y1=\"12\" x2=\"159\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"197.6\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Minggu 2</text><text x=\"46.9\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Lemper</text><text x=\"120.4\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"197.6\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">52</text><line x1=\"12\" y1=\"72\" x2=\"236.2\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Risoles</text><text x=\"120.4\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">65</text><text x=\"197.6\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">70</text><line x1=\"12\" y1=\"102\" x2=\"236.2\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Klepon</text><text x=\"120.4\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">28</text><text x=\"197.6\" y=\"122\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">45</text><line x1=\"12\" y1=\"132\" x2=\"236.2\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Serabi</text><text x=\"120.4\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">50</text><text x=\"197.6\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">47</text></svg>",
+        "alt": "Tabel penjualan minggu 1 dan 2: lemper 40 dan 52, risoles 65 dan 70, klepon 28 dan 45, serabi 50 dan 47"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "lemper"
+        },
+        {
+          "id": "b",
+          "text": "klepon"
+        },
+        {
+          "id": "c",
+          "text": "risoles"
+        },
+        {
+          "id": "d",
+          "text": "serabi"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Kenaikannya: lemper $52 - 40 = 12$, risoles $70 - 65 = 5$, klepon $45 - 28 = 17$. Serabi justru turun $3$. Jadi, yang naik paling banyak adalah klepon, meskipun yang terjual paling banyak adalah risoles."
+    },
+    {
+      "id": "mtk-dat-0077",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "koneksi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Diagram garis berikut menunjukkan suhu udara di Kota Batu dalam satu hari. Selisih suhu tertinggi dan terendah pada hari itu adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 208\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"160\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Suhu Udara Kota Batu</text><line x1=\"48\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"184\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">15</text><line x1=\"48\" y1=\"136.7\" x2=\"310\" y2=\"136.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"140.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"93.3\" x2=\"310\" y2=\"93.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"97.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">25</text><line x1=\"48\" y1=\"50\" x2=\"310\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"54\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">°C</text><line x1=\"48\" y1=\"46\" x2=\"48\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"180\" x2=\"312\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"74,154 126,110.7 178,76 230,93.3 282,136.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"154\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"74\" y=\"145\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"74\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">06.00</text><circle cx=\"126\" cy=\"110.7\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"126\" y=\"101.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">23</text><text x=\"126\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">09.00</text><circle cx=\"178\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">27</text><text x=\"178\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">12.00</text><circle cx=\"230\" cy=\"93.3\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"230\" y=\"84.3\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">25</text><text x=\"230\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">15.00</text><circle cx=\"282\" cy=\"136.7\" r=\"3.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"282\" y=\"127.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"282\" y=\"197\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">18.00</text></svg>",
+        "alt": "Diagram garis suhu: pukul 06.00 18 derajat, 09.00 23 derajat, 12.00 27 derajat, 15.00 25 derajat, 18.00 20 derajat"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "$5^\\circ$C"
+        },
+        {
+          "id": "b",
+          "text": "$7^\\circ$C"
+        },
+        {
+          "id": "c",
+          "text": "$9^\\circ$C"
+        },
+        {
+          "id": "d",
+          "text": "$27^\\circ$C"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Suhu tertinggi $27^\\circ$C terjadi pukul 12.00 dan suhu terendah $18^\\circ$C terjadi pukul 06.00. Selisihnya $27 - 18 = 9^\\circ$C."
+    },
+    {
+      "id": "mtk-dat-0078",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Kelas 6 mempunyai 40 siswa. Diagram batang berikut menunjukkan banyak siswa yang hadir. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 271 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"135.2\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Kehadiran Siswa Kelas 6</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"150\" x2=\"260.4\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"154\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"124\" x2=\"260.4\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"128\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"98\" x2=\"260.4\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"102\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"72\" x2=\"260.4\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"76\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"46\" x2=\"260.4\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">50</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">siswa</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"262.4\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"59.8\" y=\"82.4\" width=\"28\" height=\"93.6\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"73.8\" y=\"77.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">36</text><text x=\"73.8\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Senin</text><rect x=\"111.4\" y=\"77.2\" width=\"28\" height=\"98.8\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"125.4\" y=\"72.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">38</text><text x=\"125.4\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Selasa</text><rect x=\"163\" y=\"87.6\" width=\"28\" height=\"88.4\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"177\" y=\"82.6\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">34</text><text x=\"177\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Rabu</text><rect x=\"214.6\" y=\"72\" width=\"28\" height=\"104\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"228.6\" y=\"67\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"228.6\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kamis</text></svg>",
+        "alt": "Diagram batang kehadiran siswa: Senin 36, Selasa 38, Rabu 34, Kamis 40"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Pada hari Rabu, siswa yang tidak hadir 6 orang."
+        },
+        {
+          "id": "s2",
+          "text": "Pada hari Senin, siswa yang tidak hadir 5%."
+        },
+        {
+          "id": "s3",
+          "text": "Pada hari Selasa, siswa yang hadir 95%."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar"
+      },
+      "explanation": "Selasa: $\\frac{38}{40} \\times 100\\% = 95\\%$. Rabu: $40 - 34 = 6$ siswa tidak hadir. Senin: tidak hadir $40 - 36 = 4$ siswa, yaitu $\\frac{4}{40} \\times 100\\% = 10\\%$, bukan $5\\%$."
+    },
+    {
+      "id": "mtk-dat-0079",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Diagram lingkaran berikut menunjukkan pengeluaran keluarga Pak Dani sebesar Rp2.400.000,00 sebulan. Pengeluaran untuk transportasi adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 330 225\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"165\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Pengeluaran Sebulan</text><path d=\"M 165 120 L 165 40 A 80 80 0 0 1 165 200 Z\" fill=\"currentColor\" fill-opacity=\"0.32\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"214.6\" y=\"124\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">180°</text><text x=\"253\" y=\"124\" font-size=\"12\" fill=\"currentColor\">Makanan</text><path d=\"M 165 120 L 165 200 A 80 80 0 0 1 85 120 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"129.9\" y=\"159.1\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">90°</text><text x=\"102.8\" y=\"189.8\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Sekolah</text><path d=\"M 165 120 L 85 120 A 80 80 0 0 1 108.4 63.4 Z\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"119.2\" y=\"105\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">45°</text><text x=\"83.7\" y=\"88.4\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Listrik</text><path d=\"M 165 120 L 108.4 63.4 A 80 80 0 0 1 165 40 Z\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"146\" y=\"78.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">?</text><text x=\"131.3\" y=\"38.1\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"end\">Transportasi</text></svg>",
+        "alt": "Diagram lingkaran pengeluaran: makanan 180 derajat, sekolah 90 derajat, listrik 45 derajat, transportasi belum diketahui"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rp450.000,00"
+        },
+        {
+          "id": "b",
+          "text": "Rp300.000,00"
+        },
+        {
+          "id": "c",
+          "text": "Rp240.000,00"
+        },
+        {
+          "id": "d",
+          "text": "Rp600.000,00"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Sudut transportasi $= 360^\\circ - 180^\\circ - 90^\\circ - 45^\\circ = 45^\\circ$. Pengeluarannya $= \\frac{45}{360} \\times 2.400.000 = \\frac{1}{8} \\times 2.400.000 =$ Rp300.000,00."
+    },
+    {
+      "id": "mtk-dat-0080",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Tabel berikut memuat berat badan seorang bayi setiap bulan. Diagram yang paling tepat untuk menunjukkan perubahan berat badan bayi itu dari bulan ke bulan adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 366 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"342\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"342\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"58\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Bulan ke-</text><line x1=\"104\" y1=\"12\" x2=\"104\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"129\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"154\" y1=\"12\" x2=\"154\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"179\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">2</text><line x1=\"204\" y1=\"12\" x2=\"204\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"229\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">3</text><line x1=\"254\" y1=\"12\" x2=\"254\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"279\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">4</text><line x1=\"304\" y1=\"12\" x2=\"304\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"329\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"58\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Berat (kg)</text><text x=\"129\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4,2</text><text x=\"179\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5,1</text><text x=\"229\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">5,9</text><text x=\"279\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6,5</text><text x=\"329\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">7,0</text></svg>",
+        "alt": "Tabel berat bayi: bulan 1 4,2 kg, bulan 2 5,1 kg, bulan 3 5,9 kg, bulan 4 6,5 kg, bulan 5 7,0 kg"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "diagram pohon"
+        },
+        {
+          "id": "b",
+          "text": "diagram garis"
+        },
+        {
+          "id": "c",
+          "text": "diagram lingkaran"
+        },
+        {
+          "id": "d",
+          "text": "piktogram"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Diagram garis paling tepat untuk menunjukkan perubahan dari waktu ke waktu, karena naik turunnya garis langsung terlihat. Diagram lingkaran dipakai untuk menunjukkan bagian dari keseluruhan."
+    },
+    {
+      "id": "mtk-dat-0081",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Tabel berikut menunjukkan empat nilai ulangan Laras. Agar rata-rata kelima nilai ulangannya menjadi 82, nilai ulangan kelima Laras harus ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 344 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"319.8\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"12\" width=\"319.8\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"46.9\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Ulangan</text><line x1=\"81.8\" y1=\"12\" x2=\"81.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"106.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"131.8\" y1=\"12\" x2=\"131.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"156.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">2</text><line x1=\"181.8\" y1=\"12\" x2=\"181.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"206.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">3</text><line x1=\"231.8\" y1=\"12\" x2=\"231.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"256.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">4</text><line x1=\"281.8\" y1=\"12\" x2=\"281.8\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"306.8\" y=\"32\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"46.9\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Nilai</text><text x=\"106.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">78</text><text x=\"156.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">85</text><text x=\"206.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">80</text><text x=\"256.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">77</text><text x=\"306.8\" y=\"62\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">?</text></svg>",
+        "alt": "Tabel nilai ulangan Laras: 78, 85, 80, 77, dan nilai kelima belum diketahui"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "84"
+        },
+        {
+          "id": "b",
+          "text": "90"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        },
+        {
+          "id": "d",
+          "text": "82"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jumlah lima nilai yang diinginkan $= 5 \\times 82 = 410$. Jumlah empat nilai pertama $= 78 + 85 + 80 + 77 = 320$. Nilai kelima $= 410 - 320 = 90$."
+    },
+    {
+      "id": "mtk-dat-0082",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan tabel turus buah kesukaan siswa berikut. Banyak siswa yang menyukai mangga adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 165\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Buah Kesukaan Siswa</text><text x=\"20\" y=\"48\" font-size=\"13\" fill=\"currentColor\">Jeruk</text><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"101\" y1=\"35\" x2=\"101\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"107\" y1=\"35\" x2=\"107\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"35\" x2=\"113\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"91\" y1=\"50\" x2=\"117\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"129\" y1=\"35\" x2=\"129\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"35\" x2=\"135\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"141\" y1=\"35\" x2=\"141\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"147\" y1=\"35\" x2=\"147\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"50\" x2=\"151\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"163\" y1=\"35\" x2=\"163\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"169\" y1=\"35\" x2=\"169\" y2=\"53\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"58\" x2=\"286\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"20\" y=\"78\" font-size=\"13\" fill=\"currentColor\">Mangga</text><line x1=\"95\" y1=\"65\" x2=\"95\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"101\" y1=\"65\" x2=\"101\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"107\" y1=\"65\" x2=\"107\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"65\" x2=\"113\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"91\" y1=\"80\" x2=\"117\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"129\" y1=\"65\" x2=\"129\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"65\" x2=\"135\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"141\" y1=\"65\" x2=\"141\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"147\" y1=\"65\" x2=\"147\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"80\" x2=\"151\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"163\" y1=\"65\" x2=\"163\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"169\" y1=\"65\" x2=\"169\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"175\" y1=\"65\" x2=\"175\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"181\" y1=\"65\" x2=\"181\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"159\" y1=\"80\" x2=\"185\" y2=\"68\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"197\" y1=\"65\" x2=\"197\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"203\" y1=\"65\" x2=\"203\" y2=\"83\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"88\" x2=\"286\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"20\" y=\"108\" font-size=\"13\" fill=\"currentColor\">Pisang</text><line x1=\"95\" y1=\"95\" x2=\"95\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"101\" y1=\"95\" x2=\"101\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"107\" y1=\"95\" x2=\"107\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"95\" x2=\"113\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"91\" y1=\"110\" x2=\"117\" y2=\"98\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"129\" y1=\"95\" x2=\"129\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"95\" x2=\"135\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"141\" y1=\"95\" x2=\"141\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"147\" y1=\"95\" x2=\"147\" y2=\"113\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"118\" x2=\"286\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"20\" y=\"138\" font-size=\"13\" fill=\"currentColor\">Salak</text><line x1=\"95\" y1=\"125\" x2=\"95\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"101\" y1=\"125\" x2=\"101\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"107\" y1=\"125\" x2=\"107\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"113\" y1=\"125\" x2=\"113\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"91\" y1=\"140\" x2=\"117\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"129\" y1=\"125\" x2=\"129\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"135\" y1=\"125\" x2=\"135\" y2=\"143\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"148\" x2=\"286\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"0.8\"/></svg>",
+        "alt": "Tabel turus: jeruk 12, mangga 17, pisang 9, salak 7"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 siswa"
+        },
+        {
+          "id": "b",
+          "text": "12 siswa"
+        },
+        {
+          "id": "c",
+          "text": "17 siswa"
+        },
+        {
+          "id": "d",
+          "text": "20 siswa"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Satu ikatan turus (empat garis tegak dan satu garis miring) bernilai $5$. Mangga mempunyai $3$ ikatan dan $2$ garis, jadi $3 \\times 5 + 2 = 17$ siswa."
+    },
+    {
+      "id": "mtk-dat-0083",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Diagram batang berikut menunjukkan curah hujan selama lima bulan. Pilihlah semua simpulan yang sesuai dengan diagram.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 314 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"157\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Curah Hujan</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"154.3\" x2=\"304\" y2=\"154.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"158.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"132.7\" x2=\"304\" y2=\"132.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"136.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"111\" x2=\"304\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"115\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">90</text><line x1=\"48\" y1=\"89.3\" x2=\"304\" y2=\"89.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"93.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">120</text><line x1=\"48\" y1=\"67.7\" x2=\"304\" y2=\"67.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"71.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">150</text><line x1=\"48\" y1=\"46\" x2=\"304\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">180</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">mm</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"306\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"59\" y=\"89.3\" width=\"28\" height=\"86.7\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"73\" y=\"84.3\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">120</text><text x=\"73\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Jan</text><rect x=\"109\" y=\"111\" width=\"28\" height=\"65\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"123\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">90</text><text x=\"123\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Feb</text><rect x=\"159\" y=\"67.7\" width=\"28\" height=\"108.3\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"173\" y=\"62.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">150</text><text x=\"173\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Mar</text><rect x=\"209\" y=\"132.7\" width=\"28\" height=\"43.3\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"223\" y=\"127.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">60</text><text x=\"223\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Apr</text><rect x=\"259\" y=\"154.3\" width=\"28\" height=\"21.7\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"273\" y=\"149.3\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"273\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Mei</text></svg>",
+        "alt": "Diagram batang curah hujan: Januari 120 mm, Februari 90 mm, Maret 150 mm, April 60 mm, Mei 30 mm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Curah hujan terus menurun dari Januari sampai Mei."
+        },
+        {
+          "id": "b",
+          "text": "Curah hujan di atas rata-rata terjadi pada tiga bulan."
+        },
+        {
+          "id": "c",
+          "text": "Curah hujan pada bulan Februari sama dengan rata-rata lima bulan."
+        },
+        {
+          "id": "d",
+          "text": "Curah hujan pada bulan Maret lima kali curah hujan pada bulan Mei."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Rata-rata $= \\frac{120 + 90 + 150 + 60 + 30}{5} = 90$ mm, sama dengan Februari. Maret $150$ mm $= 5 \\times 30$ mm. Curah hujan sempat naik pada Maret, jadi tidak terus menurun. Hanya Januari dan Maret yang di atas rata-rata, yaitu $2$ dari $5$ bulan."
+    },
+    {
+      "id": "mtk-dat-0084",
+      "subject": "matematika",
+      "domain": "data_peluang",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Diagram batang ganda berikut menunjukkan peserta empat kegiatan ekstrakurikuler. Pilihlah semua pernyataan yang benar.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 325 215\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"165\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Peserta Ekstrakurikuler</text><line x1=\"40\" y1=\"45\" x2=\"40\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"33\" y=\"169\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><text x=\"33\" y=\"139\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">5</text><line x1=\"40\" y1=\"135\" x2=\"308\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"33\" y=\"109\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"40\" y1=\"105\" x2=\"308\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"33\" y=\"79\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">15</text><line x1=\"40\" y1=\"75\" x2=\"308\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"33\" y=\"49\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"40\" y1=\"45\" x2=\"308\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><rect x=\"52\" y=\"117\" width=\"22\" height=\"48\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"74\" y=\"93\" width=\"22\" height=\"72\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"63\" y=\"112\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">8</text><text x=\"85\" y=\"88\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"74\" y=\"182\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Voli</text><rect x=\"117\" y=\"141\" width=\"22\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"139\" y=\"69\" width=\"22\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"128\" y=\"136\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"150\" y=\"64\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">16</text><text x=\"139\" y=\"182\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Tari</text><rect x=\"182\" y=\"57\" width=\"22\" height=\"108\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"204\" y=\"129\" width=\"22\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"193\" y=\"52\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">18</text><text x=\"215\" y=\"124\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"204\" y=\"182\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Futsal</text><rect x=\"247\" y=\"105\" width=\"22\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"269\" y=\"105\" width=\"22\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"258\" y=\"100\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"280\" y=\"100\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"269\" y=\"182\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Catur</text><rect x=\"90\" y=\"194\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"107\" y=\"204\" font-size=\"12\" fill=\"currentColor\">Putra</text><rect x=\"170\" y=\"194\" width=\"12\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"187\" y=\"204\" font-size=\"12\" fill=\"currentColor\">Putri</text></svg>",
+        "alt": "Diagram batang ganda: voli putra 8 putri 12, tari putra 4 putri 16, futsal putra 18 putri 6, catur putra 10 putri 10"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Peserta putra paling banyak mengikuti futsal."
+        },
+        {
+          "id": "b",
+          "text": "Peserta tari lebih banyak daripada peserta futsal."
+        },
+        {
+          "id": "c",
+          "text": "Banyak peserta putra dan putri pada catur sama."
+        },
+        {
+          "id": "d",
+          "text": "Peserta putri voli sebanyak 8 orang."
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "explanation": "Batang gelap menunjukkan putra dan batang terang menunjukkan putri. Putra pada futsal 18 orang, paling tinggi di antara batang gelap. Catur diikuti 10 putra dan 10 putri. Peserta tari $4 + 16 = 20$ orang, lebih sedikit daripada futsal $18 + 6 = 24$ orang. Putri voli 12 orang, sedangkan 8 adalah putranya."
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "batch": "mtk-bilangan-07",
+  "note": "Matematika - Bilangan: rounding, patterns, equivalence, working backwards, percentages",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-bil-0120",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap hasil pembulatan berikut.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "3.749 dibulatkan ke ratusan terdekat menjadi 3.700."
+        },
+        {
+          "id": "s2",
+          "text": "8.650 dibulatkan ke ribuan terdekat menjadi 9.000."
+        },
+        {
+          "id": "s3",
+          "text": "12,46 dibulatkan ke satuan terdekat menjadi 13."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Perhatikan satu angka di sebelah kanan tempat yang dibulatkan. Pada $3.749$, angka puluhannya $4$, jadi dibulatkan ke bawah. Pada $8.650$, angka ratusannya $6$, jadi ke atas. Pada $12{,}46$, angka persepuluhannya $4$, jadi hasilnya $12$, bukan $13$."
+    },
+    {
+      "id": "mtk-bil-0121",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Persegi-persegi berikut disusun dari batang korek api. Banyak batang korek api yang diperlukan untuk membuat pola ke-12 adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 275 95\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"30\" x2=\"48\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"58\" x2=\"48\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"48\" y1=\"30\" x2=\"48\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"34\" y=\"82\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Pola 1</text><line x1=\"80\" y1=\"30\" x2=\"108\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"80\" y1=\"58\" x2=\"108\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"80\" y1=\"30\" x2=\"80\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"108\" y1=\"30\" x2=\"136\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"108\" y1=\"58\" x2=\"136\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"108\" y1=\"30\" x2=\"108\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"136\" y1=\"30\" x2=\"136\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"108\" y=\"82\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Pola 2</text><line x1=\"170\" y1=\"30\" x2=\"198\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"170\" y1=\"58\" x2=\"198\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"198\" y1=\"30\" x2=\"226\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"198\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"198\" y1=\"30\" x2=\"198\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"226\" y1=\"30\" x2=\"254\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"226\" y1=\"58\" x2=\"254\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"226\" y1=\"30\" x2=\"226\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"254\" y1=\"30\" x2=\"254\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"212\" y=\"82\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Pola 3</text></svg>",
+        "alt": "Pola batang korek: pola 1 satu persegi, pola 2 dua persegi berdampingan, pola 3 tiga persegi berdampingan"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "36 batang"
+        },
+        {
+          "id": "b",
+          "text": "37 batang"
+        },
+        {
+          "id": "c",
+          "text": "40 batang"
+        },
+        {
+          "id": "d",
+          "text": "48 batang"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pola ke-1, 2, 3 memerlukan $4$, $7$, $10$ batang. Persegi pertama memerlukan $4$ batang, setiap persegi berikutnya hanya menambah $3$ batang karena satu sisinya dipakai bersama. Pola ke-12 memerlukan $4 + 11 \\times 3 = 37$ batang."
+    },
+    {
+      "id": "mtk-bil-0122",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan pola bilangan $1, 1, 2, 3, 5, 8, \\ldots$ Suku ke-10 dari pola tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "34"
+        },
+        {
+          "id": "b",
+          "text": "55"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "89"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Setiap suku adalah jumlah dua suku sebelumnya. Lanjutannya: $13$, $21$, $34$, $55$. Suku ke-7 adalah $13$, jadi suku ke-10 adalah $55$."
+    },
+    {
+      "id": "mtk-bil-0123",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Jumlah kedua angka pada sebuah bilangan dua angka adalah 11. Angka puluhannya 5 lebih besar daripada angka satuannya. Bilangan tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "92"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "83"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Kedua angka berjumlah $11$ dan berselisih $5$: angka besar $= (11 + 5) : 2 = 8$ dan angka kecil $= 3$. Angka puluhan lebih besar, jadi bilangannya $83$. Bilangan $38$ terbalik, sedangkan selisih angka pada $74$ adalah $3$ dan pada $92$ adalah $7$."
+    },
+    {
+      "id": "mtk-bil-0124",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Rafi ingin membeli sepeda seharga Rp480.000,00. Ia sudah mempunyai Rp120.000,00 dan akan menabung Rp15.000,00 setiap minggu. Uang Rafi cukup untuk membeli sepeda setelah menabung selama ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40 minggu"
+        },
+        {
+          "id": "b",
+          "text": "32 minggu"
+        },
+        {
+          "id": "c",
+          "text": "24 minggu"
+        },
+        {
+          "id": "d",
+          "text": "8 minggu"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Uang yang masih kurang $= 480.000 - 120.000 =$ Rp360.000,00. Lama menabung $= 360.000 : 15.000 = 24$ minggu. Jawaban $32$ minggu didapat jika uang yang sudah ada tidak dihitung."
+    },
+    {
+      "id": "mtk-bil-0125",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Keluarga Doni makan di rumah makan. Setelah ditambah pajak 10%, mereka membayar Rp132.000,00. Harga makanan sebelum pajak adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rp120.000,00"
+        },
+        {
+          "id": "b",
+          "text": "Rp122.000,00"
+        },
+        {
+          "id": "c",
+          "text": "Rp145.200,00"
+        },
+        {
+          "id": "d",
+          "text": "Rp118.800,00"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Harga setelah pajak $= 110\\%$ dari harga semula. Harga semula $= 132.000 : 110 \\times 100 =$ Rp120.000,00. Jangan mengambil $10\\%$ dari Rp132.000,00, karena pajak dihitung dari harga sebelum pajak."
+    },
+    {
+      "id": "mtk-bil-0126",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Mira memakai $\\frac{1}{3}$ uangnya untuk membeli buku dan $\\frac{1}{4}$ uangnya untuk ongkos. Sisa uangnya Rp50.000,00. Uang Mira mula-mula adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rp87.500,00"
+        },
+        {
+          "id": "b",
+          "text": "Rp100.000,00"
+        },
+        {
+          "id": "c",
+          "text": "Rp120.000,00"
+        },
+        {
+          "id": "d",
+          "text": "Rp150.000,00"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Bagian yang terpakai $\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$, jadi sisanya $\\frac{5}{12}$. Jika $\\frac{5}{12}$ bagian $=$ Rp50.000,00, maka $\\frac{1}{12}$ bagian $=$ Rp10.000,00 dan seluruhnya Rp120.000,00."
+    },
+    {
+      "id": "mtk-bil-0127",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Nilai dari $45\\%$ dari $200$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "110"
+        },
+        {
+          "id": "b",
+          "text": "155"
+        },
+        {
+          "id": "c",
+          "text": "90"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "answer": "c",
+      "explanation": "$45\\% \\times 200 = \\frac{45}{100} \\times 200 = 90$. Cara cepat: $45\\%$ dari $100$ adalah $45$, jadi dari $200$ dua kalinya, yaitu $90$."
+    },
+    {
+      "id": "mtk-bil-0128",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua bentuk yang nilainya sama dengan $0{,}6$.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "$\\frac{6}{100}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{12}{20}$"
+        },
+        {
+          "id": "c",
+          "text": "$60\\%$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "e",
+          "text": "$\\frac{3}{5}$"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "e"
+      ],
+      "explanation": "$0{,}6 = \\frac{6}{10} = \\frac{3}{5} = \\frac{12}{20} = \\frac{60}{100} = 60\\%$. Pecahan $\\frac{6}{100}$ sama dengan $0{,}06$, dan $\\frac{1}{6}$ kira-kira $0{,}17$."
+    },
+    {
+      "id": "mtk-bil-0129",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tiga pita berikut sama panjang. Urutan pita dari bagian diarsir yang paling pendek adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 300 136\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"24\" y=\"33\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">P</text><rect x=\"40\" y=\"14\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"14\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"14\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"14\" width=\"60\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"24\" y=\"73\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Q</text><rect x=\"40\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"220\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"250\" y=\"54\" width=\"30\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"24\" y=\"113\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">R</text><rect x=\"40\" y=\"94\" width=\"80\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"94\" width=\"80\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"200\" y=\"94\" width=\"80\" height=\"28\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+        "alt": "Tiga pita sama panjang: P dibagi 4 dan 3 bagian diarsir, Q dibagi 8 dan 5 bagian diarsir, R dibagi 3 dan 2 bagian diarsir"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Q, R, P"
+        },
+        {
+          "id": "b",
+          "text": "R, Q, P"
+        },
+        {
+          "id": "c",
+          "text": "R, P, Q"
+        },
+        {
+          "id": "d",
+          "text": "P, R, Q"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Bagian yang diarsir: P $= \\frac{3}{4}$, Q $= \\frac{5}{8}$, R $= \\frac{2}{3}$. Samakan penyebutnya menjadi $24$: P $= \\frac{18}{24}$, Q $= \\frac{15}{24}$, R $= \\frac{16}{24}$. Jadi urutannya Q, R, P. Banyak potongan yang diarsir saja tidak dapat dibandingkan karena ukuran potongannya berbeda."
+    },
+    {
+      "id": "mtk-bil-0130",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Sebuah koperasi menerima 24 dus air minum. Setiap dus berisi 36 botol. Jika sudah terjual 675 botol, sisa air minum di koperasi adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "179 botol"
+        },
+        {
+          "id": "b",
+          "text": "189 botol"
+        },
+        {
+          "id": "c",
+          "text": "211 botol"
+        },
+        {
+          "id": "d",
+          "text": "864 botol"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jumlah seluruhnya $24 \\times 36 = 864$ botol. Sisanya $864 - 675 = 189$ botol."
+    },
+    {
+      "id": "mtk-bil-0131",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Upah seorang pekerja selama 3 hari adalah Rp285.000,00. Dengan upah harian yang sama, upahnya selama 7 hari adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rp570.000,00"
+        },
+        {
+          "id": "b",
+          "text": "Rp855.000,00"
+        },
+        {
+          "id": "c",
+          "text": "Rp95.000,00"
+        },
+        {
+          "id": "d",
+          "text": "Rp665.000,00"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Upah sehari $= 285.000 : 3 =$ Rp95.000,00. Upah $7$ hari $= 7 \\times 95.000 =$ Rp665.000,00."
+    },
+    {
+      "id": "mtk-bil-0132",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Persediaan pakan cukup untuk 40 ekor ayam selama 15 hari. Jika peternak membeli 10 ekor ayam lagi, persediaan pakan itu akan habis dalam ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25 hari"
+        },
+        {
+          "id": "b",
+          "text": "12 hari"
+        },
+        {
+          "id": "c",
+          "text": "18 hari"
+        },
+        {
+          "id": "d",
+          "text": "10 hari"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Makin banyak ayam, makin cepat pakan habis (perbandingan berbalik nilai). Persediaan $= 40 \\times 15 = 600$ porsi. Untuk $50$ ekor ayam: $600 : 50 = 12$ hari."
+    },
+    {
+      "id": "mtk-bil-0133",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Pilihlah semua pernyataan yang selalu benar untuk bilangan cacah.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bilangan ganjil dikali bilangan ganjil hasilnya genap."
+        },
+        {
+          "id": "b",
+          "text": "Bilangan genap ditambah bilangan genap hasilnya ganjil."
+        },
+        {
+          "id": "c",
+          "text": "Bilangan ganjil dikali bilangan genap hasilnya genap."
+        },
+        {
+          "id": "d",
+          "text": "Bilangan ganjil ditambah bilangan genap hasilnya ganjil."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Cobalah dengan contoh: $3 + 4 = 7$ (ganjil) dan $3 \\times 4 = 12$ (genap). Sebaliknya, $3 \\times 5 = 15$ ganjil dan $4 + 6 = 10$ genap, jadi dua pernyataan lain salah."
+    },
+    {
+      "id": "mtk-bil-0134",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Hasil dari $\\sqrt{225} + 4^3$ adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "79"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "answer": "b",
+      "explanation": "$\\sqrt{225} = 15$ karena $15 \\times 15 = 225$. $4^3 = 4 \\times 4 \\times 4 = 64$, bukan $4 \\times 3$. Jadi hasilnya $15 + 64 = 79$."
+    },
+    {
+      "id": "mtk-bil-0135",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap kesamaan berikut tanpa harus menghitung hasil akhirnya.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$18 \\times 5 \\times 2 = 18 \\times 10$"
+        },
+        {
+          "id": "s2",
+          "text": "$25 \\times 44 = 25 \\times 40 + 25 \\times 4$"
+        },
+        {
+          "id": "s3",
+          "text": "$(60 - 12) : 4 = 60 - 12 : 4$"
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Kesamaan pertama memakai sifat penyebaran karena $44 = 40 + 4$. Kesamaan ketiga memakai sifat pengelompokan karena $5 \\times 2 = 10$. Pada kesamaan kedua, ruas kiri $48 : 4 = 12$, sedangkan ruas kanan $60 - 3 = 57$, sebab pembagian dikerjakan lebih dahulu."
+    },
+    {
+      "id": "mtk-bil-0136",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Dita membeli 3 pensil seharga Rp2.500,00 per buah, 2 buku seharga Rp6.000,00 per buah, dan 1 penghapus seharga Rp1.500,00. Ia membayar dengan uang Rp50.000,00. Pilihlah semua pernyataan yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Uang Rp20.000,00 cukup untuk membayar semuanya."
+        },
+        {
+          "id": "b",
+          "text": "Total belanja Dita Rp21.000,00."
+        },
+        {
+          "id": "c",
+          "text": "Uang kembalian Dita Rp29.000,00."
+        },
+        {
+          "id": "d",
+          "text": "Harga 3 pensil lebih mahal daripada harga 2 buku."
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "Tiga pensil Rp7.500,00, dua buku Rp12.000,00, dan satu penghapus Rp1.500,00. Totalnya Rp21.000,00, jadi kembaliannya $50.000 - 21.000 =$ Rp29.000,00. Harga tiga pensil lebih murah daripada dua buku, dan Rp20.000,00 masih kurang Rp1.000,00."
+    },
+    {
+      "id": "mtk-bil-0137",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Selembar kertas dilipat dua sama besar, lalu dilipat dua lagi, dan seterusnya sampai 6 kali lipatan. Ketika dibuka, banyak bagian sama besar yang terbentuk adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32 bagian"
+        },
+        {
+          "id": "b",
+          "text": "12 bagian"
+        },
+        {
+          "id": "c",
+          "text": "36 bagian"
+        },
+        {
+          "id": "d",
+          "text": "64 bagian"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Setiap kali dilipat, banyak bagian menjadi dua kali lipat: $2, 4, 8, 16, 32, 64$. Setelah $6$ lipatan terbentuk $2^6 = 64$ bagian, bukan $6 \\times 2$."
+    },
+    {
+      "id": "mtk-bil-0138",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sebuah toko mengadakan promo \"beli 3 gratis 1\" untuk susu kotak seharga Rp8.000,00. Uang paling sedikit yang diperlukan untuk mendapatkan 14 kotak susu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rp96.000,00"
+        },
+        {
+          "id": "b",
+          "text": "Rp112.000,00"
+        },
+        {
+          "id": "c",
+          "text": "Rp88.000,00"
+        },
+        {
+          "id": "d",
+          "text": "Rp80.000,00"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Setiap membayar $3$ kotak, pembeli mendapat $4$ kotak. Untuk $12$ kotak cukup membayar $9$ kotak. Dua kotak lagi dibayar biasa. Jumlah yang dibayar $9 + 2 = 11$ kotak, yaitu $11 \\times 8.000 =$ Rp88.000,00."
+    },
+    {
+      "id": "mtk-bil-0139",
+      "subject": "matematika",
+      "domain": "bilangan",
+      "competency": "koneksi",
+      "difficulty": "sulit",
+      "type": "pgk_kategori",
+      "stem": "Harga cabai naik dari Rp40.000,00 menjadi Rp50.000,00 per kg. Sebulan kemudian, harganya turun kembali menjadi Rp40.000,00. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Penurunan harga cabai sebesar 25%."
+        },
+        {
+          "id": "s2",
+          "text": "Kenaikan harga cabai sebesar 25%."
+        },
+        {
+          "id": "s3",
+          "text": "Besar kenaikan dan penurunannya sama-sama Rp10.000,00."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "salah",
+        "s2": "benar",
+        "s3": "benar"
+      },
+      "explanation": "Persentase dihitung dari harga awalnya. Kenaikan $= \\frac{10.000}{40.000} \\times 100\\% = 25\\%$, sedangkan penurunan $= \\frac{10.000}{50.000} \\times 100\\% = 20\\%$. Selisih rupiahnya sama, tetapi persentasenya berbeda karena harga awalnya berbeda."
+    }
+  ]
+}

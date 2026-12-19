@@ -1,0 +1,677 @@
+{
+  "batch": "bi-informasi-07",
+  "note": "Bahasa Indonesia - Teks informasi: infographic, biography, announcement, popular science",
+  "stimuli": [
+    {
+      "id": "bi-stim-0074",
+      "subject": "bahasa_indonesia",
+      "title": "Ke Mana Perginya Air di Rumah Kita?",
+      "textType": "teks_informasi",
+      "body": "Siswa kelas VI SD Tirta Asri mencatat pemakaian air di rumah masing-masing selama satu minggu. Hasilnya dirata-ratakan, lalu disajikan dalam diagram. Diagram itu menunjukkan pemakaian air satu orang dalam sehari.\n\nTernyata, mandi menghabiskan air paling banyak. Siswa yang memakai pancuran dan mematikannya ketika bersabun memakai air lebih sedikit daripada siswa yang membiarkan pancuran terus mengalir.\n\nMencuci pakaian berada di urutan kedua. Beberapa keluarga menampung air bilasan terakhir yang masih cukup bersih untuk menyiram lantai kamar mandi. Cara itu menghemat kira-kira dua ember setiap kali mencuci.\n\nPemakaian air untuk minum dan memasak paling sedikit, tetapi airnya harus paling bersih. Kelompok siswa menyimpulkan bahwa menghemat air tidak berarti mengurangi minum. Penghematan sebaiknya dimulai dari kegiatan yang paling banyak memakai air.\n\nDi akhir laporan, siswa membuat daftar kebiasaan baik: menutup keran saat menggosok gigi, segera memperbaiki keran yang bocor, dan menyiram tanaman pada sore hari agar air tidak cepat menguap.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 487 204\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"243.5\" y=\"18\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Pemakaian Air per Orang per Hari</text><text x=\"42\" y=\"180\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"154.3\" x2=\"477\" y2=\"154.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"158.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"132.7\" x2=\"477\" y2=\"132.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"136.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"111\" x2=\"477\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"115\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"89.3\" x2=\"477\" y2=\"89.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"93.3\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"67.7\" x2=\"477\" y2=\"67.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"71.7\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">50</text><line x1=\"48\" y1=\"46\" x2=\"477\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.3\"/><text x=\"42\" y=\"50\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"end\">60</text><text x=\"8\" y=\"34\" font-size=\"10\" fill=\"currentColor\">liter</text><line x1=\"48\" y1=\"42\" x2=\"48\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48\" y1=\"176\" x2=\"479\" y2=\"176\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"76.3\" y=\"67.7\" width=\"28\" height=\"108.3\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90.3\" y=\"62.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">50</text><text x=\"90.3\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Mandi</text><rect x=\"160.9\" y=\"111\" width=\"28\" height=\"65\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"174.9\" y=\"106\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">30</text><text x=\"174.9\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Cuci baju</text><rect x=\"245.5\" y=\"132.7\" width=\"28\" height=\"43.3\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"259.5\" y=\"127.7\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"259.5\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Kakus</text><rect x=\"330.1\" y=\"143.5\" width=\"28\" height=\"32.5\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"344.1\" y=\"138.5\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"344.1\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Cuci piring</text><rect x=\"414.7\" y=\"165.2\" width=\"28\" height=\"10.8\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"428.7\" y=\"160.2\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"428.7\" y=\"193\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">Minum/masak</text></svg>",
+        "alt": "Diagram batang pemakaian air satu orang per hari: mandi 50 liter, cuci baju 30 liter, kakus 20 liter, cuci piring 15 liter, minum dan memasak 5 liter"
+      }
+    },
+    {
+      "id": "bi-stim-0075",
+      "subject": "bahasa_indonesia",
+      "title": "Ki Hajar Dewantara",
+      "textType": "teks_informasi",
+      "body": "Ki Hajar Dewantara lahir di Yogyakarta pada 2 Mei 1889. Nama kecilnya adalah Raden Mas Soewardi Soerjaningrat. Ia berasal dari keluarga bangsawan, tetapi hatinya dekat dengan rakyat biasa.\n\nPada masa mudanya, Soewardi bekerja sebagai wartawan. Pada tahun 1913, ia menulis karangan yang menyindir pemerintah Belanda. Saat itu, Belanda hendak merayakan seratus tahun kemerdekaannya di tanah jajahan, bahkan meminta rakyat ikut menyumbang. Menurut Soewardi, hal itu tidak pantas dilakukan di negeri yang sedang dijajah. Akibat tulisannya, ia dibuang ke negeri Belanda.\n\nPembuangan itu tidak membuatnya menyerah. Di sana ia justru mendalami ilmu pendidikan. Sepulangnya ke tanah air, ia mendirikan sekolah Taman Siswa di Yogyakarta pada 3 Juli 1922. Sekolah itu terbuka bagi anak-anak pribumi yang pada masa itu sulit mendapat pendidikan.\n\nBeberapa tahun kemudian, ia mengganti namanya menjadi Ki Hajar Dewantara dan tidak lagi memakai gelar kebangsawanannya. Setelah Indonesia merdeka, ia menjadi Menteri Pengajaran yang pertama. Tanggal lahirnya kini diperingati sebagai Hari Pendidikan Nasional. Semboyannya, *tut wuri handayani*, yang berarti \"dari belakang memberi dorongan\", masih dipakai dalam dunia pendidikan kita."
+    },
+    {
+      "id": "bi-stim-0076",
+      "subject": "bahasa_indonesia",
+      "title": "Pengumuman Kemah Bakti",
+      "textType": "teks_informasi",
+      "body": "**PENGUMUMAN**\n\nKepada seluruh anggota Pramuka Penggalang SD Wana Lestari,\n\nGugus depan kita akan mengadakan Kemah Bakti dengan ketentuan sebagai berikut.\n\nHari, tanggal: Sabtu dan Minggu, 20 dan 21 September\nTempat: Bumi Perkemahan Cemara\nWaktu berkumpul: Sabtu pukul 06.30 di halaman sekolah\nBiaya: Rp35.000,00 per orang\n\nSusunan kegiatan hari pertama:\n07.00 berangkat bersama\n08.30 mendirikan tenda\n10.00 menanam 100 bibit pohon\n13.00 lomba memasak antarregu\n19.30 api unggun\n\nPerlengkapan yang wajib dibawa: seragam lengkap, perlengkapan mandi, alat makan, senter, jas hujan, dan obat pribadi. Peserta tidak perlu membawa tenda karena tenda disediakan sekolah. Peserta dilarang membawa perhiasan dan makanan dalam kemasan plastik sekali pakai.\n\nSurat izin yang sudah ditandatangani orang tua dan biaya kegiatan dikumpulkan kepada Kak Danu paling lambat Rabu, 17 September. Peserta yang sedang sakit tidak diperkenankan ikut. Uang peserta yang batal karena sakit akan dikembalikan seluruhnya.\n\nPembina Pramuka,\nKak Danu Prasetya"
+    },
+    {
+      "id": "bi-stim-0077",
+      "subject": "bahasa_indonesia",
+      "title": "Rahasia Kaki Cicak",
+      "textType": "teks_informasi",
+      "body": "Pernahkah kamu melihat cicak berlari di langit-langit rumah? Cicak tidak jatuh walaupun tubuhnya terbalik. Dahulu, banyak orang mengira kaki cicak mengeluarkan lem. Ada pula yang menduga kakinya bekerja seperti alat pengisap. Ternyata, kedua dugaan itu keliru.\n\nPara peneliti mengamati telapak kaki cicak dengan mikroskop. Di sana terdapat banyak sekali rambut yang sangat halus, jauh lebih halus daripada rambut manusia. Ujung setiap rambut itu masih bercabang lagi menjadi ratusan bagian yang lebih kecil.\n\nKetika cicak menempelkan kakinya, ujung-ujung rambut itu menjadi sangat dekat dengan permukaan dinding. Pada jarak sedekat itu, timbul gaya tarik yang amat lemah antara rambut dan dinding. Satu rambut hanya menghasilkan gaya yang kecil. Namun, karena jumlahnya luar biasa banyak, gabungan gayanya mampu menahan tubuh cicak.\n\nLalu, mengapa cicak tidak lengket terus? Untuk melepaskan kaki, cicak mengubah kemiringan jari-jarinya, seperti orang mengelupas pita perekat. Ia dapat melakukannya berkali-kali dalam satu detik.\n\nRahasia ini menarik perhatian para ilmuwan. Mereka meniru bentuk rambut kaki cicak untuk membuat perekat yang kuat, mudah dilepas, dan tidak meninggalkan bekas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-info-0140",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0074",
+      "stem": "Berdasarkan diagram, kegiatan yang memakai air 20 liter per orang per hari adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mencuci baju"
+        },
+        {
+          "id": "b",
+          "text": "kakus"
+        },
+        {
+          "id": "c",
+          "text": "mencuci piring"
+        },
+        {
+          "id": "d",
+          "text": "minum dan memasak"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Batang dengan tinggi 20 liter adalah batang *kakus*. Mencuci piring 15 liter, mencuci baju 30 liter, serta minum dan memasak 5 liter."
+    },
+    {
+      "id": "bi-info-0141",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0074",
+      "stem": "Berdasarkan simpulan siswa dan diagram, penghematan air sebaiknya dimulai dari kegiatan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memasak"
+        },
+        {
+          "id": "b",
+          "text": "mandi"
+        },
+        {
+          "id": "c",
+          "text": "mencuci piring"
+        },
+        {
+          "id": "d",
+          "text": "minum"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Siswa menyimpulkan penghematan sebaiknya dimulai dari kegiatan yang paling banyak memakai air. Pada diagram, kegiatan itu adalah mandi, yaitu 50 liter. Mengurangi minum justru tidak disarankan."
+    },
+    {
+      "id": "bi-info-0142",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0074",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan berdasarkan teks dan diagram pemakaian air.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Air untuk mandi sepuluh kali air untuk minum dan memasak."
+        },
+        {
+          "id": "s2",
+          "text": "Air bilasan terakhir cucian masih dapat dipakai lagi."
+        },
+        {
+          "id": "s3",
+          "text": "Air minum boleh kurang bersih karena jumlahnya sedikit."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Mandi 50 liter, sedangkan minum dan memasak 5 liter, jadi sepuluh kali lipat. Air bilasan dipakai untuk menyiram lantai kamar mandi. Air minum memang paling sedikit, tetapi teks menyebut airnya harus paling bersih."
+    },
+    {
+      "id": "bi-info-0143",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0074",
+      "stem": "Menurut teks, menyiram tanaman sebaiknya dilakukan pada sore hari agar ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lantai tidak menjadi licin"
+        },
+        {
+          "id": "b",
+          "text": "air keran lebih deras"
+        },
+        {
+          "id": "c",
+          "text": "air tidak cepat menguap"
+        },
+        {
+          "id": "d",
+          "text": "tanaman tidak terinjak"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Alasan itu tertulis pada paragraf terakhir. Pada sore hari udara lebih sejuk sehingga air lebih lama berada di tanah dan dapat diserap akar."
+    },
+    {
+      "id": "bi-info-0144",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0074",
+      "stem": "Kegunaan diagram bagi pembaca teks tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "membuktikan bahwa semua siswa sudah menghemat air"
+        },
+        {
+          "id": "b",
+          "text": "menjelaskan cara menghemat air ketika mencuci pakaian"
+        },
+        {
+          "id": "c",
+          "text": "memudahkan pembaca membandingkan jumlah air tiap kegiatan"
+        },
+        {
+          "id": "d",
+          "text": "menggantikan simpulan yang ditulis oleh para siswa"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Angka pemakaian air hanya ada pada diagram, dan tinggi batang membuat perbedaannya langsung terlihat. Cara menghemat air dijelaskan dalam teks, bukan dalam diagram."
+    },
+    {
+      "id": "bi-info-0145",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0075",
+      "stem": "Ki Hajar Dewantara mendirikan Taman Siswa pada tanggal ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 Juli 1922"
+        },
+        {
+          "id": "b",
+          "text": "2 Mei 1922"
+        },
+        {
+          "id": "c",
+          "text": "3 Juli 1913"
+        },
+        {
+          "id": "d",
+          "text": "2 Mei 1889"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Paragraf ketiga menyebut Taman Siswa didirikan pada 3 Juli 1922. Tanggal 2 Mei 1889 adalah tanggal lahirnya, sedangkan tahun 1913 adalah tahun ia menulis karangan yang menyindir Belanda."
+    },
+    {
+      "id": "bi-info-0146",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0075",
+      "stem": "Dengan tidak lagi memakai gelar kebangsawanannya, Ki Hajar Dewantara menunjukkan keinginan untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menghindari hukuman dari pemerintah Belanda"
+        },
+        {
+          "id": "b",
+          "text": "melupakan keluarga tempat ia dilahirkan"
+        },
+        {
+          "id": "c",
+          "text": "lebih dekat dan setara dengan rakyat"
+        },
+        {
+          "id": "d",
+          "text": "menjadi menteri setelah Indonesia merdeka"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Teks menyebut hatinya dekat dengan rakyat biasa. Gelar kebangsawanan membuat orang berjarak, jadi melepaskannya menunjukkan ia ingin setara dengan rakyat. Hukuman pembuangan sudah ia jalani jauh sebelumnya."
+    },
+    {
+      "id": "bi-info-0147",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0075",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang Ki Hajar Dewantara.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Ia pernah bekerja sebagai wartawan."
+        },
+        {
+          "id": "s2",
+          "text": "Hari Pendidikan Nasional diambil dari tanggal berdirinya Taman Siswa."
+        },
+        {
+          "id": "s3",
+          "text": "Ia dibuang karena tulisannya menyindir pemerintah Belanda."
+        },
+        {
+          "id": "s4",
+          "text": "Ia mendirikan Taman Siswa sebelum dibuang ke Belanda."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar",
+        "s4": "salah"
+      },
+      "explanation": "Urutannya: menjadi wartawan, menulis karangan pada 1913, dibuang, pulang, lalu mendirikan Taman Siswa pada 1922. Hari Pendidikan Nasional diambil dari tanggal lahirnya, 2 Mei, bukan tanggal berdirinya Taman Siswa."
+    },
+    {
+      "id": "bi-info-0148",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0075",
+      "stem": "Sikap Ki Hajar Dewantara selama dibuang yang patut diteladani adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "menggunakan masa sulit untuk terus belajar"
+        },
+        {
+          "id": "b",
+          "text": "meminta pertolongan kepada para bangsawan"
+        },
+        {
+          "id": "c",
+          "text": "menyesali tulisan yang sudah dibuatnya"
+        },
+        {
+          "id": "d",
+          "text": "menunggu sampai dipanggil pulang"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Walaupun dihukum jauh dari tanah air, ia mendalami ilmu pendidikan. Ilmu itu kemudian dipakainya untuk mendirikan sekolah. Sikap lain tidak disebutkan dalam teks."
+    },
+    {
+      "id": "bi-info-0149",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0075",
+      "stem": "Mengapa Soewardi menganggap perayaan kemerdekaan Belanda di tanah jajahan tidak pantas?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rakyat yang belum merdeka diminta ikut merayakan kemerdekaan penjajahnya."
+        },
+        {
+          "id": "b",
+          "text": "Belanda pada waktu itu sebenarnya belum merdeka selama seratus tahun."
+        },
+        {
+          "id": "c",
+          "text": "Uang untuk perayaan itu seharusnya dipakai membangun Taman Siswa."
+        },
+        {
+          "id": "d",
+          "text": "Perayaan itu dilaksanakan di tempat yang terlalu jauh dari kota Yogyakarta."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Letak ketidakpantasannya adalah pertentangan: bangsa yang menjajah merayakan kemerdekaan di hadapan bangsa yang justru tidak merdeka, bahkan meminta sumbangan. Taman Siswa baru berdiri sembilan tahun kemudian, jadi bukan alasannya."
+    },
+    {
+      "id": "bi-info-0150",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0076",
+      "stem": "Peserta Kemah Bakti berkumpul di halaman sekolah pada pukul ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "07.00"
+        },
+        {
+          "id": "b",
+          "text": "06.30"
+        },
+        {
+          "id": "c",
+          "text": "08.30"
+        },
+        {
+          "id": "d",
+          "text": "10.00"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Waktu berkumpul adalah Sabtu pukul 06.30. Pukul 07.00 adalah waktu berangkat, 08.30 mendirikan tenda, dan 10.00 menanam pohon."
+    },
+    {
+      "id": "bi-info-0151",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0076",
+      "stem": "Barang apa saja yang wajib dibawa peserta Kemah Bakti? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Perhiasan"
+        },
+        {
+          "id": "b",
+          "text": "Tenda regu"
+        },
+        {
+          "id": "c",
+          "text": "Jas hujan"
+        },
+        {
+          "id": "d",
+          "text": "Alat makan"
+        },
+        {
+          "id": "e",
+          "text": "Obat pribadi"
+        }
+      ],
+      "answer": [
+        "c",
+        "d",
+        "e"
+      ],
+      "explanation": "Jas hujan, alat makan, dan obat pribadi ada dalam daftar perlengkapan wajib. Tenda disediakan sekolah, sedangkan perhiasan dilarang dibawa."
+    },
+    {
+      "id": "bi-info-0152",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0076",
+      "stem": "Alasan yang paling masuk akal untuk larangan membawa makanan dalam kemasan plastik sekali pakai adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "agar biaya kegiatan menjadi lebih murah"
+        },
+        {
+          "id": "b",
+          "text": "agar bumi perkemahan tidak dikotori sampah plastik"
+        },
+        {
+          "id": "c",
+          "text": "agar peserta tidak kelaparan selama berkemah"
+        },
+        {
+          "id": "d",
+          "text": "agar lomba memasak dapat selesai lebih cepat"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Kegiatan ini bernama Kemah Bakti dan salah satu acaranya menanam pohon, jadi kepedulian pada lingkungan sangat ditekankan. Kemasan sekali pakai akan menjadi sampah di tempat berkemah."
+    },
+    {
+      "id": "bi-info-0153",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0076",
+      "stem": "Raka menyerahkan surat izin dan biaya pada hari Kamis, 18 September. Berdasarkan pengumuman, Raka ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mengumpulkan tepat pada hari terakhir"
+        },
+        {
+          "id": "b",
+          "text": "akan mendapat uangnya kembali"
+        },
+        {
+          "id": "c",
+          "text": "masih mempunyai waktu dua hari lagi"
+        },
+        {
+          "id": "d",
+          "text": "terlambat satu hari dari batas pengumpulan"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Batas pengumpulan adalah Rabu, 17 September. Kamis, 18 September berarti terlambat satu hari. Pengembalian uang hanya berlaku untuk peserta yang batal karena sakit."
+    },
+    {
+      "id": "bi-info-0154",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0076",
+      "stem": "Seorang siswa ingin tahu pukul berapa ia harus dijemput orang tuanya pada hari Minggu. Apakah pengumuman tersebut sudah cukup jelas?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Belum, karena tempat berkemah tidak disebutkan."
+        },
+        {
+          "id": "b",
+          "text": "Belum, karena waktu pulang tidak dicantumkan."
+        },
+        {
+          "id": "c",
+          "text": "Sudah, karena acara terakhir dimulai pukul 19.30."
+        },
+        {
+          "id": "d",
+          "text": "Sudah, karena waktu berkumpul sudah dicantumkan."
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pengumuman hanya memuat susunan kegiatan hari pertama. Waktu selesai pada hari Minggu tidak ada, padahal orang tua memerlukannya. Pukul 19.30 adalah acara api unggun pada Sabtu malam, bukan waktu pulang."
+    },
+    {
+      "id": "bi-info-0155",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0077",
+      "stem": "Yang membuat cicak dapat menempel di dinding adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "alat pengisap pada ujung jari"
+        },
+        {
+          "id": "b",
+          "text": "kuku tajam yang menancap di dinding"
+        },
+        {
+          "id": "c",
+          "text": "cairan lengket yang keluar dari kaki"
+        },
+        {
+          "id": "d",
+          "text": "rambut yang sangat halus di telapak kaki"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Teks menyebut dugaan tentang lem dan alat pengisap keliru. Hasil pengamatan mikroskop menunjukkan adanya rambut sangat halus yang menimbulkan gaya tarik dengan dinding."
+    },
+    {
+      "id": "bi-info-0156",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0077",
+      "stem": "Gagasan utama paragraf ketiga teks \"Rahasia Kaki Cicak\" adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "rambut kaki cicak jauh lebih halus daripada rambut manusia"
+        },
+        {
+          "id": "b",
+          "text": "gabungan gaya tarik dari banyak rambut mampu menahan tubuh cicak"
+        },
+        {
+          "id": "c",
+          "text": "satu helai rambut cicak menghasilkan gaya tarik yang sangat besar"
+        },
+        {
+          "id": "d",
+          "text": "cicak melepaskan kakinya dengan mengubah kemiringan jari"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Seluruh kalimat paragraf ketiga menjelaskan bagaimana gaya yang lemah dari tiap rambut digabung hingga kuat. Pelepasan kaki dibahas di paragraf keempat, sedangkan halusnya rambut dibahas di paragraf kedua."
+    },
+    {
+      "id": "bi-info-0157",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0077",
+      "stem": "Dalam kalimat \"Ia dapat melakukannya berkali-kali dalam satu detik\", akhiran *-nya* mengacu pada kegiatan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "meniru bentuk rambut"
+        },
+        {
+          "id": "b",
+          "text": "menempelkan pita perekat"
+        },
+        {
+          "id": "c",
+          "text": "mengamati telapak kaki"
+        },
+        {
+          "id": "d",
+          "text": "melepaskan kaki dari dinding"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Kalimat sebelumnya membahas cara cicak melepaskan kaki dengan mengubah kemiringan jari. Itulah kegiatan yang dapat dilakukan berkali-kali. Pita perekat hanya dipakai sebagai perbandingan."
+    },
+    {
+      "id": "bi-info-0158",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0077",
+      "stem": "Simpulan apa saja yang sesuai dengan teks tentang kaki cicak? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Perekat tiruan kaki cicak sudah dijual di semua toko."
+        },
+        {
+          "id": "b",
+          "text": "Hewan dapat memberi gagasan untuk membuat benda baru."
+        },
+        {
+          "id": "c",
+          "text": "Dugaan banyak orang dapat terbukti salah setelah diteliti."
+        },
+        {
+          "id": "d",
+          "text": "Cicak akan jatuh jika berlari terlalu cepat di langit-langit."
+        }
+      ],
+      "answer": [
+        "b",
+        "c"
+      ],
+      "explanation": "Dugaan tentang lem dan alat pengisap terbukti keliru setelah peneliti memakai mikroskop, dan ilmuwan meniru kaki cicak untuk membuat perekat. Dua pernyataan lain tidak didukung oleh teks."
+    },
+    {
+      "id": "bi-info-0159",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0077",
+      "stem": "Penulis membuka teks dengan pertanyaan \"Pernahkah kamu melihat cicak berlari di langit-langit rumah?\" untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "meminta pembaca menangkap cicak yang ada di rumahnya"
+        },
+        {
+          "id": "b",
+          "text": "menguji apakah pembaca sudah membaca teks sampai selesai"
+        },
+        {
+          "id": "c",
+          "text": "menunjukkan bahwa penulis belum tahu jawabannya"
+        },
+        {
+          "id": "d",
+          "text": "membuat pembaca penasaran dengan hal yang sering dilihatnya"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Pertanyaan itu menghubungkan bacaan dengan pengalaman sehari-hari sehingga pembaca ingin tahu jawabannya. Penulis sendiri sudah tahu, karena ia menjelaskannya pada paragraf berikutnya."
+    }
+  ]
+}

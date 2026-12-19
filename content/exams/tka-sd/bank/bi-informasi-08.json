@@ -1,0 +1,680 @@
+{
+  "batch": "bi-informasi-08",
+  "note": "Bahasa Indonesia - Teks informasi: news feature, culture report, formal letter, architecture",
+  "stimuli": [
+    {
+      "id": "bi-stim-0078",
+      "subject": "bahasa_indonesia",
+      "title": "Saringan Air Buatan Siswa",
+      "textType": "teks_informasi",
+      "body": "Air sungai di dekat SD Batu Ampar berwarna cokelat setiap musim hujan. Padahal, sebagian warga masih memakainya untuk mencuci. Keadaan itu mendorong lima siswa kelas VI membuat saringan air sederhana.\n\nSaringan dibuat dari galon bekas yang dipotong bagian bawahnya, lalu dibalik. Dari bawah ke atas, siswa menyusun ijuk, kerikil, arang, pasir halus, dan kerikil lagi. Air sungai dituang dari atas dan menetes perlahan melalui setiap lapisan.\n\nPercobaan pertama gagal. Air yang keluar justru berwarna hitam. \"Ternyata arangnya belum kami cuci,\" kata Salsa, anggota kelompok. Setelah arang dan pasir dicuci berkali-kali, barulah air yang keluar tampak bening.\n\nBu Retno, guru pembimbing, mengingatkan bahwa air yang bening belum tentu bebas kuman. \"Air ini boleh untuk mencuci dan menyiram, tetapi jangan diminum sebelum dimasak,\" ujarnya.\n\nKini, empat rumah warga memasang saringan serupa. Biayanya murah karena hampir semua bahannya tersedia di sekitar desa. Pasir di dalam saringan perlu dicuci setiap dua minggu agar air tetap mengalir lancar. Kelompok Salsa sedang menulis panduan bergambar supaya warga lain dapat membuatnya sendiri."
+    },
+    {
+      "id": "bi-stim-0079",
+      "subject": "bahasa_indonesia",
+      "title": "Warna-Warni Tenun Ikat Sumba",
+      "textType": "teks_informasi",
+      "body": "Selembar kain tenun ikat Sumba dapat dikerjakan berbulan-bulan. Lamanya pengerjaan bukan hanya karena menenun, melainkan juga karena proses pewarnaannya.\n\nSebelum ditenun, benang diikat dengan tali sesuai dengan pola yang diinginkan. Bagian yang diikat tidak terkena warna ketika benang dicelupkan. Setelah pencelupan selesai, ikatan dibuka, lalu bagian lain diikat dan dicelup dengan warna berikutnya. Dari cara mengikat inilah nama *tenun ikat* berasal.\n\nBanyak penenun masih memakai pewarna dari alam. Warna biru diperoleh dari daun nila, sedangkan warna merah berasal dari akar mengkudu. Untuk mendapatkan merah yang tua, benang harus dicelup dan dijemur berulang kali. Pewarna buatan jauh lebih cepat, tetapi warnanya kurang diminati para pencinta kain tradisional.\n\nGambar pada kain juga mempunyai arti. Gambar kuda, misalnya, melambangkan keberanian dan kedudukan yang terhormat. Orang Sumba memang akrab dengan kuda dalam kehidupan sehari-hari.\n\nDahulu, kain ini terutama dipakai dalam upacara adat. Sekarang, kain tenun ikat juga dijadikan tas, selendang, dan hiasan dinding. Beberapa penenun mengajari remaja desa agar keterampilan ini tidak hilang."
+    },
+    {
+      "id": "bi-stim-0080",
+      "subject": "bahasa_indonesia",
+      "title": "Surat untuk Kepala Desa",
+      "textType": "teks_informasi",
+      "body": "Sukamaju, 4 Agustus\n\nYth. Kepala Desa Sukamaju\ndi tempat\n\nDengan hormat,\n\nKami, siswa kelas VI SD Sukamaju 2, ingin menyampaikan keadaan jembatan bambu di Dusun Kidul. Jembatan itu kami lewati setiap hari untuk berangkat dan pulang sekolah.\n\nSejak banjir bulan lalu, tiga batang bambu di bagian tengah patah. Pegangan di sebelah kiri juga sudah lepas. Minggu yang lalu, seorang adik kelas terpeleset dan kakinya terkilir. Jika hujan turun, sebagian siswa memilih berjalan memutar lewat jalan raya. Jaraknya dua kilometer lebih jauh sehingga mereka sering terlambat.\n\nKami mengusulkan agar jembatan tersebut segera diperbaiki. Orang tua kami bersedia membantu bekerja bakti, dan Pak Karso bersedia menyumbangkan bambu dari kebunnya. Kami berharap desa dapat menyediakan paku, tali, dan seorang tukang yang berpengalaman.\n\nBersama surat ini, kami lampirkan tiga foto keadaan jembatan. Atas perhatian Bapak, kami mengucapkan terima kasih.\n\nHormat kami,\nKetua kelas VI\n\nDewi Anjani"
+    },
+    {
+      "id": "bi-stim-0081",
+      "subject": "bahasa_indonesia",
+      "title": "Rumah Adat yang Tahan Gempa",
+      "textType": "teks_informasi",
+      "body": "Pulau Nias di Sumatra Utara sering diguncang gempa. Pada tahun 2005, gempa besar merobohkan banyak bangunan beton di pulau itu. Namun, sejumlah rumah adat yang disebut *omo hada* tetap berdiri. Mengapa rumah kayu itu mampu bertahan?\n\nRahasianya terletak pada cara membangunnya. Tiang-tiang *omo hada* tidak ditanam di dalam tanah, tetapi diletakkan di atas batu datar. Ketika tanah berguncang, tiang dapat bergeser sedikit sehingga tidak patah.\n\nDi bawah lantai, selain tiang tegak, terdapat pula tiang-tiang yang dipasang miring membentuk huruf X. Tiang miring ini menahan rumah agar tidak roboh ke samping. Selain itu, balok-baloknya disambung dengan pasak kayu, bukan paku. Sambungan seperti itu lentur. Saat gempa, seluruh rangka rumah bergoyang bersama-sama, lalu kembali ke tempatnya.\n\nPara ahli bangunan mempelajari cara ini untuk merancang rumah modern di daerah rawan gempa. Akan tetapi, *omo hada* makin sedikit. Kayu besar sulit didapat dan biaya perawatannya mahal. Tukang yang menguasai cara membangunnya pun tinggal beberapa orang. Padahal, rumah ini menyimpan pengetahuan yang sudah teruji selama ratusan tahun."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-info-0160",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0078",
+      "stem": "Percobaan pertama kelompok Salsa gagal karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lapisan kerikilnya terlalu tebal"
+        },
+        {
+          "id": "b",
+          "text": "arangnya belum dicuci"
+        },
+        {
+          "id": "c",
+          "text": "galonnya bocor di bagian bawah"
+        },
+        {
+          "id": "d",
+          "text": "air sungainya terlalu kotor"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Salsa menjelaskan bahwa arang belum dicuci, sehingga serbuk hitamnya terbawa air. Setelah arang dan pasir dicuci berkali-kali, air yang keluar menjadi bening."
+    },
+    {
+      "id": "bi-info-0161",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0078",
+      "stem": "Pesan Bu Retno menunjukkan bahwa saringan tersebut ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hanya dapat dipakai pada saat musim hujan"
+        },
+        {
+          "id": "b",
+          "text": "menyaring kotoran, tetapi belum tentu menghilangkan kuman"
+        },
+        {
+          "id": "c",
+          "text": "membuat air menjadi lebih kotor daripada sebelumnya"
+        },
+        {
+          "id": "d",
+          "text": "menghasilkan air yang langsung aman untuk diminum"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Air sudah bening, artinya lumpur tersaring. Namun, Bu Retno meminta air dimasak dahulu sebelum diminum karena kuman sangat kecil dan bisa saja lolos dari saringan."
+    },
+    {
+      "id": "bi-info-0162",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0078",
+      "stem": "Sikap apa saja yang ditunjukkan kelompok Salsa dalam membuat saringan air? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Menolak nasihat guru"
+        },
+        {
+          "id": "b",
+          "text": "Mau membagikan pengetahuan"
+        },
+        {
+          "id": "c",
+          "text": "Mengutamakan keuntungan uang"
+        },
+        {
+          "id": "d",
+          "text": "Tidak menyerah ketika gagal"
+        },
+        {
+          "id": "e",
+          "text": "Peduli terhadap masalah warga"
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanation": "Mereka tergerak karena warga memakai air keruh, mencoba lagi setelah gagal, dan menulis panduan untuk warga lain. Teks tidak menyebutkan mereka menjual saringan atau menolak nasihat guru."
+    },
+    {
+      "id": "bi-info-0163",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0078",
+      "stem": "Bahan yang terletak paling bawah pada saringan itu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pasir halus"
+        },
+        {
+          "id": "b",
+          "text": "kerikil"
+        },
+        {
+          "id": "c",
+          "text": "ijuk"
+        },
+        {
+          "id": "d",
+          "text": "arang"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Kuncinya pada kata *dari bawah ke atas*: ijuk, kerikil, arang, pasir halus, lalu kerikil lagi. Bahan yang disebut pertama, yaitu ijuk, berada paling bawah."
+    },
+    {
+      "id": "bi-info-0164",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0078",
+      "stem": "Panduan bergambar yang ditulis kelompok Salsa akan lebih bermanfaat bagi warga jika memuat ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "cerita tentang asal-usul nama desa mereka"
+        },
+        {
+          "id": "b",
+          "text": "nama semua siswa yang bersekolah di sana"
+        },
+        {
+          "id": "c",
+          "text": "urutan lapisan dan jadwal mencuci pasir"
+        },
+        {
+          "id": "d",
+          "text": "daftar harga air minum dalam kemasan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Warga membaca panduan itu supaya dapat membuat dan merawat saringan sendiri. Jadi, yang mereka perlukan adalah urutan lapisan dan kapan pasir harus dicuci agar air tetap lancar."
+    },
+    {
+      "id": "bi-info-0165",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0079",
+      "stem": "Warna merah pada tenun ikat Sumba diperoleh dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "akar mengkudu"
+        },
+        {
+          "id": "b",
+          "text": "kulit kuda"
+        },
+        {
+          "id": "c",
+          "text": "tali pengikat"
+        },
+        {
+          "id": "d",
+          "text": "daun nila"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Paragraf ketiga menyebut warna merah berasal dari akar mengkudu, sedangkan warna biru dari daun nila."
+    },
+    {
+      "id": "bi-info-0166",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0079",
+      "stem": "Mengapa benang diikat sebelum dicelupkan ke dalam pewarna?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Supaya warna merah menjadi lebih tua"
+        },
+        {
+          "id": "b",
+          "text": "Supaya benang lebih kuat saat ditenun"
+        },
+        {
+          "id": "c",
+          "text": "Supaya bagian tertentu tidak terkena warna"
+        },
+        {
+          "id": "d",
+          "text": "Supaya benang lebih cepat kering"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Bagian yang diikat tidak terkena warna ketika dicelupkan, sehingga terbentuk pola. Warna merah tua diperoleh dengan mencelup dan menjemur berulang kali, bukan dengan mengikat."
+    },
+    {
+      "id": "bi-info-0167",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0079",
+      "stem": "Tentukan apakah setiap pernyataan tentang pewarna berikut sesuai dengan **pewarna alam** atau **pewarna buatan** menurut teks.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Lebih diminati pencinta kain tradisional."
+        },
+        {
+          "id": "s2",
+          "text": "Bahannya berasal dari tumbuhan."
+        },
+        {
+          "id": "s3",
+          "text": "Prosesnya jauh lebih cepat."
+        }
+      ],
+      "categories": [
+        {
+          "id": "pewarna_alam",
+          "label": "Pewarna alam"
+        },
+        {
+          "id": "pewarna_buatan",
+          "label": "Pewarna buatan"
+        }
+      ],
+      "answer": {
+        "s1": "pewarna_alam",
+        "s2": "pewarna_alam",
+        "s3": "pewarna_buatan"
+      },
+      "explanation": "Pewarna alam dibuat dari daun nila dan akar mengkudu, prosesnya lama, tetapi lebih diminati. Pewarna buatan jauh lebih cepat, tetapi warnanya kurang diminati pencinta kain tradisional."
+    },
+    {
+      "id": "bi-info-0168",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0079",
+      "stem": "Gambar kuda dipilih sebagai lambang keberanian pada tenun ikat kemungkinan karena kuda ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dekat dengan kehidupan orang Sumba"
+        },
+        {
+          "id": "b",
+          "text": "menghasilkan bahan untuk pewarna merah"
+        },
+        {
+          "id": "c",
+          "text": "mudah digambar di atas selembar kain"
+        },
+        {
+          "id": "d",
+          "text": "hanya dipakai dalam upacara adat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Paragraf keempat menghubungkan gambar kuda dengan kenyataan bahwa orang Sumba akrab dengan kuda setiap hari. Sesuatu yang dekat dan dihargai wajar bila dijadikan lambang. Pilihan lain tidak didukung teks."
+    },
+    {
+      "id": "bi-info-0169",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0079",
+      "stem": "Usaha yang paling mendukung agar keterampilan menenun tidak hilang, sesuai dengan isi teks, adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mengajarkan cara menenun kepada remaja"
+        },
+        {
+          "id": "b",
+          "text": "memakai kain tenun hanya saat upacara adat"
+        },
+        {
+          "id": "c",
+          "text": "mengganti pewarna alam dengan pewarna buatan"
+        },
+        {
+          "id": "d",
+          "text": "menyimpan semua kain lama di lemari kaca"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Yang harus dijaga adalah *keterampilannya*, jadi harus ada orang yang belajar menenun. Teks menyebut penenun mengajari remaja desa. Menyimpan kain hanya menjaga bendanya, bukan keterampilannya."
+    },
+    {
+      "id": "bi-info-0170",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0080",
+      "stem": "Surat tersebut ditulis oleh siswa untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "meminta izin tidak masuk sekolah"
+        },
+        {
+          "id": "b",
+          "text": "mengusulkan perbaikan jembatan"
+        },
+        {
+          "id": "c",
+          "text": "mengundang kepala desa ke sekolah"
+        },
+        {
+          "id": "d",
+          "text": "mengucapkan terima kasih atas bantuan"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Inti surat ada pada kalimat \"Kami mengusulkan agar jembatan tersebut segera diperbaiki\". Ucapan terima kasih hanya menjadi penutup surat yang sopan."
+    },
+    {
+      "id": "bi-info-0171",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0080",
+      "stem": "Kerusakan jembatan apa saja yang disebutkan dalam surat? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pegangan di sebelah kiri lepas."
+        },
+        {
+          "id": "b",
+          "text": "Seluruh jembatan hanyut terbawa banjir."
+        },
+        {
+          "id": "c",
+          "text": "Tali pengikat di ujung jembatan putus."
+        },
+        {
+          "id": "d",
+          "text": "Tiga batang bambu di bagian tengah patah."
+        }
+      ],
+      "answer": [
+        "a",
+        "d"
+      ],
+      "explanation": "Surat menyebut dua kerusakan: tiga batang bambu patah dan pegangan kiri lepas. Jembatan masih ada dan masih dilewati. Tali disebut sebagai bahan yang diminta, bukan bagian yang putus."
+    },
+    {
+      "id": "bi-info-0172",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0080",
+      "stem": "Bagian surat yang membuat usulan siswa lebih mudah dikabulkan adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "penulisan tanggal di bagian atas surat"
+        },
+        {
+          "id": "b",
+          "text": "kesediaan warga untuk menyumbang tenaga dan bambu"
+        },
+        {
+          "id": "c",
+          "text": "permintaan agar desa membayar seluruh biaya"
+        },
+        {
+          "id": "d",
+          "text": "keterangan bahwa mereka adalah siswa kelas VI"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Dengan tenaga dan bambu dari warga, desa hanya perlu menyediakan paku, tali, dan tukang. Usulan menjadi lebih ringan sehingga lebih mudah dikabulkan. Siswa tidak meminta desa menanggung semuanya."
+    },
+    {
+      "id": "bi-info-0173",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0080",
+      "stem": "Siswa melampirkan tiga foto dalam surat itu dengan tujuan ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memperkenalkan wajah siswa kelas VI"
+        },
+        {
+          "id": "b",
+          "text": "membuat surat tampak lebih panjang"
+        },
+        {
+          "id": "c",
+          "text": "menunjukkan hasil perbaikan jembatan"
+        },
+        {
+          "id": "d",
+          "text": "membuktikan keadaan jembatan yang sebenarnya"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Foto memperlihatkan kerusakan secara langsung, sehingga kepala desa dapat percaya dan memahami keadaannya. Jembatan belum diperbaiki, jadi foto itu bukan hasil perbaikan."
+    },
+    {
+      "id": "bi-info-0174",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0080",
+      "stem": "Kalimat \"Pokoknya jembatan harus selesai minggu ini!\" tidak cocok dimasukkan ke dalam surat itu karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "tidak membahas masalah jembatan"
+        },
+        {
+          "id": "b",
+          "text": "terdengar memaksa dan kurang sopan"
+        },
+        {
+          "id": "c",
+          "text": "memakai kata yang sulit dipahami"
+        },
+        {
+          "id": "d",
+          "text": "terlalu panjang untuk sebuah surat"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Surat resmi kepada kepala desa memakai bahasa yang santun, seperti *kami mengusulkan* dan *kami berharap*. Kata *pokoknya* dan *harus* bernada memaksa. Kalimat itu pendek, mudah dipahami, dan memang membahas jembatan."
+    },
+    {
+      "id": "bi-info-0175",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0081",
+      "stem": "Tiang rumah *omo hada* diletakkan di atas ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "balok beton"
+        },
+        {
+          "id": "b",
+          "text": "pasak kayu"
+        },
+        {
+          "id": "c",
+          "text": "tanah galian"
+        },
+        {
+          "id": "d",
+          "text": "batu datar"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Paragraf kedua menyebut tiang tidak ditanam di dalam tanah, tetapi diletakkan di atas batu datar. Pasak kayu dipakai untuk menyambung balok."
+    },
+    {
+      "id": "bi-info-0176",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0081",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang *omo hada*.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Jumlah rumah ini makin lama makin banyak."
+        },
+        {
+          "id": "s2",
+          "text": "Balok-baloknya disambung dengan paku besi."
+        },
+        {
+          "id": "s3",
+          "text": "Tiang miring mencegah rumah roboh ke samping."
+        },
+        {
+          "id": "s4",
+          "text": "Rangka rumah ikut bergoyang saat terjadi gempa."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "salah",
+        "s2": "salah",
+        "s3": "benar",
+        "s4": "benar"
+      },
+      "explanation": "Balok disambung dengan pasak kayu, bukan paku. Tiang miring menahan rumah dari samping dan rangkanya lentur sehingga ikut bergoyang. Paragraf terakhir menyebut *omo hada* makin sedikit."
+    },
+    {
+      "id": "bi-info-0177",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0081",
+      "stem": "Berdasarkan teks, bangunan di daerah rawan gempa sebaiknya dibuat ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "dengan tiang yang ditanam sedalam mungkin"
+        },
+        {
+          "id": "b",
+          "text": "sangat kaku sehingga tidak dapat bergerak"
+        },
+        {
+          "id": "c",
+          "text": "setinggi mungkin agar jauh dari tanah"
+        },
+        {
+          "id": "d",
+          "text": "lentur sehingga dapat mengikuti guncangan"
+        }
+      ],
+      "answer": "d",
+      "explanation": "*Omo hada* bertahan justru karena dapat bergeser dan bergoyang, lalu kembali ke tempatnya. Teks membandingkannya dengan bangunan beton yang banyak roboh. Jadi, kelenturanlah yang perlu ditiru."
+    },
+    {
+      "id": "bi-info-0178",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0081",
+      "stem": "Mengapa jumlah *omo hada* makin sedikit? Pilihlah semua jawaban yang benar menurut teks.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tukang yang menguasainya tinggal sedikit."
+        },
+        {
+          "id": "b",
+          "text": "Biaya perawatannya mahal."
+        },
+        {
+          "id": "c",
+          "text": "Kayu besar sulit didapat."
+        },
+        {
+          "id": "d",
+          "text": "Para ahli melarang pembangunannya."
+        },
+        {
+          "id": "e",
+          "text": "Semua rumah itu roboh karena gempa."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Tiga penyebab disebutkan pada paragraf terakhir. Sejumlah rumah adat justru tetap berdiri saat gempa 2005, dan para ahli malah mempelajari cara membangunnya."
+    },
+    {
+      "id": "bi-info-0179",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_informasi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0081",
+      "stem": "Kalimat terakhir teks menunjukkan bahwa penulis menganggap *omo hada* ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "terlalu mahal untuk dipelajari"
+        },
+        {
+          "id": "b",
+          "text": "sudah kuno dan perlu diganti"
+        },
+        {
+          "id": "c",
+          "text": "kurang aman untuk ditinggali"
+        },
+        {
+          "id": "d",
+          "text": "berharga dan patut dilestarikan"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Penulis memakai kata *padahal* dan menyebut \"pengetahuan yang sudah teruji selama ratusan tahun\". Nadanya menyayangkan bahwa rumah ini makin sedikit, jadi ia menganggapnya berharga."
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "batch": "bi-fiksi-06",
+  "note": "Bahasa Indonesia - Teks fiksi: play script, pantun, mystery story, science fiction",
+  "stimuli": [
+    {
+      "id": "bi-stim-0086",
+      "subject": "bahasa_indonesia",
+      "title": "Poster yang Belum Selesai",
+      "textType": "teks_fiksi",
+      "body": "*Ruang kelas, sepulang sekolah. Di atas meja ada karton putih, pensil warna, dan gunting. Tari, Yoga, dan Melki duduk mengelilingi meja.*\n\nTari: (melihat jam dinding) Sudah pukul dua. Besok poster ini harus dikumpulkan, tetapi kartonnya masih kosong.\n\nYoga: (meletakkan kepala di meja) Aku sudah mengusulkan gambar roket. Kalian tidak mau.\n\nMelki: Temanya hemat listrik, Yoga. Apa hubungannya dengan roket?\n\nYoga: Roket itu keren! Orang pasti berhenti dan melihat poster kita.\n\nTari: (diam sebentar, lalu mengambil pensil) Tunggu. Bagaimana kalau roketnya berbentuk lampu hemat energi? Tulisannya: \"Hemat listrik hari ini, masa depan melesat tinggi!\"\n\nMelki: (menepuk meja) Nah! Aku bisa menulis hurufnya. Yoga yang menggambar roket.\n\nYoga: (mengangkat kepala, tersenyum) Serius? Roket lampu?\n\nTari: Serius. Idemu yang membuat orang berhenti melihat, ide Melki yang menjaga agar temanya tidak melenceng.\n\n*Yoga menarik karton ke hadapannya dan mulai membuat garis. Melki meraut pensil. Dari luar terdengar suara penjaga sekolah menyapu halaman.*\n\nMelki: (berbisik kepada Tari) Kalau dari tadi begini, kita sudah pulang.\n\nTari: (tertawa kecil) Kalau dari tadi begini, tidak akan ada roket lampu."
+    },
+    {
+      "id": "bi-stim-0087",
+      "subject": "bahasa_indonesia",
+      "title": "Pantun Bersih Desa",
+      "textType": "teks_fiksi",
+      "body": "Pergi ke ladang membawa cangkul,\nSinggah sebentar di rumah Pak Lurah.\nHari Minggu mari berkumpul,\nBersama-sama mengangkat sampah.\n\nBuah kedondong buah delima,\nDipetik Adik di hari Selasa.\nPekerjaan berat dikerjakan bersama,\nLelah di badan tidak terasa.\n\nBurung merpati terbang ke sawah,\nHinggap di dahan sambil berdua.\nJangan menunggu orang memerintah,\nMulailah dari diri kita.\n\nAnak ayam mencari induknya,\nInduknya pergi ke tepi kali.\nDesa yang bersih banyak untungnya,\nNyamuk pun enggan datang kembali."
+    },
+    {
+      "id": "bi-stim-0088",
+      "subject": "bahasa_indonesia",
+      "title": "Suara dari Loteng",
+      "textType": "teks_fiksi",
+      "body": "Duk. Duk. Srek.\n\nMira menarik selimut sampai ke hidung. Sudah tiga malam suara itu terdengar dari loteng rumah Nenek. Anehnya, suara itu hanya datang ketika hujan.\n\n\"Rumah tua memang suka berbunyi,\" kata Nenek sambil tersenyum. Namun, Mira melihat Nenek melirik ke langit-langit juga.\n\nMalam keempat, Mira mengambil senter. Kakinya gemetar di setiap anak tangga. Di loteng, bau kayu basah menusuk hidung. Cahaya senternya menyapu kardus-kardus, kursi patah, lalu berhenti pada sepasang mata yang menyala hijau.\n\nMira hampir menjerit. Mata itu berkedip. \"Meong,\" terdengar suara lirih.\n\nSeekor induk kucing berbaring di dalam koper tua Kakek. Tiga anaknya menggeliat di perutnya. Di atas mereka, satu genting bergeser. Setiap kali hujan turun dan air menetes, induk kucing itu menyeret kopernya sedikit demi sedikit ke tempat yang kering. Duk. Duk. Srek.\n\nMira berjongkok. Rasa takutnya lenyap, berganti dengan sesuatu yang hangat di dada. Ia menggeser koper itu jauh dari tetesan air, lalu membentangkan selimutnya sendiri di atasnya.\n\nPaginya, Nenek menemukan Mira tertidur di kursi dapur tanpa selimut. \"Nek,\" gumam Mira setengah sadar, \"di loteng ada empat tamu. Gentingnya harus kita betulkan.\""
+    },
+    {
+      "id": "bi-stim-0089",
+      "subject": "bahasa_indonesia",
+      "title": "Robot Penjaga Perpustakaan",
+      "textType": "teks_fiksi",
+      "body": "Tahun 2090, perpustakaan kota dijaga oleh robot bernama Aksa. Ia dapat menemukan buku mana pun dalam tiga detik. Namun, sudah berbulan-bulan tidak ada pengunjung. Semua orang membaca lewat layar di rumah.\n\nSuatu sore, seorang anak perempuan masuk dengan baju basah kuyup. Namanya Lintang. \"Aku hanya berteduh,\" katanya.\n\n\"Berteduh tidak tercantum dalam daftar layanan,\" jawab Aksa. \"Apakah Anda mencari buku?\"\n\nLintang menggeleng. Matanya menjelajahi rak-rak yang menjulang. \"Nenekku dulu sering bercerita tentang buku yang ada bekas bunga keringnya. Aku tidak tahu judulnya.\"\n\nLampu di dada Aksa berkedip-kedip. Tanpa judul, ia tidak dapat mencari. Seharusnya ia menjawab, \"Data tidak ditemukan.\" Akan tetapi, entah mengapa, ia malah berkata, \"Kita cari bersama.\"\n\nMereka membuka buku satu per satu. Lintang membacakan kalimat-kalimat lucu, dan Aksa menirukan suara naga. Sudah larut ketika sekuntum melati kering jatuh dari sebuah buku dongeng. Di halaman pertamanya tertulis nama Nenek.\n\nLintang memeluk buku itu lama sekali. Aksa mencatat di dalam ingatannya: pencarian terlama yang pernah dilakukan, tiga jam dua belas menit. Lalu, untuk pertama kalinya, ia menambahkan catatan yang tidak diperintahkan siapa pun: *pencarian terbaik*."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bi-fik-0090",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0086",
+      "stem": "Tema poster yang harus dibuat oleh ketiga anak itu adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "hemat listrik"
+        },
+        {
+          "id": "b",
+          "text": "kebersihan sekolah"
+        },
+        {
+          "id": "c",
+          "text": "masa depan bangsa"
+        },
+        {
+          "id": "d",
+          "text": "penjelajahan angkasa"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Melki mengingatkan, \"Temanya hemat listrik, Yoga.\" Roket hanyalah gambar yang diusulkan Yoga, bukan tema posternya."
+    },
+    {
+      "id": "bi-fik-0091",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0086",
+      "stem": "Tulisan di dalam tanda kurung, misalnya \"(meletakkan kepala di meja)\", berfungsi sebagai petunjuk tentang ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "gerak atau cara tokoh berbicara"
+        },
+        {
+          "id": "b",
+          "text": "kalimat yang harus diucapkan tokoh"
+        },
+        {
+          "id": "c",
+          "text": "tempat terjadinya seluruh adegan"
+        },
+        {
+          "id": "d",
+          "text": "pendapat penonton tentang tokoh"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dalam naskah drama, kalimat di dalam kurung tidak diucapkan. Tulisan itu memberi tahu pemain apa yang harus dilakukan atau bagaimana cara mengucapkan dialognya."
+    },
+    {
+      "id": "bi-fik-0092",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0086",
+      "stem": "Mengapa usul Tari dapat diterima oleh Yoga dan Melki? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tari adalah ketua kelas yang harus dipatuhi."
+        },
+        {
+          "id": "b",
+          "text": "Yoga dan Melki tidak mempunyai usul sendiri."
+        },
+        {
+          "id": "c",
+          "text": "Gambar roket dari Yoga tetap dipakai."
+        },
+        {
+          "id": "d",
+          "text": "Tema hemat listrik yang diingatkan Melki tetap terjaga."
+        }
+      ],
+      "answer": [
+        "c",
+        "d"
+      ],
+      "explanation": "Roket berbentuk lampu menggabungkan keinginan Yoga dan kekhawatiran Melki. Naskah tidak menyebut Tari ketua kelas, dan Yoga jelas mempunyai usul sendiri."
+    },
+    {
+      "id": "bi-fik-0093",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0086",
+      "stem": "Perkataan Tari pada akhir drama, \"Kalau dari tadi begini, tidak akan ada roket lampu\", bermakna bahwa ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "mereka seharusnya pulang lebih awal seperti biasa"
+        },
+        {
+          "id": "b",
+          "text": "Yoga dan Melki selalu membuat pekerjaan terlambat"
+        },
+        {
+          "id": "c",
+          "text": "perbedaan pendapat dapat melahirkan gagasan yang baik"
+        },
+        {
+          "id": "d",
+          "text": "poster itu sebaiknya dikerjakan oleh satu orang saja"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Roket lampu muncul karena Yoga dan Melki berbeda pendapat. Tanpa perdebatan itu, Tari tidak akan menemukan jalan tengahnya. Jadi, perbedaan pendapat ternyata berguna."
+    },
+    {
+      "id": "bi-fik-0094",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0086",
+      "stem": "Sikap Tari yang patut ditiru ketika bekerja dalam kelompok adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "memilih ide teman yang paling dekat dengannya"
+        },
+        {
+          "id": "b",
+          "text": "menunggu sampai teman-temannya berhenti berdebat"
+        },
+        {
+          "id": "c",
+          "text": "mengerjakan semua tugas tanpa bantuan teman"
+        },
+        {
+          "id": "d",
+          "text": "mencari jalan tengah dan menghargai setiap ide"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Tari menggabungkan ide kedua temannya, lalu menyebut jasa masing-masing. Ia tidak memihak dan tidak mengerjakan semuanya sendiri."
+    },
+    {
+      "id": "bi-fik-0095",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0087",
+      "stem": "Isi pantun pada bait pertama adalah ajakan untuk ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pergi ke ladang membawa cangkul"
+        },
+        {
+          "id": "b",
+          "text": "bekerja bakti membersihkan sampah"
+        },
+        {
+          "id": "c",
+          "text": "berlibur bersama pada hari Minggu"
+        },
+        {
+          "id": "d",
+          "text": "berkunjung ke rumah Pak Lurah"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Dalam pantun, larik pertama dan kedua adalah sampiran, sedangkan isinya ada pada larik ketiga dan keempat: berkumpul pada hari Minggu dan mengangkat sampah bersama-sama."
+    },
+    {
+      "id": "bi-fik-0096",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0087",
+      "stem": "Bagian sampiran pada bait kedua adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "\"Pekerjaan berat dikerjakan bersama, / Lelah di badan tidak terasa.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Buah kedondong buah delima, / Lelah di badan tidak terasa.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Dipetik Adik di hari Selasa. / Pekerjaan berat dikerjakan bersama,\""
+        },
+        {
+          "id": "d",
+          "text": "\"Buah kedondong buah delima, / Dipetik Adik di hari Selasa.\""
+        }
+      ],
+      "answer": "d",
+      "explanation": "Sampiran selalu berada pada dua larik pertama. Bagian ini menyiapkan bunyi akhir (*delima*, *Selasa*) yang sesuai dengan larik isi (*bersama*, *terasa*)."
+    },
+    {
+      "id": "bi-fik-0097",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0087",
+      "stem": "Sikap yang sesuai dengan isi bait ketiga adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Budi membersihkan selokan setelah dimarahi ayahnya."
+        },
+        {
+          "id": "b",
+          "text": "Joko menyuruh adiknya membuang sampah miliknya."
+        },
+        {
+          "id": "c",
+          "text": "Wati memungut sampah di kelas tanpa disuruh guru."
+        },
+        {
+          "id": "d",
+          "text": "Rini menunggu giliran piket baru mau menyapu kelas."
+        }
+      ],
+      "answer": "c",
+      "explanation": "Bait ketiga berpesan agar tidak menunggu perintah dan mulai dari diri sendiri. Wati bertindak atas kemauan sendiri, sedangkan yang lain menunggu dimarahi, menunggu giliran, atau menyuruh orang lain."
+    },
+    {
+      "id": "bi-fik-0098",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0087",
+      "stem": "Ciri pantun apa saja yang terdapat pada teks tersebut? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Setiap bait terdiri atas empat larik."
+        },
+        {
+          "id": "b",
+          "text": "Larik ketiga dan keempat merupakan isi."
+        },
+        {
+          "id": "c",
+          "text": "Dua larik pertama merupakan sampiran."
+        },
+        {
+          "id": "d",
+          "text": "Setiap bait mempunyai judul sendiri."
+        },
+        {
+          "id": "e",
+          "text": "Semua larik dalam satu bait berisi nasihat."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Pantun terdiri atas empat larik per bait: dua larik sampiran dan dua larik isi. Judul hanya satu untuk seluruh pantun, dan nasihat hanya ada di larik isi, bukan di semua larik."
+    },
+    {
+      "id": "bi-fik-0099",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0087",
+      "stem": "Dua larik isi yang paling cocok untuk melengkapi sampiran \"Beli pepaya di kota Garut, / Dibawa pulang dalam keranjang\" dan sesuai dengan tema pantun tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "\"Jika rajin membaca buku, / Banyak ilmu akan didapat.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Jika sampah tidak diangkut, / Banyak penyakit akan datang.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Kalau hujan turun di sore hari, / Jangan lupa membawa payung.\""
+        },
+        {
+          "id": "d",
+          "text": "\"Mari kita membersihkan desa, / Supaya hidup menjadi sehat.\""
+        }
+      ],
+      "answer": "b",
+      "explanation": "Bunyi akhir sampiran adalah *-ut* (Garut) dan *-ang* (keranjang). Larik isi harus berakhir dengan bunyi yang sama: *diangkut* dan *datang*. Temanya juga tentang kebersihan. Pilihan tentang membersihkan desa temanya cocok, tetapi sajaknya tidak."
+    },
+    {
+      "id": "bi-fik-0100",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0088",
+      "stem": "Suara yang didengar Mira dari loteng berasal dari ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "kursi patah yang tertiup angin"
+        },
+        {
+          "id": "b",
+          "text": "genting yang jatuh ke lantai"
+        },
+        {
+          "id": "c",
+          "text": "langkah kaki Nenek di malam hari"
+        },
+        {
+          "id": "d",
+          "text": "koper yang diseret induk kucing"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Induk kucing menyeret koper ke tempat kering setiap kali air menetes. Itulah sumber bunyi \"Duk. Duk. Srek.\" Genting hanya bergeser, tidak jatuh."
+    },
+    {
+      "id": "bi-fik-0101",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0088",
+      "stem": "Mengapa suara itu hanya terdengar ketika hujan?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Induk kucing memindahkan koper agar tidak terkena tetesan air."
+        },
+        {
+          "id": "b",
+          "text": "Nenek naik ke loteng untuk membetulkan genting yang bergeser."
+        },
+        {
+          "id": "c",
+          "text": "Induk kucing takut mendengar suara petir yang menggelegar."
+        },
+        {
+          "id": "d",
+          "text": "Anak-anak kucing baru bangun ketika udara menjadi dingin."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Karena ada genting yang bergeser, air hanya menetes saat hujan. Pada saat itulah induk kucing menyeret koper ke tempat yang kering demi anak-anaknya. Petir tidak disebutkan dalam cerita."
+    },
+    {
+      "id": "bi-fik-0102",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0088",
+      "stem": "Kalimat yang menunjukkan bahwa Mira merasa takut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "\"Tiga anaknya menggeliat di perutnya.\""
+        },
+        {
+          "id": "b",
+          "text": "\"Di loteng, bau kayu basah menusuk hidung.\""
+        },
+        {
+          "id": "c",
+          "text": "\"Ia menggeser koper itu jauh dari tetesan air.\""
+        },
+        {
+          "id": "d",
+          "text": "\"Kakinya gemetar di setiap anak tangga.\""
+        }
+      ],
+      "answer": "d",
+      "explanation": "Kaki yang gemetar adalah tanda takut yang digambarkan melalui gerak tubuh. Kalimat lain menggambarkan tindakan menolong, suasana loteng, dan keadaan anak kucing."
+    },
+    {
+      "id": "bi-fik-0103",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stimulusId": "bi-stim-0088",
+      "stem": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang cerita \"Suara dari Loteng\".",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Mira tidur tanpa selimut karena selimutnya diberikan kepada kucing."
+        },
+        {
+          "id": "s2",
+          "text": "Nenek sudah tahu sejak awal bahwa ada kucing di loteng."
+        },
+        {
+          "id": "s3",
+          "text": "Yang dimaksud \"empat tamu\" adalah induk kucing dan tiga anaknya."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar"
+      },
+      "explanation": "Satu induk dan tiga anak kucing berjumlah empat. Mira membentangkan selimutnya di atas koper, jadi ia tidur tanpa selimut. Nenek menyangka suara itu berasal dari rumah tua dan ikut melirik ke langit-langit, tandanya ia juga tidak tahu."
+    },
+    {
+      "id": "bi-fik-0104",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0088",
+      "stem": "Pengarang tidak langsung menjelaskan asal suara pada awal cerita. Akibatnya bagi pembaca adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "pembaca tahu akhir cerita sejak paragraf pertama"
+        },
+        {
+          "id": "b",
+          "text": "pembaca sulit mengenali tokoh utama cerita"
+        },
+        {
+          "id": "c",
+          "text": "pembaca ikut menebak-nebak dan merasa tegang"
+        },
+        {
+          "id": "d",
+          "text": "pembaca menganggap Nenek sebagai tokoh jahat"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Cerita dibuka dengan bunyi misterius dan petunjuk \"hanya datang ketika hujan\". Dengan menunda jawabannya, pengarang membuat pembaca penasaran dan ikut tegang bersama Mira."
+    },
+    {
+      "id": "bi-fik-0105",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "tekstual",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stimulusId": "bi-stim-0089",
+      "stem": "Lintang masuk ke perpustakaan pada mulanya karena ingin ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "bertemu dengan robot"
+        },
+        {
+          "id": "b",
+          "text": "mencari neneknya"
+        },
+        {
+          "id": "c",
+          "text": "berteduh dari hujan"
+        },
+        {
+          "id": "d",
+          "text": "meminjam buku dongeng"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Lintang datang dengan baju basah kuyup dan berkata, \"Aku hanya berteduh.\" Keinginan menemukan buku neneknya baru muncul setelah ia melihat rak-rak buku."
+    },
+    {
+      "id": "bi-fik-0106",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0089",
+      "stem": "Aksa tidak dapat langsung menemukan buku yang dimaksud Lintang karena ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "lampu di dada Aksa sudah rusak"
+        },
+        {
+          "id": "b",
+          "text": "Lintang tidak tahu judul bukunya"
+        },
+        {
+          "id": "c",
+          "text": "buku itu sudah dipinjam orang lain"
+        },
+        {
+          "id": "d",
+          "text": "perpustakaan itu sudah hampir tutup"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Cerita menyebut \"Tanpa judul, ia tidak dapat mencari.\" Lampu yang berkedip-kedip menggambarkan Aksa sedang berpikir, bukan tanda rusak."
+    },
+    {
+      "id": "bi-fik-0107",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stimulusId": "bi-stim-0089",
+      "stem": "Latar waktu cerita tersebut adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "masa sekarang"
+        },
+        {
+          "id": "b",
+          "text": "zaman kerajaan"
+        },
+        {
+          "id": "c",
+          "text": "masa depan"
+        },
+        {
+          "id": "d",
+          "text": "masa penjajahan"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Cerita dibuka dengan \"Tahun 2090\" dan tokohnya adalah robot penjaga perpustakaan. Keduanya menunjukkan bahwa cerita terjadi pada masa depan."
+    },
+    {
+      "id": "bi-fik-0108",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "inferensial",
+      "difficulty": "sulit",
+      "type": "pgk_multi",
+      "stimulusId": "bi-stim-0089",
+      "stem": "Bukti apa saja yang menunjukkan bahwa Aksa berubah menjadi lebih seperti manusia? Pilihlah semua jawaban yang benar.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ia mengajak Lintang mencari buku bersama."
+        },
+        {
+          "id": "b",
+          "text": "Ia menirukan suara naga saat membaca."
+        },
+        {
+          "id": "c",
+          "text": "Ia menemukan buku dalam tiga detik."
+        },
+        {
+          "id": "d",
+          "text": "Ia menanyakan buku yang dicari pengunjung."
+        },
+        {
+          "id": "e",
+          "text": "Ia menulis catatan yang tidak diperintahkan."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Mengajak, bermain suara, dan menilai suatu pengalaman sebagai \"terbaik\" bukan bagian dari perintahnya. Menemukan buku dengan cepat dan menanyakan buku adalah pekerjaan biasa robot penjaga perpustakaan."
+    },
+    {
+      "id": "bi-fik-0109",
+      "subject": "bahasa_indonesia",
+      "domain": "teks_fiksi",
+      "competency": "evaluasi_apresiasi",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stimulusId": "bi-stim-0089",
+      "stem": "Aksa menyebut pencarian terlama itu sebagai *pencarian terbaik*. Hal yang ingin disampaikan pengarang adalah ....",
+      "choices": [
+        {
+          "id": "a",
+          "text": "buku lama selalu lebih baik daripada buku baru"
+        },
+        {
+          "id": "b",
+          "text": "kebersamaan lebih berharga daripada kecepatan"
+        },
+        {
+          "id": "c",
+          "text": "perpustakaan seharusnya tidak dijaga oleh robot"
+        },
+        {
+          "id": "d",
+          "text": "robot bekerja lebih baik jika dibiarkan lambat"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Biasanya Aksa bangga karena cepat, hanya tiga detik. Kali ini ia memerlukan lebih dari tiga jam, tetapi justru menganggapnya terbaik karena dilalui bersama Lintang. Pengarang ingin menunjukkan nilai kebersamaan."
+    }
+  ]
+}

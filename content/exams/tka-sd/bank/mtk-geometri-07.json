@@ -1,0 +1,654 @@
+{
+  "batch": "mtk-geometri-07",
+  "note": "Matematika - Geometri & Pengukuran: solids, volume, time, weight, rate, area units",
+  "stimuli": [],
+  "questions": [
+    {
+      "id": "mtk-geo-0130",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Volume balok berikut 480 cm³. Tinggi balok tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 250 135\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,60 160,60 160,110 30,110\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"30,60 66,24 196,24 160,60\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"160,60 196,24 196,74 160,110\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"110\" x2=\"66\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"66\" y1=\"74\" x2=\"196\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"66\" y1=\"24\" x2=\"66\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"127\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12 cm</text><text x=\"200\" y=\"106\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">8 cm</text><text x=\"18\" y=\"90\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">t</text></svg>",
+        "alt": "Balok dengan panjang 12 cm, lebar 8 cm, dan tinggi t; volumenya 480 cm kubik"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "24 cm"
+        },
+        {
+          "id": "b",
+          "text": "5 cm"
+        },
+        {
+          "id": "c",
+          "text": "4 cm"
+        },
+        {
+          "id": "d",
+          "text": "40 cm"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Volume balok $=$ panjang $\\times$ lebar $\\times$ tinggi. Luas alas $12 \\times 8 = 96$ cm², jadi tingginya $480 : 96 = 5$ cm."
+    },
+    {
+      "id": "mtk-geo-0131",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Sebanyak 45 liter air dituangkan ke dalam akuarium kosong berbentuk balok berikut. Tinggi air di dalam akuarium adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 260 175\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"35,55 175,55 175,145 35,145\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"35,55 71,19 211,19 175,55\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"175,55 211,19 211,109 175,145\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"35\" y1=\"145\" x2=\"71\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"71\" y1=\"109\" x2=\"211\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"71\" y1=\"19\" x2=\"71\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"105\" y=\"163\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">50 cm</text><text x=\"213\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30 cm</text><text x=\"17\" y=\"104\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">40</text><text x=\"17\" y=\"117\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">cm</text></svg>",
+        "alt": "Akuarium berbentuk balok dengan panjang 50 cm, lebar 30 cm, dan tinggi 40 cm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 cm"
+        },
+        {
+          "id": "b",
+          "text": "30 cm"
+        },
+        {
+          "id": "c",
+          "text": "3 cm"
+        },
+        {
+          "id": "d",
+          "text": "40 cm"
+        }
+      ],
+      "answer": "b",
+      "explanation": "$45$ liter $= 45.000$ cm³. Luas alas akuarium $50 \\times 30 = 1.500$ cm². Tinggi air $= 45.000 : 1.500 = 30$ cm. Tinggi akuarium $40$ cm, jadi air belum memenuhi akuarium."
+    },
+    {
+      "id": "mtk-geo-0132",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tabung berikut berisi minyak $\\frac{2}{3}$ bagian. Volume minyak di dalam tabung adalah .... (gunakan $\\pi = \\frac{22}{7}$)",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 200 190\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"90\" cy=\"35\" rx=\"50\" ry=\"13\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"35\" x2=\"40\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"140\" y1=\"35\" x2=\"140\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 40 74 A 50 13 0 0 0 140 74 L 140 150 A 50 13 0 0 1 40 150 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"35\" x2=\"140\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"90\" y=\"16\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">14 cm</text><text x=\"168\" y=\"96\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30 cm</text></svg>",
+        "alt": "Tabung berdiameter 14 cm dan tinggi 30 cm yang terisi minyak dua pertiga bagian"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "4.620 cm³"
+        },
+        {
+          "id": "b",
+          "text": "3.080 cm³"
+        },
+        {
+          "id": "c",
+          "text": "1.540 cm³"
+        },
+        {
+          "id": "d",
+          "text": "12.320 cm³"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Jari-jari $= 14 : 2 = 7$ cm. Volume tabung $= \\frac{22}{7} \\times 7 \\times 7 \\times 30 = 4.620$ cm³. Volume minyak $= \\frac{2}{3} \\times 4.620 = 3.080$ cm³. Jawaban $12.320$ cm³ muncul jika diameter dipakai sebagai jari-jari."
+    },
+    {
+      "id": "mtk-geo-0133",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Tenda Pramuka berikut berbentuk prisma segitiga. Volume ruang di dalam tenda adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 290 160\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"20,135 140,135 80,45\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"80,45 200,20 260,110 140,135\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"152\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2 m</text><text x=\"100\" y=\"118\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1,5 m</text><text x=\"212\" y=\"140\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 m</text></svg>",
+        "alt": "Tenda berbentuk prisma segitiga: alas segitiga 2 m, tinggi segitiga 1,5 m, panjang tenda 4 m"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 m³"
+        },
+        {
+          "id": "b",
+          "text": "7,5 m³"
+        },
+        {
+          "id": "c",
+          "text": "6 m³"
+        },
+        {
+          "id": "d",
+          "text": "12 m³"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Luas alas segitiga $= \\frac{1}{2} \\times 2 \\times 1{,}5 = 1{,}5$ m². Volume prisma $=$ luas alas $\\times$ panjang tenda $= 1{,}5 \\times 4 = 6$ m³. Jawaban $12$ m³ muncul jika lupa mengalikan $\\frac{1}{2}$."
+    },
+    {
+      "id": "mtk-geo-0134",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Kotak tanpa tutup berikut dibuat dari karton. Luas karton yang diperlukan paling sedikit adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 270 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,70 180,70 180,115 30,115\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"180,70 222,28 222,73 180,115\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 30 70 L 72 28 L 222 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"72\" y1=\"28\" x2=\"72\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"132\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">30 cm</text><text x=\"218\" y=\"108\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 cm</text><text x=\"250\" y=\"52\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">10 cm</text></svg>",
+        "alt": "Kotak berbentuk balok tanpa tutup dengan panjang 30 cm, lebar 20 cm, dan tinggi 10 cm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "6.000 cm²"
+        },
+        {
+          "id": "b",
+          "text": "2.200 cm²"
+        },
+        {
+          "id": "c",
+          "text": "1.600 cm²"
+        },
+        {
+          "id": "d",
+          "text": "1.100 cm²"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Karena tanpa tutup, sisinya hanya $5$. Alas $30 \\times 20 = 600$ cm². Dua sisi depan dan belakang $2 \\times 30 \\times 10 = 600$ cm². Dua sisi samping $2 \\times 20 \\times 10 = 400$ cm². Jumlahnya $1.600$ cm². Jawaban $2.200$ cm² masih menghitung tutupnya."
+    },
+    {
+      "id": "mtk-geo-0135",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Jaring-jaring berikut akan dilipat menjadi kubus. Sisi yang berhadapan dengan sisi P adalah sisi ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 205 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"56\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"48\" y=\"79\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">P</text><rect x=\"66\" y=\"56\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"84\" y=\"79\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Q</text><rect x=\"102\" y=\"56\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"120\" y=\"79\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">R</text><rect x=\"138\" y=\"56\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"156\" y=\"79\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">S</text><rect x=\"66\" y=\"20\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"84\" y=\"43\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">T</text><rect x=\"66\" y=\"92\" width=\"36\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"84\" y=\"115\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">U</text></svg>",
+        "alt": "Jaring-jaring kubus: empat persegi sebaris P, Q, R, S, dengan T di atas Q dan U di bawah Q"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "R"
+        },
+        {
+          "id": "b",
+          "text": "S"
+        },
+        {
+          "id": "c",
+          "text": "T"
+        },
+        {
+          "id": "d",
+          "text": "Q"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Pada satu baris, dua persegi yang dipisahkan oleh satu persegi akan saling berhadapan setelah dilipat. P dan R dipisahkan oleh Q, jadi P berhadapan dengan R. Q berhadapan dengan S, dan T berhadapan dengan U."
+    },
+    {
+      "id": "mtk-geo-0136",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pgk_kategori",
+      "stem": "Perhatikan gambar tiga bangun ruang berikut. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"50\" cy=\"35\" rx=\"30\" ry=\"9\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 20 35 L 20 105 A 30 9 0 0 0 80 105 L 80 35\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 120 105 L 155 25 L 190 105 A 35 9 0 0 1 120 105 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 120 105 A 35 9 0 0 1 190 105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"262\" cy=\"72\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 222 72 A 40 11 0 0 0 302 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"50\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Tabung</text><text x=\"155\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Kerucut</text><text x=\"262\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Bola</text></svg>",
+        "alt": "Tiga bangun ruang: tabung, kerucut, dan bola"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Tabung mempunyai dua sisi berbentuk lingkaran."
+        },
+        {
+          "id": "s2",
+          "text": "Bola mempunyai satu rusuk."
+        },
+        {
+          "id": "s3",
+          "text": "Kerucut mempunyai satu titik puncak."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "salah",
+        "s3": "benar"
+      },
+      "explanation": "Kerucut meruncing pada satu titik puncak. Tabung mempunyai alas dan tutup berbentuk lingkaran serta satu sisi lengkung. Bola hanya mempunyai satu sisi lengkung, tanpa rusuk dan tanpa titik sudut."
+    },
+    {
+      "id": "mtk-geo-0137",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Panjang rusuk kubus besar berikut dua kali panjang rusuk kubus kecil. Kubus kecil yang dapat mengisi kubus besar sampai penuh sebanyak ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 260 140\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"25,75 60,75 60,110 25,110\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"25,75 41.8,58.2 76.8,58.2 60,75\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,75 76.8,58.2 76.8,93.2 60,110\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"25\" y1=\"110\" x2=\"41.8\" y2=\"93.2\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"41.8\" y1=\"93.2\" x2=\"76.8\" y2=\"93.2\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"41.8\" y1=\"58.2\" x2=\"41.8\" y2=\"93.2\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polygon points=\"120,45 190,45 190,115 120,115\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,45 153.6,11.4 223.6,11.4 190,45\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"190,45 223.6,11.4 223.6,81.4 190,115\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"120\" y1=\"115\" x2=\"153.6\" y2=\"81.4\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"153.6\" y1=\"81.4\" x2=\"223.6\" y2=\"81.4\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"153.6\" y1=\"11.4\" x2=\"153.6\" y2=\"81.4\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"42\" y=\"128\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">2 cm</text><text x=\"155\" y=\"133\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 cm</text></svg>",
+        "alt": "Kubus kecil dengan rusuk 2 cm dan kubus besar dengan rusuk 4 cm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 buah"
+        },
+        {
+          "id": "b",
+          "text": "6 buah"
+        },
+        {
+          "id": "c",
+          "text": "8 buah"
+        },
+        {
+          "id": "d",
+          "text": "2 buah"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Volume kubus kecil $2 \\times 2 \\times 2 = 8$ cm³ dan kubus besar $4 \\times 4 \\times 4 = 64$ cm³. Banyak kubus kecil $64 : 8 = 8$. Rusuk menjadi $2$ kali lipat pada tiga arah, jadi volumenya menjadi $2 \\times 2 \\times 2 = 8$ kali."
+    },
+    {
+      "id": "mtk-geo-0138",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Perhatikan jadwal kereta berikut. Kereta dengan waktu perjalanan paling lama adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 234 196\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"116.7\" y=\"22\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Jadwal Kereta</text><rect x=\"12\" y=\"34\" width=\"209.4\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"34\" width=\"209.4\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"46.9\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Kereta</text><line x1=\"81.8\" y1=\"34\" x2=\"81.8\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"124.1\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Berangkat</text><line x1=\"166.4\" y1=\"34\" x2=\"166.4\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"193.9\" y=\"54\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Tiba</text><text x=\"46.9\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Anggrek</text><text x=\"124.1\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">06.15</text><text x=\"193.9\" y=\"84\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">08.50</text><line x1=\"12\" y1=\"94\" x2=\"221.4\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"114\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Bakung</text><text x=\"124.1\" y=\"114\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">07.40</text><text x=\"193.9\" y=\"114\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">10.05</text><line x1=\"12\" y1=\"124\" x2=\"221.4\" y2=\"124\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Cempaka</text><text x=\"124.1\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">09.30</text><text x=\"193.9\" y=\"144\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">12.20</text><line x1=\"12\" y1=\"154\" x2=\"221.4\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.9\" y=\"174\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">Dahlia</text><text x=\"124.1\" y=\"174\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">13.45</text><text x=\"193.9\" y=\"174\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">16.25</text></svg>",
+        "alt": "Jadwal kereta: Anggrek 06.15 sampai 08.50, Bakung 07.40 sampai 10.05, Cempaka 09.30 sampai 12.20, Dahlia 13.45 sampai 16.25"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cempaka"
+        },
+        {
+          "id": "b",
+          "text": "Bakung"
+        },
+        {
+          "id": "c",
+          "text": "Anggrek"
+        },
+        {
+          "id": "d",
+          "text": "Dahlia"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Lama perjalanan: Anggrek $2$ jam $35$ menit, Bakung $2$ jam $25$ menit, Cempaka $2$ jam $50$ menit, dan Dahlia $2$ jam $40$ menit. Jadi, yang paling lama adalah Cempaka. Tiba paling akhir tidak berarti perjalanannya paling lama."
+    },
+    {
+      "id": "mtk-geo-0139",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Kedua neraca berikut setimbang. Berat 1 semangka ditambah 1 melon sama dengan berat ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 400 115\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"86,98 114,98 100,84\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"40\" x2=\"155\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"40\" x2=\"45\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 20 48 L 70 48 L 62 58 L 28 58 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 130 48 L 180 48 L 172 58 L 138 58 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"45\" y=\"28\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1 semangka</text><text x=\"155\" y=\"28\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">2 melon</text><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"286,98 314,98 300,84\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"245\" y1=\"40\" x2=\"355\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"245\" y1=\"40\" x2=\"245\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"355\" y1=\"40\" x2=\"355\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 220 48 L 270 48 L 262 58 L 228 58 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 330 48 L 380 48 L 372 58 L 338 58 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"245\" y=\"28\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1 melon</text><text x=\"355\" y=\"28\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">4 mangga</text></svg>",
+        "alt": "Dua neraca setimbang: satu semangka sama berat dengan dua melon, dan satu melon sama berat dengan empat mangga"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 mangga"
+        },
+        {
+          "id": "b",
+          "text": "10 mangga"
+        },
+        {
+          "id": "c",
+          "text": "6 mangga"
+        },
+        {
+          "id": "d",
+          "text": "8 mangga"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Dari neraca kedua, $1$ melon $= 4$ mangga. Dari neraca pertama, $1$ semangka $= 2$ melon $= 8$ mangga. Jadi, $1$ semangka $+ 1$ melon $= 8 + 4 = 12$ mangga."
+    },
+    {
+      "id": "mtk-geo-0140",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Keran berikut mengalirkan 8 liter air per menit ke bak kosong berkapasitas 120 liter. Jika keran dibuka pukul 07.50, bak akan penuh pada pukul ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 240 150\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 40 30 L 110 30 L 110 52 L 96 52 L 96 44 L 40 44 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"103\" y1=\"56\" x2=\"103\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><path d=\"M 65 80 L 75 135 L 195 135 L 205 80\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"150\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">120 liter</text><text x=\"170\" y=\"45\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">8 liter/menit</text></svg>",
+        "alt": "Keran mengalirkan air 8 liter per menit ke dalam bak berkapasitas 120 liter"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "08.15"
+        },
+        {
+          "id": "b",
+          "text": "08.05"
+        },
+        {
+          "id": "c",
+          "text": "07.65"
+        },
+        {
+          "id": "d",
+          "text": "08.10"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Waktu yang diperlukan $= 120 : 8 = 15$ menit. Pukul $07.50 + 15$ menit $= 08.05$. Ingat, $1$ jam $= 60$ menit, jadi $07.65$ bukan penulisan waktu yang benar."
+    },
+    {
+      "id": "mtk-geo-0141",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sulit",
+      "type": "pg",
+      "stem": "Motor dari Kota A dan mobil dari Kota B berangkat bersamaan pukul 08.00 dan saling mendekat melalui jalan yang sama seperti pada gambar. Keduanya akan berpapasan pada pukul ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 110\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"70\" r=\"5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"70\" r=\"5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"30\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"290\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"160\" y=\"92\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">150 km</text><line x1=\"40\" y1=\"45\" x2=\"106\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"110,45 102.8,41.5 102.8,48.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"280\" y1=\"45\" x2=\"214\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"210,45 217.2,48.5 217.2,41.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"75\" y=\"32\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Motor 40 km/jam</text><text x=\"245\" y=\"32\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Mobil 60 km/jam</text></svg>",
+        "alt": "Jalan sepanjang 150 km dari Kota A ke Kota B; motor dari A dengan kecepatan 40 km per jam dan mobil dari B dengan kecepatan 60 km per jam"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "10.30"
+        },
+        {
+          "id": "b",
+          "text": "11.45"
+        },
+        {
+          "id": "c",
+          "text": "09.50"
+        },
+        {
+          "id": "d",
+          "text": "09.30"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Setiap jam, jarak keduanya berkurang $40 + 60 = 100$ km. Waktu sampai berpapasan $= 150 : 100 = 1{,}5$ jam $= 1$ jam $30$ menit. Jadi, mereka berpapasan pukul $09.30$."
+    },
+    {
+      "id": "mtk-geo-0142",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penyelesaian_masalah",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Perhatikan gambar sawah berbentuk persegi panjang berikut. Pilihlah semua pernyataan yang benar.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 240 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"20\" width=\"160\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"110\" y=\"138\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">200 m</text><text x=\"213\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">150 m</text></svg>",
+        "alt": "Sawah berbentuk persegi panjang dengan panjang 200 m dan lebar 150 m"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Luas sawah 30 hektare."
+        },
+        {
+          "id": "b",
+          "text": "Luas sawah 3 hektare."
+        },
+        {
+          "id": "c",
+          "text": "Luas sawah 300 are."
+        },
+        {
+          "id": "d",
+          "text": "Keliling sawah 700 m."
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Luas $= 200 \\times 150 = 30.000$ m². Karena $1$ hektare $= 10.000$ m² dan $1$ are $= 100$ m², luasnya $3$ hektare atau $300$ are. Kelilingnya $2 \\times (200 + 150) = 700$ m."
+    },
+    {
+      "id": "mtk-geo-0143",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "penalaran",
+      "difficulty": "sedang",
+      "type": "pgk_kategori",
+      "stem": "Perhatikan bangun A dan bangun B berikut. Tentukan **Benar** atau **Salah** untuk setiap pernyataan.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 320 145\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"20\" width=\"90\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"160\" y=\"40\" width=\"135\" height=\"60\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"75\" y=\"69\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"227\" y=\"75\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"75\" y=\"128\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">6 cm</text><text x=\"227\" y=\"118\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">9 cm</text><text x=\"146\" y=\"69\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\"></text><text x=\"308\" y=\"74\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"308\" y=\"87\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">cm</text></svg>",
+        "alt": "Persegi A dengan sisi 6 cm dan persegi panjang B dengan panjang 9 cm dan lebar 4 cm"
+      },
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Luas bangun A sama dengan luas bangun B."
+        },
+        {
+          "id": "s2",
+          "text": "Keliling bangun B lebih panjang daripada keliling bangun A."
+        },
+        {
+          "id": "s3",
+          "text": "Keliling bangun A sama dengan keliling bangun B."
+        }
+      ],
+      "categories": [
+        {
+          "id": "benar",
+          "label": "Benar"
+        },
+        {
+          "id": "salah",
+          "label": "Salah"
+        }
+      ],
+      "answer": {
+        "s1": "benar",
+        "s2": "benar",
+        "s3": "salah"
+      },
+      "explanation": "Luas A $= 6 \\times 6 = 36$ cm² dan luas B $= 9 \\times 4 = 36$ cm². Keliling A $= 4 \\times 6 = 24$ cm, sedangkan keliling B $= 2 \\times (9 + 4) = 26$ cm. Dua bangun yang luasnya sama belum tentu kelilingnya sama."
+    },
+    {
+      "id": "mtk-geo-0144",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "representasi",
+      "difficulty": "mudah",
+      "type": "pg",
+      "stem": "Perhatikan pensil yang diukur dengan penggaris (dalam cm) berikut. Panjang pensil tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 310 118\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"70\" width=\"270\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"70\" x2=\"32\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"32\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">0</text><line x1=\"52\" y1=\"70\" x2=\"52\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"52\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">1</text><line x1=\"72\" y1=\"70\" x2=\"72\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"72\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">2</text><line x1=\"92\" y1=\"70\" x2=\"92\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"92\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">3</text><line x1=\"112\" y1=\"70\" x2=\"112\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"112\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">4</text><line x1=\"132\" y1=\"70\" x2=\"132\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"132\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"152\" y1=\"70\" x2=\"152\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"152\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">6</text><line x1=\"172\" y1=\"70\" x2=\"172\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"172\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">7</text><line x1=\"192\" y1=\"70\" x2=\"192\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"192\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">8</text><line x1=\"212\" y1=\"70\" x2=\"212\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"212\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">9</text><line x1=\"232\" y1=\"70\" x2=\"232\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"232\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">10</text><line x1=\"252\" y1=\"70\" x2=\"252\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"252\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">11</text><line x1=\"272\" y1=\"70\" x2=\"272\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"272\" y=\"97\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">12</text><polygon points=\"92,48 232,48 252,56 232,64 92,64\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+        "alt": "Pensil di atas penggaris, dari angka 3 sampai angka 11"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 cm"
+        },
+        {
+          "id": "b",
+          "text": "8 cm"
+        },
+        {
+          "id": "c",
+          "text": "3 cm"
+        },
+        {
+          "id": "d",
+          "text": "9 cm"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Pangkal pensil berada di angka $3$ dan ujungnya di angka $11$. Panjangnya $11 - 3 = 8$ cm. Jangan langsung membaca angka di ujung pensil karena pangkalnya tidak dimulai dari $0$."
+    },
+    {
+      "id": "mtk-geo-0145",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "koneksi",
+      "difficulty": "sedang",
+      "type": "pg",
+      "stem": "Sebuah batu dimasukkan ke dalam gelas ukur (dalam mL) berisi air seperti gambar berikut. Permukaan air yang semula menunjukkan 350 mL naik menjadi 500 mL. Volume batu tersebut adalah ....",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 260 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M 50 25 L 50 140 L 100 140 L 100 25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"50\" y=\"70\" width=\"50\" height=\"70\" fill=\"currentColor\" fill-opacity=\"0.2\"/><line x1=\"50\" y1=\"70\" x2=\"100\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"120\" x2=\"58\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"46\" y=\"124\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">100</text><line x1=\"50\" y1=\"100\" x2=\"58\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"46\" y=\"104\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">200</text><line x1=\"50\" y1=\"80\" x2=\"58\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"46\" y=\"84\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">300</text><line x1=\"50\" y1=\"60\" x2=\"58\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"46\" y=\"64\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">400</text><line x1=\"50\" y1=\"40\" x2=\"58\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"46\" y=\"44\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">500</text><path d=\"M 180 25 L 180 140 L 230 140 L 230 25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"180\" y=\"40\" width=\"50\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.2\"/><line x1=\"180\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"120\" x2=\"188\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"176\" y=\"124\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">100</text><line x1=\"180\" y1=\"100\" x2=\"188\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"176\" y=\"104\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">200</text><line x1=\"180\" y1=\"80\" x2=\"188\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"176\" y=\"84\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">300</text><line x1=\"180\" y1=\"60\" x2=\"188\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"176\" y=\"64\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">400</text><line x1=\"180\" y1=\"40\" x2=\"188\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"176\" y=\"44\" font-size=\"10\" fill=\"currentColor\" text-anchor=\"end\">500</text><circle cx=\"208\" cy=\"125\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"90\" x2=\"136\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"140,90 132.8,86.5 132.8,93.5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"75\" y=\"160\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sebelum</text><text x=\"205\" y=\"160\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">sesudah</text></svg>",
+        "alt": "Gelas ukur berisi air 350 mL sebelum batu dimasukkan dan menunjukkan 500 mL sesudah batu dimasukkan"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "500 cm³"
+        },
+        {
+          "id": "b",
+          "text": "15 cm³"
+        },
+        {
+          "id": "c",
+          "text": "850 cm³"
+        },
+        {
+          "id": "d",
+          "text": "150 cm³"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Air naik karena tempatnya diisi oleh batu. Kenaikannya $500 - 350 = 150$ mL. Karena $1$ mL $= 1$ cm³, volume batu itu $150$ cm³."
+    },
+    {
+      "id": "mtk-geo-0146",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "sedang",
+      "type": "pgk_multi",
+      "stem": "Perhatikan gambar lingkaran berikut. Pilihlah semua pernyataan yang benar. (gunakan $\\pi = 3{,}14$)",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"85\" r=\"66\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"34\" y1=\"85\" x2=\"166\" y2=\"85\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"85\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"100\" y=\"77\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\">20 cm</text></svg>",
+        "alt": "Lingkaran dengan diameter 20 cm"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Luasnya 314 cm²."
+        },
+        {
+          "id": "b",
+          "text": "Panjang jari-jarinya 10 cm."
+        },
+        {
+          "id": "c",
+          "text": "Luasnya 1.256 cm²."
+        },
+        {
+          "id": "d",
+          "text": "Kelilingnya 31,4 cm."
+        },
+        {
+          "id": "e",
+          "text": "Kelilingnya 62,8 cm."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "e"
+      ],
+      "explanation": "Jari-jari $= 20 : 2 = 10$ cm. Keliling $= 3{,}14 \\times 20 = 62{,}8$ cm. Luas $= 3{,}14 \\times 10 \\times 10 = 314$ cm². Luas $1.256$ cm² muncul jika diameter dipakai sebagai jari-jari."
+    },
+    {
+      "id": "mtk-geo-0147",
+      "subject": "matematika",
+      "domain": "geometri_pengukuran",
+      "competency": "pengetahuan_matematis",
+      "difficulty": "mudah",
+      "type": "pgk_multi",
+      "stem": "Perhatikan empat sudut berikut. Pilihlah semua sudut yang termasuk sudut lancip.",
+      "figure": {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 0 350 125\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"15\" y1=\"90\" x2=\"67\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"15\" y1=\"90\" x2=\"57.6\" y2=\"60.2\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 31 90 A 16 16 0 0 0 28.1 80.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"35\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">K</text><line x1=\"105\" y1=\"90\" x2=\"157\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"105\" y1=\"90\" x2=\"105\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 121 90 A 16 16 0 0 0 105.0 74.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"125\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">L</text><line x1=\"205\" y1=\"90\" x2=\"257\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205\" y1=\"90\" x2=\"175.2\" y2=\"47.4\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 221 90 A 16 16 0 0 0 195.8 76.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"225\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">M</text><line x1=\"285\" y1=\"90\" x2=\"337\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"285\" y1=\"90\" x2=\"311\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 301 90 A 16 16 0 0 0 293.0 76.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"305\" y=\"112\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">N</text></svg>",
+        "alt": "Empat sudut: K sempit, L siku-siku, M lebar lebih dari siku-siku, dan N lebih sempit dari siku-siku"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sudut M"
+        },
+        {
+          "id": "b",
+          "text": "Sudut N"
+        },
+        {
+          "id": "c",
+          "text": "Sudut L"
+        },
+        {
+          "id": "d",
+          "text": "Sudut K"
+        }
+      ],
+      "answer": [
+        "b",
+        "d"
+      ],
+      "explanation": "Sudut lancip besarnya kurang dari $90^\\circ$. Sudut K dan N lebih sempit daripada sudut siku-siku. Sudut L tepat siku-siku ($90^\\circ$), sedangkan sudut M tumpul karena lebih besar dari $90^\\circ$."
+    }
+  ]
+}
